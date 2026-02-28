@@ -1,0 +1,719 @@
+@charset "utf-8";
+
+/*
+ * 모니터링 헤더 디테일 CSS
+ */
+.header-detail-monitoring .header-detail-title{
+    width: calc(240px - 64px);
+    height: 100%;
+}
+.header-detail-monitoring{ padding:4px 0; }
+.header-detail-monitoring .sort-type{width: 368px;height: 100%;}
+.header-detail-monitoring .sort-type .p{ }
+.header-detail-monitoring .sort-type-select{}
+
+.header-detail-monitoring .view-type{width: 216px;height: 100%;}
+.header-detail-monitoring .view-type-button{height:32px;}
+.header-detail-monitoring .view-type-button .img-btn{width:32px;height:32px;margin-left:8px;cursor: pointer;}
+
+.card-view-btn{
+    background: url("/assets/images/theme/thync/icon/card-off.png");
+}
+.list-view-btn{
+    background: url("/assets/images/theme/thync/icon/list-off.png");
+}
+.card-view-btn.selected{
+    background: url("/assets/images/theme/thync/icon/card-on.png");
+}
+.list-view-btn.selected{
+    background: url("/assets/images/theme/thync/icon/list-on.png");
+}
+
+.header-detail-monitoring .monitor-status{width: 407px;height: 100%;}
+.header-detail-monitoring .monitor-status .p{}
+.header-detail-monitoring .patient-search{width: 617px;}
+
+.header-detail-monitoring .bar-chart-text{margin-left:8px; }
+.header-detail-monitoring .monitor-status .status{margin-left:8px; }
+
+.monitoring-cont{ padding: 16px 32px;
+    width: 100%;
+    max-height: 100%;
+    overflow-x: hidden;
+    overflow-y: scroll;
+    min-width: 1880px;
+}
+
+.monitoring-cont::-webkit-scrollbar{
+    width: 10px;
+    height: 8px;
+}
+.monitoring-cont::-webkit-scrollbar-thumb{
+    border-radius: 10px;
+    background: var(--scroll-bar);
+}
+
+.monitoring-cont.card .toggle-list{ width: 1768px; }
+/* icon css*/
+.bell-icon{
+    display: inline-block;
+    width: 12px;
+    height: 16px;
+    margin-right: 8px;
+    mask-image: url('/assets/images/theme/thync/icon/small-alarm.svg');
+    mask-repeat: no-repeat;
+    mask-position: center;
+    mask-size: cover;
+    -webkit-mask-image: url('/assets/images/theme/thync/icon/small-alarm.svg');
+    -webkit-mask-repeat: no-repeat;
+    -webkit-mask-position: center;
+    -webkit-mask-size: cover;
+}
+/* card-view css */
+.patient-card-list {
+    width: 1816px;
+    overflow: hidden;
+}
+.patient-card-list .patient-card{
+    margin-left: 8px;
+}
+.patient-card-list .patient-card:nth-child(6n+1){
+    margin-left: 0px;
+}
+.patient-card-list .patient-card:first-child{
+    margin-left: 0px;
+}
+.patient-card{
+    margin-top: 8px;
+    width: 288px;
+    height: 192px;
+    float: left;
+    color: var(--select);
+    cursor: pointer;
+}
+.card-header-view{
+    width: 100%;
+    height: 32px;
+    justify-content: space-between;
+    padding: 4px 16px;
+    border-radius: 4px 4px 0px 0px;
+    color: var(--white);
+}
+.card-header-view .alarm-text{
+    display: flex;
+    width: 192px;
+}
+.card-header-view .alarm-count-text .bell-icon{
+    background: var(--white);
+}
+.card-patient-info{
+    background: white;
+    border-radius: 0px 0px 4px 4px;
+}
+.card-ward-info{
+    width: 68px;
+    height: 32px;
+    line-height: 32px;
+    padding-left: 16px;
+    border-width: 0px 1px 1px 0px;
+    border-style: solid;
+    border-color: #DDDDDD;
+}
+.card-bed-info{
+    width: 60px;
+    height: 32px;
+    line-height: 32px;
+    padding-left: 8px;
+    border-width: 0px 1px 1px 0px;
+    border-style: solid;
+    border-color: #DDDDDD;
+}
+.card-mrn-info{
+    width: 86px;
+    height: 32px;
+    line-height: 32px;
+    padding-left: 9px;
+    border-width: 0px 1px 1px 0px;
+    border-style: solid;
+    border-color: #DDDDDD;
+}
+.card-ews-info, .card-ca-info {
+    width: 74px;
+    height: 32px;
+    line-height: 32px;
+    padding-left: 12px;
+    border-bottom: 1px solid #DDDDDD;
+}
+.patient-name{
+    width: 128px;
+    height: 40px;
+    line-height: 40px;
+    padding-left: 16px;
+    border-width: 0px 1px 1px 0px;
+    border-style: solid;
+    border-color: #DDDDDD;
+}
+.patient-device-status{
+    width: 160px;
+    height: 40px;
+    border-bottom: 1px solid #DDDDDD;
+    padding: 8px 12px;
+}
+.vital-info{
+    width: 100%;
+    height: 88px;
+    font-size: 12px;
+}
+.vital-info .vital-info-left{
+    width: 46%;
+    padding: 16px 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.vital-info .vital-info-right{
+    width: 54%;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+/* 환자 정보 없는 카드 CSS */
+.no-patient-info{
+    width: 288px;
+    height: 160px;
+    background: #BBBBBB;
+    color: #888888;
+}
+.no-patient-info .card-ews-info{
+    text-align: right;
+    width: 160px;
+}
+/* 알람별 카드 색상 속성
+ *
+ * */
+.patient-card:hover {
+    border-bottom: none;
+    box-shadow: 6px 6px 6px rgba(0, 0, 0, 0.25);
+    border-radius: 4px;
+}
+.emergency-alarm .card-header-view{
+    background: #DD1111;
+}
+.patient-card.emergency-alarm:hover .card-header-view{
+    background: #AA1111;
+}
+.orange-alarm .card-header-view{
+    background: #FF6600;
+}
+.patient-card.orange-alarm:hover .card-header-view{
+    background: #EE6600;
+}
+.yellow-alarm .card-header-view{
+    background: #FF9900;
+}
+.patient-card.yellow-alarm:hover .card-header-view{
+    background: #EE8800;
+}
+.no-alarm .card-header-view{
+    background: #004488;
+}
+.card-header-view.warning.check{
+    background: #6003cb;
+}
+.patient-card.no-alarm:hover .card-header-view{
+    background: #0066BB;
+}
+.standby-alarm .card-header-view {
+    background: #888888;
+    color:var(--disabled);
+}
+.patient-card.standby-alarm:hover .card-header-view{
+    background: #BBBBBB;
+}
+.no-device .card-header-view{
+    background: #888888;
+    color:var(--disabled);
+}
+.patient-card.no-device-alarm:hover .card-header-view{
+    background: #BBBBBB;
+}
+.empty .card-header-view {
+    background: #888888;
+    color:var(--disabled);
+}
+.patient-card.no-patient-info:hover {
+    background: #E4E4E4;
+}
+.no-alarm .card-header-view .alarm-text::before {
+    content: "";
+    width: 24px;
+    height: 24px;
+    margin-right: 12px;
+    background: url(/assets/images/theme/thync/logo-white.png) 0% 0% / cover;
+}
+.standby-alarm .card-header-view .alarm-text::before {
+    content: "";
+    width: 24px;
+    height: 24px;
+    margin-right: 12px;
+    background: url(/assets/images/theme/thync/logo-white.png) 0% 0% / cover;
+}
+.standby-alarm .card-header-view .alarm-count-text{
+    color:var(--disabled);
+}
+.standby-alarm .card-header-view .alarm-text {
+    color:var(--disabled);
+}
+.standby-alarm .card-header-view .alarm-count-text .bell-icon{
+    background:var(--disabled);
+}
+.patient-card.standby-alarm:hover .card-header-view{
+    background: #BBBBBB;
+}
+.patient-card.standby-alarm:hover .card-header-view .alarm-text{
+    color: #666666;
+}
+
+.no-device .card-header-view .alarm-count-text{
+    display: none;
+}
+.no-device .card-header-view .alarm-text {
+    color:var(--disabled);
+}
+.patient-card.no-device:hover .card-header-view{
+    background: #BBBBBB;
+}
+.patient-card.no-device:hover .card-header-view .alarm-text{
+    color: #666666;
+}
+
+.patient-card.empty:hover .card-header-view{
+    background: #BBBBBB;
+}
+.patient-card.empty:hover .card-header-view .alarm-text{
+    color: #666666;
+}
+.patient-card.empty:hover .no-patient-info {
+    background: #D8D8D8;
+}
+.patient-card.empty:hover .patient-add-btn{
+    background: #0088FF;
+    color: #FFFFFF;
+    border: none;
+}
+
+.emergency-alarm .card-header-view .alarm-text::before {
+    content: '***';
+    display: inline-block;
+    font-weight: 700;
+    margin-right: 4px;
+}
+.orange-alarm .card-header-view .alarm-text::before {
+    content: '**';
+    display: inline-block;
+    font-weight: 700;
+    margin-right: 4px;
+}
+.yellow-alarm .card-header-view .alarm-text::before {
+    content: '*';
+    display: inline-block;
+    font-weight: 700;
+    margin-right: 4px;
+}
+.no-device .card-alarm-contents {
+    color: var(--disabled);
+}
+.card-alarm-contents:first-child{
+    margin-top: 0px;
+}
+.card-alarm-contents{
+    display: flex;
+    width: 100%;
+    height: 12px;
+    margin-top: 8px;
+    text-align: left;
+    justify-content: space-between;
+}
+.card-alarm-contents{
+    margin-top: 0;
+}
+.card-alarm-contents .p{
+    width: 100%;
+    font-weight: 400;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    line-height: 16px;
+}
+.card-alarm-contents .warning{
+    color: var(--danger);
+}
+.card-alarm-contents .warning.max{
+    color: var(--danger);
+}
+.card-alarm-contents .warning.min{
+    color: blue;
+}
+.card-alarm-contents .warning.check{
+    color: #6003cb;
+}
+.card-alarm-contents .warning:before{
+    content: '';
+    top: 50%;
+    transform: translateY(-50%);
+    left: 0;
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background-color: #d11;
+    display: inline-block;
+    position: absolute;
+}
+.card-alarm-contents .warning.max:before{
+    content: '';
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background-color: #d11;
+    display: inline-block;
+}
+.card-alarm-contents .warning.min:before{
+    content: '';
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background-color: blue;
+    display: inline-block;
+}
+.card-alarm-contents .warning.check:before{
+    content: '';
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background-color: #6003cb;
+    display: inline-block;
+}
+.card-alarm-contents .span{
+    padding-left : 8px;
+}
+.card-alarm-contents .warning .span{
+    font-weight : 700;
+}
+.patient-card .patient-add-btn{
+    width: 121px;
+    height: 48px;
+    color: #004488;
+    border: 1px solid #004488;
+    border-radius: 4px;
+    margin: auto;
+    line-height: 20px;
+}
+/* 심전도 패치 이미지 */
+.patient-device-info .patient-device-status .img.offline-mc{
+    background: url("/assets/images/theme/thync/mc-offline-unknown.svg") no-repeat;
+}
+.patient-device-info .patient-device-status .img.online-mc{
+    background: url("/assets/images/theme/thync/mc-online-full.svg") no-repeat;
+}
+.patient-device-info .patient-device-status .img.low-battery-mc{
+    background: url("/assets/images/theme/thync/mc-online-low.svg") no-repeat;
+}
+.patient-device-info .patient-device-status .img.lead-off-mc {
+    background: url("/assets/images/theme/thync/mc-lead-off.svg") no-repeat;
+}
+.patient-device-info .patient-device-status .img.disconnect-mc{
+    background: url("/assets/images/theme/thync/mc-disconnect.svg") no-repeat;
+}
+/* 산소포화도 패치 이미지 */
+.patient-device-info .patient-device-status .img.offline-mp{
+    background: url("/assets/images/theme/thync/mp-offline-unknown.svg") no-repeat;
+}
+.patient-device-info .patient-device-status .img.online-mp{
+    background: url("/assets/images/theme/thync/mp-online-full.svg") no-repeat;
+}
+.patient-device-info .patient-device-status .img.low-battery-mp{
+    background: url("/assets/images/theme/thync/mp-online-low.svg") no-repeat;
+}
+.patient-device-info .patient-device-status .img.lead-off-mp {
+    background: url("/assets/images/theme/thync/mp-lead-off.svg") no-repeat;
+}
+.patient-device-info .patient-device-status .img.disconnect-mp{
+    background: url("/assets/images/theme/thync/mp-disconnect.svg") no-repeat;
+}
+/* 체온 패치 이미지 */
+.patient-device-info .patient-device-status .img.offline-mt{
+    background: url("/assets/images/theme/thync/mt-offline-unknown.svg") no-repeat;
+}
+.patient-device-info .patient-device-status .img.online-mt{
+    background: url("/assets/images/theme/thync/mt-online-full.svg") no-repeat;
+}
+.patient-device-info .patient-device-status .img.low-battery-mt{
+    background: url("/assets/images/theme/thync/mt-online-low.svg") no-repeat;
+}
+.patient-device-info .patient-device-status .img.lead-off-mt {
+    background: url("/assets/images/theme/thync/mt-lead-off.svg") no-repeat;
+}
+.patient-device-info .patient-device-status .img.disconnect-mt{
+    background: url("/assets/images/theme/thync/mt-disconnect.svg") no-repeat;
+}
+/* 스카이랩스 패치 이미지 */
+.patient-device-info .patient-device-status .img.offline-sl{
+    background: url("/assets/images/theme/thync/sl-offline-unknown.svg") no-repeat;
+}
+.patient-device-info .patient-device-status .img.online-sl{
+    background: url("/assets/images/theme/thync/sl-online-full.svg") no-repeat;
+}
+.patient-device-info .patient-device-status .img.low-battery-sl{
+    background: url("/assets/images/theme/thync/sl-online-low.svg") no-repeat;
+}
+.patient-device-info .patient-device-status .img.lead-off-sl {
+    background: url("/assets/images/theme/thync/sl-lead-off.svg") no-repeat;
+}
+.patient-device-info .patient-device-status .img.disconnect-sl{
+    background: url("/assets/images/theme/thync/sl-disconnect.svg") no-repeat;
+}
+.patient-device-info .patient-device-status .img{
+    width: 40px;
+    height: 24px;
+    margin-left: 8px;
+}
+.patient-device-info .patient-device-status .img:first-child{
+    margin-left:0px;
+}
+.patient-card .alarm-cont .span{
+    width: 92px;
+    height: 12px;
+}
+
+/*
+ * 모니터링 리스트
+ */
+.monitoring-cont .toggle-list{ width: 1816px; }
+.monitoring-cont .toggle-list + .toggle-list{ margin-top:16px; }
+.toggle-list .toggle-button{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    width:100%;
+    padding:8px 32px 8px 68px;
+    border-radius: 4px;
+    color: var(--white);
+    font-weight: 500;
+}
+.monitoring-cont .toggle-list .toggle-button:before{
+    content: '';
+    width: 32px;
+    height: 32px;
+    position: absolute;
+    top:50%;
+    left: 12px;
+    background-color: var(--white);
+    mask-image: url('/assets/images/theme/thync/icon/triangle-arrow.svg');
+    mask-repeat: no-repeat;
+    mask-position: center;
+    mask-size: 24px;
+    -webkit-mask-image: url('/assets/images/theme/thync/icon/triangle-arrow.svg');
+    -webkit-mask-repeat: no-repeat;
+    -webkit-mask-position: center;
+    -webkit-mask-size: 24px;
+    transform: translateY(-50%);
+}
+.toggle-list.selected .toggle-button:before{
+    transform: translateY(-50%) rotateX(180deg);
+}
+.emergency .toggle-button{
+    background: linear-gradient(90deg, #DD1111 0%, #880000 100%);
+}
+.vitalize .toggle-button{
+    background: linear-gradient(90deg, #002244 0%, #0066BB 100%);
+}
+.urgency .toggle-button{
+    background: linear-gradient(90deg, #FF6600 0%, #EE6600 100%);
+}
+
+.toggle-button .alarm-title{ display: flex; align-items: center; }
+.toggle-button .img {
+    height: 24px;
+    filter: invert(100%) sepia(100%) saturate(0%) hue-rotate(350deg) brightness(102%) contrast(101%);
+    margin-right: 16px;
+}
+.toggle-list.monitoring .toggle-button .img{ filter: unset; width:32px; height:32px; margin-right:20px; }
+.toggle-button .room-number{
+    margin-left:34px;
+}
+/*
+ * 알람 custom class color
+ */
+.alarm-count-cont .alarm-type.emergency-alarm{ color: var(--danger); }
+.alarm-count-cont .alarm-type.emergency-alarm .dot{ background: var(--danger);}
+.alarm-count-cont .alarm-type.urgency-alarm{ color: var(--warning); }
+.alarm-count-cont .alarm-type.urgency-alarm .dot{ background: var(--warning);}
+.alarm-count-cont .alarm-type.less-urgency-alarm{ color: var(--alarm); }
+.alarm-count-cont .alarm-type.less-urgency-alarm .dot{ background: var(--alarm); }
+.alarm-count-cont .alarm-type.disabled{ color: var(--disabled); }
+.alarm-count-cont .alarm-type.disabled .dot{ background: var(--disabled); }
+/*
+ * emergency 알람 - 빨강색
+ */
+.list.emergency-alarm .name-cont:before{ content: '***'; }
+.list.emergency-alarm:before,
+.list.emergency-alarm .alarm-number-cont .icon{
+    background-color: var(--danger);
+    color: var(--danger);
+}
+.list.emergency-alarm .name-cont,
+.list.emergency-alarm .alarm-number-cont{
+    color: var(--danger);
+}
+.list.emergency-alarm:hover {
+    background-color: var(--danger-default-hover);
+    border-color: var(--danger);
+}
+/*
+ * urgency 알람 - 주황색
+ */
+.list.urgency-alarm .name-cont:before{ content: '**'; }
+.list.urgency-alarm:before,
+.list.urgency-alarm .alarm-number-cont .icon{
+    background: var(--warning);
+}
+.list.urgency-alarm .name-cont,
+.list.urgency-alarm .alarm-number-cont{
+    color: var(--warning);
+}
+.list.urgency-alarm:hover {
+    background-color: var(--danger-default-hover);
+    border-color: var(--warning);
+}
+/*
+ * less-urgency 알람 - 노란색
+ */
+.list.less-urgency-alarm .name-cont:before{ content: '*'; }
+.list.less-urgency-alarm:before,
+.list.less-urgency-alarm .alarm-number-cont .icon{
+    background: var(--alarm);
+}
+.list.less-urgency-alarm .name-cont,
+.list.less-urgency-alarm .alarm-number-cont{
+    color: var(--alarm);
+}
+.list.less-urgency-alarm:hover {
+    background-color: var(--danger-default-hover);
+    border-color: var(--alarm);
+}
+/*
+ * vitalize 알람 - 파란색
+ */
+.list.vitalize .name-cont:before,
+.list.default .name-cont:before{
+    content:'';
+    width:24px;
+    height:24px;
+    background: url(/assets/images/theme/thync/logo-blue.png);
+    background-size: cover;
+    margin-right: 12px;
+}
+.list.vitalize:before,
+.list.vitalize .alarm-number-cont .icon{
+    background-color: var(--select);
+    color: var(--select);
+}
+.list.vitalize .name-cont,
+.list.vitalize .alarm-number-cont{
+    color: var(--select);
+}
+.list.vitalize:hover {
+    background-color: var(--primary-default-hover);
+    border-color: var(--select);
+}
+.alarm-count-cont{
+    display: flex;
+    width: fit-content;
+    background: var(--white);
+    padding:6px 16px;
+    border-radius:32px;
+}
+.alarm-count-cont .alarm-type{
+    display: flex;
+    align-items: center;
+    margin-right: 52px;
+    color: var(--disabled);
+    font-size: 14px;
+    font-weight: 500;
+}
+/*
+ * default - stand by
+ */
+.list.default,
+.list.no-device{ background-color: var(--gray-100); }
+.list.default:before,
+.list.default .alarm-number-cont .icon,
+.list.no-device:before,
+.list.disabled:before,
+.list.disabled .alarm-number-cont .icon{
+    background-color: var(--default);
+    color: var(--default);
+}
+.list.default .name-cont,
+.list.default .alarm-number-cont,
+.list.no-device .name-cont,
+.list.no-device .alarm-number-cont,
+.list.disabled .name-cont,
+.list.disabled .patient-info-cont .span:not(.info-name){
+    color: var(--default);
+}
+.list.default:hover,
+.list.no-device:hover{
+    background-color: var(--white);
+    border-color: var(--select);
+}
+.list.default:hover:before,
+.list.no-device:hover:before{
+    width: 8px;
+    height: 100%;
+    border-top: 1px solid var(--select);
+    border-left: 1px solid var(--select);
+    border-bottom: 1px solid var(--select);
+}
+/*
+ * no-device - 웨러러블 장치 없음
+ */
+.list.no-device .alarm-number-cont,
+.list.disabled .alarm-number-cont,
+.list.disabled .patient-info-cont .info-name + .span{
+    visibility: hidden;
+}
+/*
+ * disabled - empty
+ */
+.list.disabled .alarm-cont,
+.list.disabled .battery-cont{ display:none; }
+
+.list.disabled{ background-color: var(--disabled); }
+.list.disabled:hover{
+    background-color: var(--gray-200);
+    border-color: var(--primary);
+}
+.list.disabled:hover .info-name{ color: var(--primary); }
+.list.disabled:hover:before{
+    width: 8px;
+    height: 100%;
+    border-top: 1px solid var(--primary);
+    border-left: 1px solid var(--primary);
+    border-bottom: 1px solid var(--primary);
+}
+
+/* 수동입력조회 팝업 삭제 버튼*/
+#customAlertDeleteAlarmInsert .customAlert

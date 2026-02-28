@@ -1,0 +1,22 @@
+<svg width="40" height="24" viewBox="0 0 40 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="40" height="24" rx="4" fill="#DD1111"/>
+<mask id="path-2-inside-1_723_272" fill="white">
+<path d="M28 7H34V18H28V7Z"/>
+</mask>
+<path d="M28 7H34V18H28V7Z" fill="white"/>
+<path d="M34 18V19H35V18H34ZM28 18H27V19H28V18ZM34 7H33V18H34H35V7H34ZM34 18V17H28V18V19H34V18ZM28 18H29V7H28H27V18H28Z" fill="white" mask="url(#path-2-inside-1_723_272)"/>
+<mask id="path-4-inside-2_723_272" fill="white">
+<path d="M29 6H33V8H29V6Z"/>
+</mask>
+<path d="M29 6V5H28V6H29ZM33 6H34V5H33V6ZM29 6V7H33V6V5H29V6ZM33 6H32V8H33H34V6H33ZM29 8H30V6H29H28V8H29Z" fill="white" mask="url(#path-4-inside-2_723_272)"/>
+<g clip-path="url(#clip0_723_272)">
+<path d="M13.25 17.75C16.4256 17.75 19 15.1756 19 12C19 8.82436 16.4256 6.25 13.25 6.25C10.0744 6.25 7.5 8.82436 7.5 12C7.5 15.1756 10.0744 17.75 13.25 17.75Z" stroke="white" stroke-miterlimit="10"/>
+<path d="M13.2501 15.4001C15.1279 15.4001 16.6501 13.8779 16.6501 12.0001C16.6501 10.1223 15.1279 8.6001 13.2501 8.6001C11.3723 8.6001 9.8501 10.1223 9.8501 12.0001C9.8501 13.8779 11.3723 15.4001 13.2501 15.4001Z" stroke="white" stroke-miterlimit="10"/>
+<path d="M14.3801 5L11.0901 19H12.1101L15.4101 5H14.3801Z" fill="white"/>
+</g>
+<defs>
+<clipPath id="clip0_723_272">
+<rect width="12.5" height="14" fill="white" transform="translate(7 5)"/>
+</clipPath>
+</defs>
+</svg>

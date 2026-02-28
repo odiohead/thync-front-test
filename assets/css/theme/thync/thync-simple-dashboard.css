@@ -1,0 +1,360 @@
+@charset "utf-8";
+
+.dashboard-layout-wrap{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100vh;
+    /*background: var(--dashboard-dark-bg);*/
+    background: #D8D8D8;
+}
+.dashboard-layout-wrap::-webkit-scrollbar{
+    width: 3px;
+}
+.dashboard-layout-wrap::-webkit-scrollbar-thumb{
+    border-radius: 4px;
+    background: rgba(0,0,0.25);
+}
+
+
+.header-dashboard-detail{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 10px 48px 10px 24px;
+    background: linear-gradient(90deg, #002244 0%, #0066BB 100%);
+    color: var(--white);
+    font-weight: var(--font-weight-medium);
+}
+.header-dashboard-detail .left{ align-items: center; }
+.header-dashboard-detail .left .title{ margin-left: 16px; }
+.header-dashboard-detail .logo .img{ width: 64px; }
+.header-dashboard-detail .numbering-list{
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-left: 36px;
+}
+.header-dashboard-detail .numbering-list .li{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width:24px;
+    height: 24px;
+    background: var(--gray-400);
+    border-radius:4px;
+    font-weight: var(--font-weight-bold);
+    color: var(--default);
+}
+.header-dashboard-detail .numbering-list .li.selected{
+    background: var(--white);
+    color: var(--select);
+}
+.header-dashboard-detail .right{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 800px;
+}
+.header-dashboard-detail .right .sub-right {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 310px;
+}
+.header-dashboard-detail .right .sub-left {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 340px;
+}
+.header-dashboard-detail .select-box-type {
+    align-items: center;
+    line-height: 1;
+}
+
+
+
+
+
+
+
+
+.thync-dashboard-main-cont {
+    width:100%;
+    height: calc(100% - 44px);
+    padding: 20px 0 20px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.thync-dashboard-main-cont .dashboard-main-cont{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    place-content: flex-start;
+    height: 100%;
+    /*background: var(--dashboard-dark-bg);*/
+    background: #D8D8D8;
+}
+
+.thync-dashboard-main-cont .layout-cont{
+    border-right: 1px solid var(--select);
+    border-bottom: 1px solid var(--select);
+    transition: all ease-out 0.1s;
+}
+
+
+/*
+ * 레이아웃 style
+ */
+.layout-cont{ position:relative; display:grid; }
+
+
+
+
+
+
+
+
+
+.no-alarm .card-header-view {
+    background: #004488;
+}
+.empty .card-header-view {
+    background: #888888;
+    color: var(--disabled);
+}
+.no-patient-info {
+    width: 296px;
+    height: 160px;
+    background: #BBBBBB;
+    color: #888888;
+}
+
+.patient-card-list {
+    width: 100%;
+    height: 100%;
+    overflow-y: scroll;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 0 20px 0 20px;
+    column-gap: 18px;
+    row-gap: 18px;
+    align-content: flex-start;
+}
+.patient-card-list::-webkit-scrollbar{
+    width: 10px;
+    height: 8px;
+}
+.patient-card-list::-webkit-scrollbar-thumb{
+    border-radius: 10px;
+    background: var(--scroll-bar);
+}
+.patient-card{
+    width: 296px;
+    height: 192px;
+    color: var(--select);
+}
+.patient-card .contents-by-pause .img {
+    display: inline-block;
+    width: 11.25px;
+    height: 15px;
+    mask-image: url(/assets/images/theme/thync/icon/alarm_on.svg);
+    mask-repeat: no-repeat;
+    mask-position: center;
+    mask-size: cover;
+    -webkit-mask-image: url(/assets/images/theme/thync/icon/alarm_on.svg);
+    -webkit-mask-repeat: no-repeat;
+    -webkit-mask-position: center;
+    -webkit-mask-size: cover;
+    background: var(--white);
+    margin-right: 10px;
+    margin-top: 5px;
+    cursor: pointer;
+}
+
+
+
+
+.card-header-view{
+    width: 100%;
+    height: 32px;
+    justify-content: space-between;
+    padding: 4px 16px;
+    border-radius: 4px 4px 0px 0px;
+    color: var(--white);
+}
+.card-header-view .alarm-text{
+    display: flex;
+    width: 192px;
+}
+.card-header-view .alarm-count-text .bell-icon{
+    background: var(--white);
+}
+
+
+.card-patient-info {
+    background: white;
+    border-radius: 0px 0px 4px 4px;
+}
+.card-ward-info {
+    width: 76px;
+    height: 32px;
+    line-height: 32px;
+    padding-left: 16px;
+    border-width: 0px 1px 1px 0px;
+    border-style: solid;
+    border-color: #DDDDDD;
+    overflow: hidden;
+}
+.card-bed-info {
+    width: 60px;
+    height: 32px;
+    line-height: 32px;
+    padding-left: 8px;
+    border-width: 0px 1px 1px 0px;
+    border-style: solid;
+    border-color: #DDDDDD;
+}
+.card-mrn-info {
+    width: 86px;
+    height: 32px;
+    line-height: 32px;
+    padding-left: 9px;
+    border-width: 0px 1px 1px 0px;
+    border-style: solid;
+    border-color: #DDDDDD;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+}
+.card-ews-info, .card-ca-info {
+    width: 74px;
+    height: 32px;
+    line-height: 32px;
+    padding-left: 12px;
+    border-bottom: 1px solid #DDDDDD;
+}
+.no-patient-info .card-ews-info {
+    text-align: right;
+    width: 160px;
+}
+
+.patient-name {
+    width: 136px;
+    height: 40px;
+    line-height: 40px;
+    padding-left: 16px;
+    border-width: 0px 1px 1px 0px;
+    border-style: solid;
+    border-color: #DDDDDD;
+}
+.patient-device-status {
+    width: 160px;
+    height: 40px;
+    border-bottom: 1px solid #DDDDDD;
+    padding: 8px 12px;
+}
+/* 심전도 패치 이미지 */
+.patient-device-info .patient-device-status .img.offline-mc{
+    background: url("/assets/images/theme/thync/mc-offline-unknown.svg") no-repeat;
+}
+.patient-device-info .patient-device-status .img.online-mc{
+    background: url("/assets/images/theme/thync/mc-online-full.svg") no-repeat;
+}
+.patient-device-info .patient-device-status .img.low-battery-mc{
+    background: url("/assets/images/theme/thync/mc-online-low.svg") no-repeat;
+}
+.patient-device-info .patient-device-status .img.lead-off-mc {
+    background: url("/assets/images/theme/thync/mc-lead-off.svg") no-repeat;
+}
+.patient-device-info .patient-device-status .img.disconnect-mc{
+    background: url("/assets/images/theme/thync/mc-disconnect.svg") no-repeat;
+}
+/* 산소포화도 패치 이미지 */
+.patient-device-info .patient-device-status .img.offline-mp{
+    background: url("/assets/images/theme/thync/mp-offline-unknown.svg") no-repeat;
+}
+.patient-device-info .patient-device-status .img.online-mp{
+    background: url("/assets/images/theme/thync/mp-online-full.svg") no-repeat;
+}
+.patient-device-info .patient-device-status .img.low-battery-mp{
+    background: url("/assets/images/theme/thync/mp-online-low.svg") no-repeat;
+}
+.patient-device-info .patient-device-status .img.lead-off-mp {
+    background: url("/assets/images/theme/thync/mp-lead-off.svg") no-repeat;
+}
+.patient-device-info .patient-device-status .img.disconnect-mp{
+    background: url("/assets/images/theme/thync/mp-disconnect.svg") no-repeat;
+}
+/* 체온 패치 이미지 */
+.patient-device-info .patient-device-status .img.offline-mt{
+    background: url("/assets/images/theme/thync/mt-offline-unknown.svg") no-repeat;
+}
+.patient-device-info .patient-device-status .img.online-mt{
+    background: url("/assets/images/theme/thync/mt-online-full.svg") no-repeat;
+}
+.patient-device-info .patient-device-status .img.low-battery-mt{
+    background: url("/assets/images/theme/thync/mt-online-low.svg") no-repeat;
+}
+.patient-device-info .patient-device-status .img.lead-off-mt {
+    background: url("/assets/images/theme/thync/mt-lead-off.svg") no-repeat;
+}
+.patient-device-info .patient-device-status .img.disconnect-mt{
+    background: url("/assets/images/theme/thync/mt-disconnect.svg") no-repeat;
+}
+.patient-device-info .patient-device-status .img{
+    width: 40px;
+    height: 24px;
+    margin-left: 8px;
+}
+.patient-device-info .patient-device-status .img:first-child{
+    margin-left:0px;
+}
+.patient-card .alarm-cont .span{
+    width: 92px;
+    height: 12px;
+}
+
+.vital-info {
+    width: 100%;
+    height: 88px;
+    font-size: 12px;
+}
+.vital-info .vital-info-left {
+    width: 46%;
+    padding: 16px 8px 16px 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.vital-info .vital-info-right {
+    width: 54%;
+    padding: 16px 8px 16px 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card-alarm-contents {
+    display: flex;
+    width: 100%;
+    height: 12px;
+    margin-top: 8px;
+    text-align: left;
+    justify-content: space-between;
+}
+.card-alarm-contents:first-child {
+    margin-top: 0px;
+}
+.card-alarm-contents .p {
+    width: 100%;
+    font-weight: 400;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    line-height: 16px;
+}

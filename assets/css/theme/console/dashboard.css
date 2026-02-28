@@ -1,0 +1,145 @@
+/* 대시보드 전체화면 */
+.ward_dashboard{
+    /* height: 100%; */
+    background: #222;
+}
+
+.ward_dashboard .wrap_inner{
+    min-width: 1080px;
+    padding: 20px;
+    display: flex;
+}
+
+.ward_dashboard .wrap_inner> div> :last-child{
+    margin: 0;
+}
+
+.ward_dashboard .wrap_inner> :nth-child(2){
+    margin: 0 4px;
+}
+
+
+.ward_dashboard .wrap_inner> div > div{
+    width: calc(33% + 3px);
+    height: 112px;
+}
+
+.ward_dashboard .system_title{
+    height: 100%;
+    padding: 32px;
+    margin-bottom: 4px;
+    background: linear-gradient(to right, #004F60, #350039);
+    display: inline-block;
+    position: relative;
+}
+
+.ward_dashboard .system_title div{
+    width: 69px;
+    height: 48px;
+}
+
+.ward_dashboard .system_title div img{
+    width: 100%;
+    height: 100%;
+}
+
+.ward_dashboard .system_title .text_box{
+    width: 100%;
+    margin-left: 43px;
+    color: #fff;
+    position: absolute;
+    top: 30px;
+    left: 100px;
+}
+
+.ward_dashboard .text_box p{
+    font-size: 12px;
+    font-weight: normal;
+}
+
+.ward_dashboard .text_box h1{
+    font-size: 24px;
+    font-weight: 500;
+    font-weight: normal;
+}
+
+.ward_dashboard .text_box h1 span{
+    font-size: 18px;
+    font-weight: normal;
+    vertical-align: middle;
+}
+
+.ward_dashboard .sys_vital{
+    margin-bottom: 4px;
+    display: flex;
+    background: #000;
+    display: inline-block;
+    position: relative;
+}
+
+.ward_dashboard .graph{
+    padding: 8px 16px;
+}
+
+.ward_dashboard .graph_title{
+    margin-bottom: 0px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.ward_dashboard .graph_title p{
+    font-size: 14px;
+    font-weight: normal;
+    color: #fff;
+}
+
+.ward_dashboard .graph div{
+    width: 446px;
+    height: 24px;
+    overflow: hidden;
+}
+
+.ward_dashboard .character> div{
+    display: flex;
+}
+
+.ward_dashboard .character> div> div{
+    width: 72px;
+    height: 56px;
+    padding: 4px 8px;
+}
+
+.ward_dashboard .character .ecg{
+    color: #0F2;
+}
+
+.ward_dashboard .character .sp{
+    color: #0FF;
+}
+
+.ward_dashboard .character .resp{
+    color: #ff0;
+}
+
+.ward_dashboard .character .temp{
+    color: #FF3184;
+}
+
+.ward_dashboard .bell_name{
+    height: auto;
+    font-size: 10px;
+}
+
+.ward_dashboard .bell_num{
+    display: flex;
+    justify-content: space-between;
+}
+
+.ward_dashboard .bell_num div p{
+    font-size: 10px;
+}
+
+.ward_dashboard .bell_num> p{
+    font-size: 24px;
+    align-items: center;
+}

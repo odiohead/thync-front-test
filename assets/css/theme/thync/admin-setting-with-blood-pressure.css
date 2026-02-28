@@ -1,0 +1,54 @@
+@charset "utf-8";
+
+
+.width-blood-pressure .device-register-list .header-info .add-device-count {
+    margin-left: 0;
+}
+.width-blood-pressure .device-register-list .header-info .icon-view {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0px;
+}
+.width-blood-pressure .device-register-list .header-info .icon-view .img {
+    width: 14px;
+    height: 16px;
+}
+.width-blood-pressure .device-register-list .header-info{
+    justify-content: space-between;
+}
+.width-blood-pressure.device-setting .header-info .status-info {
+    display: flex;
+    justify-content: space-between;
+    width: 195px;
+}
+.width-blood-pressure.device-setting .header-info .icon-view {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0px;
+}
+.width-blood-pressure.device-setting .header-info .icon-view .img {
+    width: 14px;
+    height: 16px;
+}
+.width-blood-pressure.device-setting .device-list .list-status-info {
+    width: 432px;
+}
+.width-blood-pressure.device-setting .device-list-ul .device-info-list {
+    width: 405px;
+}
+.width-blood-pressure.device-setting .device-list .list-status-info .checkbox-box .span {
+    margin-left: 3px;
+    width: 23px;
+}
+.width-blood-pressure.device-setting .device-list .list-status-info .check-ward-mod {
+    width: 48px;
+    gap: 2px;
+}
+.width-blood-pressure.device-setting .device-list .list-status-info .check-time-reset {
+    width: 65px;
+}
+.width-blood-pressure.device-setting .device-list .list-status-info .check-delete-btn {
+    width: 55px;
+}

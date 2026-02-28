@@ -1,0 +1,16 @@
+@charset "utf-8";
+
+
+.device-list-view .device-list .patient-info{
+    display: flex;
+    justify-content: space-between;
+}
+
+.device-list-view .device-list .patient-info .blood-pressure-auto-info {
+    font-size: var(--font-size-small);
+    color: var(--default);
+}
+.device-list-view .device-list .patient-info .blood-pressure-auto-time {
+    margin-right: 50px;
+    color: var(--select);
+}

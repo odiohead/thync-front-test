@@ -1,0 +1,189 @@
+
+
+.dashboard_6 .system_title{
+    width: 100% !important;
+}
+.dashboard_6 .patient_monitor{
+    width: 928px !important;
+    height: 273px !important;
+}
+.dashboard_6 .character{
+  /*  position: relative !important;
+    left: 0px !important;
+    top: 0px !important;*/
+
+}
+.dashboard_6 .graph {
+   /* width: 100%;
+    height: auto;
+    border-radius: 4px;*/
+}
+
+
+/*.dashboard_6 .active .graph {*/
+/*    width: 100%;*/
+/*    height: auto;*/
+/*    background: linear-gradient(to right, #DE0076, #CB0000);*/
+/*    border-radius: 4px;*/
+/*}*/
+
+.dashboard_6 .graph div {
+    width: 100%;
+    height: auto;
+    overflow: hidden;
+}
+
+.dashboard_6 .graph div:nth-child(2) {
+  /*  padding-top: 6px !important;
+    height: 160px !important; teo*/
+}
+
+
+.dashboard_6 .character> div{
+    display: flex;
+    float: left;
+    margin-top: 6px;
+}
+
+.dashboard_6 .character> div> div{
+    height: 70px;
+    width: 230px;
+    padding: 4px 8px;
+}
+
+.dashboard_6 .character .ecg{
+    color: #0F2;
+}
+
+.dashboard_6 .character .sp{
+    color: #0FF;
+}
+
+.dashboard_6 .character .resp{
+    color: #ff0;
+}
+
+.dashboard_6 .character .temp{
+    color: #FF3184;
+}
+.dashboard_6 .warning-ews p{
+    font-size: 28px !important;
+}
+.dashboard_6 .bell_name p{
+    height: auto;
+    font-size: 16px;
+}
+
+.dashboard_6 .bell_num{
+    display: flex;
+    height: 40px;
+    justify-content: space-between;
+}
+
+.dashboard_6 .bell_num div p{
+    float: left;
+    font-size: 28px;
+}
+
+.dashboard_6 .bell_num> p{
+
+    font-size: 56px;
+    align-items: center;
+}
+.dashboard_6 .warning-hr> p{
+    font-size: 56px;
+    align-items: center;
+}
+.dashboard_6 .bell_num div p:nth-child(2){
+
+    margin-left: 14px;
+}
+.select_room{
+    display: none;
+}
+.dashboard_6 .select_room{
+    display: none;
+}
+@media ( max-width: 1280px ) {
+
+
+    .dashboard_6 .system_title{
+        width: 1244px !important;
+    }
+
+
+
+    .dashboard_6 .graph div:nth-child(2) {
+       /* padding-top: 6px !important;
+        height: 80px !important; teo */
+    }
+
+
+    .dashboard_6 .character> div{
+        display: flex;
+        float: left;
+        margin-top: 6px;
+    }
+
+    .dashboard_6 .character> div> div{
+        height: 60px;
+        width: 152px;
+        padding: 4px 8px;
+    }
+
+    .dashboard_6 .character .ecg{
+        margin-top: 22px;
+    }
+
+    .dashboard_6 .character .sp{
+        margin-top: 25px;
+    }
+
+    .dashboard_6 .character .resp{
+        margin-top: 25px;
+    }
+
+    .dashboard_6 .character .temp{
+        margin-top: 30px;
+    }
+    .dashboard_6 .warning-ews p{
+        font-size: 20px !important;
+    }
+    .dashboard_6 .warning-ews{
+        margin-top: 25px;
+    }
+    .dashboard_6 .bell_name p{
+        height: auto;
+        font-size: 16px;
+    }
+
+    .dashboard_6 .bell_num{
+        display: flex;
+        height: 20px;
+        justify-content: space-between;
+    }
+
+    .dashboard_6 .bell_num div p{
+        float: left;
+        font-size: 20px;
+    }
+
+    .dashboard_6 .bell_num> p{
+
+        font-size: 28px;
+        align-items: center;
+    }
+    .dashboard_6 .warning-hr> p{
+        font-size: 28px;
+        align-items: center;
+    }
+    .dashboard_6 .bell_num div p:nth-child(2){
+
+        margin-left: 14px;
+    }
+    .dashboard_6 .character .bell{
+        margin-top: 5px;
+    }
+
+
+}

@@ -1,0 +1,57 @@
+@charset "utf-8";
+
+.demo-250122 {
+    opacity: 1;
+    z-index: 100000;
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    color: #0f0;
+    width: 116px;
+}
+.demo-250122 .title-cont {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 48px;
+    padding: 8px 8px 8px 12px;
+    background: var(--dashboard-second-bg);
+    border-bottom: 1px solid var(--primary);
+    font-weight: var(--font-weight-medium);
+    font-size: 24px;
+}
+
+
+
+
+
+.demo-250122 .title-cont, .demo-250122 .wave-cont {
+    border-bottom: 1px solid var(--primary);
+    border-right: 1px solid var(--primary);
+}
+.demo-250122 .wave-cont {
+    height: 112px;
+    background: var(--dashboard-dark-bg);
+    text-align: right;
+    font-size: 64px;
+    line-height: 56px;
+}
+
+.demo-250122 .wave-cont .right {
+    flex: 1;
+    padding: 18px 16px 18px 0;
+}
+
+.demo-250122 .wave-cont .detail-title {
+    margin-bottom: 12px;
+    font-size: var(--font-size-small);
+    font-weight: var(--font-weight-medium);
+    color: #666;
+    line-height: 12px;
+}
+
+.demo-250122 .wave-cont .font-family-bebas {
+    font-family: 'Bebas Neue', cursive;
+}

@@ -1,0 +1,5132 @@
+/*================= 로그인 =================*/
+.main .wrap_inner{
+    width: 360px;
+    margin: 0 auto;
+    padding: 240px 0;
+}
+
+.main .logo{
+    width: 138px;
+    height: 96px;
+    margin: 0 auto 50px;
+}
+
+.main .logo img{
+    width: 100%;
+    height: 100%;
+}
+
+.main .login{
+    width: 360px;
+}
+
+.main .login .input_container input{
+    width: 100%;
+    height: 48px;
+    margin-bottom:16px;
+    padding: 14px 16px;
+    border-radius: 4px;
+    background-color: #eee;
+    font-size: 14px;
+}
+
+.main .check label{
+    cursor: pointer;
+    vertical-align: middle;
+}
+
+.main .check{
+    display: flex;
+    justify-content: space-around;
+}
+
+.main .check input[type="checkbox"]+label span{
+    margin-top: 10px;
+}
+
+.main .check input[type="checkbox"]+label span{
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    margin: -3px 8px 0 0;
+    vertical-align: middle;
+    background: url('/assets/images/theme/console/icon/checkbox.png') no-repeat 0 0px / contain;
+}
+
+.main .check input[type='checkbox']:checked+label span{
+    background: url('/assets/images/theme/console/icon/checkbox_check.png') no-repeat 0 0px / contain;
+}
+
+.main .check input[type="checkbox"]{
+    display: none;
+}
+
+.check .wrap_inner .membership_cont .agree input[type='checkbox']:checked+label p{
+    color: #12203c;
+}
+
+
+.main .login button{
+    width: 176px;
+    height: 48px;
+    margin: 64px auto 0;
+    border-radius: 4px;
+    background: linear-gradient(to right, #004F60, #350039);
+    color: #fff;
+    display: block;
+}
+
+/*================= 간호사 =================*/
+/* 메인 */
+.nurse{
+    min-width: 1880px;
+    display: flex;
+    background-color: #eee;
+}
+
+.nurse .wrap_inner{
+    width: 100%;
+    min-width: 1820px;
+    padding: 40px;
+    display: flex;
+}
+
+.nurse section{
+    border-radius: 8px;
+    background-color: #fff;
+}
+
+.nurse .management{
+    width: 360px;
+    /* height: 100vh; */
+    padding: 16px;
+}
+
+.nurse .management .title> div{
+    margin-bottom: 13px;
+}
+
+.nurse .management .title> div h2{
+    font-size: 16px;
+    color: #007A94;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.nurse .management .title> div> div{
+    width: 16px;
+    height: 16px;
+    margin-right: 15px;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.nurse .management .title> div> div img{
+    width: 100%;
+    height: 100%;
+    filter:invert(39%) sepia(74%) saturate(6980%) hue-rotate(174deg) brightness(90%) contrast(101%);
+}
+
+.nurse .management .title p{
+    font-size: 12px;
+    color: #444;
+}
+
+.nurse .management .management_list{
+    padding: 16px;
+    margin-top: 16px;
+    border-top: 1px solid #eee;
+}
+
+.nurse .management .management_list .list{
+    width: 296px;
+    height: 48px;
+    padding: 16px;
+    border-radius: 4px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.nurse .management .management_list .list:hover{
+    background: #eee;
+    cursor: pointer;
+}
+
+.nurse .management .management_list .list p{
+    font-size: 12px;
+    vertical-align: middle;
+}
+
+.nurse .management .management_list .list div{
+    width: 6px;
+    height: 12px;
+    vertical-align: middle;
+}
+
+.nurse .management .management_list .list.on div img{
+    width: 100%;
+    height: 100%;
+}
+
+.nurse .management .management_list .list.on{
+    background-color: #007A94;
+    color: #fff;
+}
+
+.nurse .management .management_list .list.off{
+    border-bottom: 1px solid #eee;
+}
+
+.nurse .management .management_list .list.off div img{
+    filter: invert(67%) sepia(2%) saturate(15%) hue-rotate(342deg) brightness(91%) contrast(87%);
+}
+
+/* 병동관리 */
+.nurse .left{
+    width: 640px;
+    /* height: fit-content; */
+    padding: 16px;
+    margin: 0 32px;
+}
+
+.nurse .left .title,
+.nurse .right .title{
+    border-bottom: 1px solid #eee;
+    padding: 8px 15px 26px;
+}
+
+.nurse .left .title div,
+.nurse .right .title div{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.nurse .left .title h2,
+.nurse .right .title h2{
+    font-size: 16px;
+    font-weight: 500;
+    color: #007A94;
+    vertical-align: middle;
+}
+
+.nurse .btn_new_ward,
+.nurse .btn_new_device,
+.nurse .btn_use_device{
+    width: 96px;
+    height: 40px;
+    background: none;
+    border-radius: 4px;
+    border:1px solid #007A94;
+    font-size: 14px;
+    color: #007A94;
+    vertical-align: middle;
+}
+
+.nurse .left .title p,
+.nurse .right .title p{
+    font-size: 12px;
+    color: #444;
+}
+
+.nurse .left .cont,
+.nurse .right .cont{
+    padding: 16px;
+    font-size: 12px;
+    display: none;
+}
+
+.nurse .left .cont .ward_list,
+.nurse .right .cont .ward_list{
+    padding: 8px 16px;
+    border-bottom: 1px solid #eee;
+    display: flex;
+}
+
+.nurse .left .cont .ward_list:hover,
+.nurse .right .cont .ward_list:hover{
+    background: #eee;
+    cursor: pointer;
+}
+
+.nurse .left .cont .ward_list .on{
+    background: #007A94;
+    color: #fff;
+}
+
+.nurse .left .cont .ward_list.on{
+    background: #007A94;
+    color: #fff;
+}
+
+.nurse .left .cont .ward_list> p{
+    margin-top: 8px;
+    margin-right: 84px;
+}
+
+.nurse .left .cont .ward_list .ward_count{
+    display: flex;
+}
+
+.nurse .left .cont .ward_list .ward_count p,
+.nurse .right .cont .ward_list .ward_count p{
+    margin-right: 24px;
+    margin-top: 6px;
+}
+
+.nurse .left .cont .ward_list .ward_count span,
+.nurse .right .cont .ward_list .ward_count span{
+    color: #007A94;
+}
+
+.nurse .left .cont .ward_list.on .ward_count span{
+    color: #fff;
+}
+
+.nurse .left .cont .ward_list .btn_list button,
+.nurse .right .cont .ward_list .btn_list button{
+    width: 56px;
+    height: 32px;
+    padding: 4px 0;
+    background: none;
+    border-radius: 4px;
+}
+
+.nurse .left .cont .ward_list .btn_list .btn_modify,
+.nurse .right .cont .ward_list .btn_list .btn_modify{
+    margin:0 6px 0 24px;
+    border:1px solid #007A94;
+    color: #007A94;
+}
+
+.nurse .hospital_room .cont .ward_list .btn_list .btn_modify{
+    margin: 0 6px 0;
+}
+
+.ward .cont .ward_list .btn_list .btn_delete,
+.hospital_room .cont .ward_list .btn_list .btn_delete{
+    border: 1px solid #940045;
+    color: #940045;
+}
+
+.ward .cont .ward_list.on .btn_list .btn_modify{
+    margin:0 6px 0 24px;
+    border: 0;
+    background: #fff;
+}
+
+.ward .cont .ward_list.on .btn_list .btn_delete{
+    background: #fff;
+    border: 0;
+}
+
+.ward .cont .ward_list.on img{
+    width: 100%;
+    height: 100%;
+    filter: brightness(0) invert(1);
+}
+
+.ward .cont .ward_list> :last-child{
+    width: 6px;
+    height: 12px;
+    margin: 11px 0 0 20px;
+}
+
+.ward .cont .ward_list img{
+    width: 100%;
+    height: 100%;
+    filter: invert(67%) sepia(2%) saturate(15%) hue-rotate(342deg) brightness(91%) contrast(87%);
+}
+
+
+/* 병실관리 */
+.nurse .right{
+    width: 640px;
+    /* height: fit-content; */
+    padding: 16px;
+}
+
+.right .title .btn_new_room{
+    width: 96px;
+    height: 40px;
+    background: none;
+    border-radius: 4px;
+    border:1px solid #007A94;
+    font-size: 14px;
+    color: #007A94;
+    vertical-align: middle;
+}
+
+.right .title .btn_new_room:disabled{
+    width: 96px;
+    height: 40px;
+    background: #ccc;
+    border-radius: 4px;
+    border: 0;
+    font-size: 14px;
+    color: #fff;
+    vertical-align: middle;
+}
+
+.hospital_room .cont{
+    height: 592px;
+    overflow-y: scroll;
+}
+
+.hospital_room .cont .ward_list> p{
+    margin-top: 8px;
+    margin-right: 40px;
+}
+
+.hospital_room .cont .ward_list .ward_count{
+    width: 250px;
+    display: flex;
+}
+
+.hospital_room .cont::-webkit-scrollbar{
+    width: 8px;
+}
+
+.hospital_room .cont::-webkit-scrollbar-thumb{
+    height: 17%;
+    border-radius: 10px;
+    background: #ccc;
+}
+
+/* 신규장치등록 */
+.new_device .device_count,
+.return_device .device_count{
+    padding: 8px 48px;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    justify-content: space-between;
+}
+
+.new_device .device_count div,
+.return_device .device_count div{
+    width: 144px;
+    height: 120px;
+    padding: 16px;
+    text-align: center;
+}
+
+.new_device .device_count div p,
+.return_device .device_count div p{
+    font-size: 12px;
+}
+
+.new_device .device_count div h1,
+.return_device .device_count div h1{
+    font-size: 36px;
+    color: #007A94;
+}
+
+.new_device .device_count div .use_line{
+    color: #007A94;
+}
+
+.new_device .device_search,
+.return_device .device_search{
+    padding: 6px;
+}
+
+.selectBox * { box-sizing: border-box; }
+.selectBox{
+    position: relative;
+    width: 160px;
+    height: 36px;
+    margin-right: 8px;
+    border-radius: 4px;
+    background: #eee;
+    cursor: pointer;
+    display: inline-block;
+}
+
+.selectBox:after{
+    content: '';
+    width: 12px;
+    height: 6px;
+    position: absolute;
+    background: url('/assets/images/theme/hconnect/img/under_arrow.svg') no-repeat;
+    top: 48%;
+    right: 15px;
+}
+
+.selectBox .label{
+    display: flex;
+    align-items: center;
+    width: inherit;
+    height: inherit;
+    border: 0 none;
+    outline: 0 none;
+    padding-left: 15px;
+    background: transparent;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 500;
+    color: #000;
+}
+
+.selectBox .optionList{
+    width: 100%;
+    position: absolute;
+    top: 48px;
+    left: 0;
+    font-size: 14px;
+    font-weight: normal;
+    background: #eee;
+    color: #000;
+    overflow: hidden;
+    max-height: 0;
+    transition: .3s ease-in;
+}
+
+.selectBox.active .optionList{
+    max-height: 500px;
+}
+
+.selectBox .optionItem{
+    padding: 5px 15px 5px;
+    transition: .1s;
+}
+
+.selectBox.active .optionList> :first-child{
+    border-top: 1px solid #007A94;
+}
+
+.selectBox .optionlist> :last-child {
+    border-radius:4px;
+}
+
+.nurse .search_container{
+    width: 392px;
+    height: 36px;
+    padding-left: 16px;
+    border-radius: 4px;
+    background: #eee;
+    display: inline-block;
+}
+
+.nurse .search_container input{
+    background: #eee;
+    height: 34px;
+    float: left;
+}
+
+.nurse .search_container input::placeholder{
+    font-size: 12px;
+    color: #ccc;
+}
+
+.nurse .search_container button{
+    float: right;
+    height: 36px;
+    padding: 5px 20px;
+    border-radius: 4px;
+}
+
+.new_device .item_row,
+.return_device .item_row{
+    padding: 3px 0 5px 19px;
+    border-bottom: 1px solid #eee;
+}
+
+.new_device .item_row p,
+.return_device .item_row p{
+    font-size: 12px;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.new_device .item_row .item_name,
+.return_device .item_row .item_name{
+    width: 120px;
+    margin-right: 50px;
+}
+
+.new_device .item_row .item_num,
+.return_device .item_row .item_num{
+    width: 80px;
+    margin-right: 130px;
+}
+
+.new_device .item_row .use_line,
+.return_device .item_row .use_line{
+    width: 60px;
+    margin-right: 38px;
+    color: #007A94;
+}
+
+.new_device .item_row .btn_delete,
+.return_device .item_row .btn_cancel{
+    width: 56px;
+    height: 24px;
+    background: none;
+    border-radius: 4px;
+    border: 1px solid #940045;
+    color: #940045;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.new_device .device_search,
+.return_device .device_search{
+    display: flex;
+}
+
+.new_device .device_search .select_device,
+.return_device .device_search .select_return{
+    width: 160px;
+    height: 36px;
+    margin-right: 8px;
+}
+
+
+.new_device .device_search .device_label,
+.return_device .device_search .return_label{
+    font-size: 12px;
+    font-weight: normal;
+}
+
+
+/* 사용한 장치 반납 */
+.return_device .device_count div h1{
+    color: #000;
+}
+.return_device .device_count div .use_line,
+.return_device .item_row .use_line{
+    color: #940045;
+}
+
+.return_device .title .btn_use_device{
+    border: 1px solid #940045;
+    color: #940045;
+}
+
+
+/* 측정 관리 */
+.nurse .measure_status{
+    width: 744px;
+    margin: 0 32px;
+}
+
+.nurse_measure .wrap_inner{
+    padding: 0;
+}
+
+.nurse_measure .wrap_inner> div{
+    width: 100%;
+    margin: 40px;
+    display: flex;
+}
+
+.nurse_measure .right{
+    width: 536px;
+}
+
+.measure_status .title div{
+    margin-bottom: 13px;
+}
+
+.measure_status .search_container{
+    width: 100%;
+    height: 40px;
+}
+
+.measure_status .search_container input{
+    width: 90%;
+    height: 40px;
+}
+
+.measure_status .search_container button{
+    height: 40px;
+}
+
+.measure_status .select_box{
+    width: 160px;
+    height: 36px;
+    margin: 16px 16px 0 0;
+    display: inline-block;
+}
+
+.measure_status .search_select .ward_label{
+    font-weight: normal;
+}
+
+.measure_status .search_select p{
+    margin-top: 25px;
+    margin-left: 125px;
+    font-size: 12px;
+    display: inline-block;
+}
+
+.measure_status .search_select p span{
+    color: #007A94;
+}
+
+.measure_status .cont .container{
+    /*height: 476px;*/
+    margin-top: 16px;
+    /*overflow-y: scroll;*/
+}
+
+.measure_status .cont .container::-webkit-scrollbar{
+    width: 8px;
+}
+
+.measure_status .cont .container::-webkit-scrollbar-thumb{
+    height: 17%;
+    border-radius: 10px;
+    background: #ccc;
+}
+
+.measure_status .cont .container .status_list{
+    height: 40px;
+    padding: 11px 16px;
+    border-bottom: 1px solid #eee;
+}
+
+.measure_status .cont .container .status_list:hover{
+    background-color: #eee;
+    cursor: pointer;
+}
+
+.measure_status .cont .container .status_list.on{
+    background-color: #007A94;
+}
+
+.nurse .measure_status .cont .container .status_list.on .device_list div{
+    border: 1px solid #fff;
+}
+
+.nurse .measure_status .cont .container .status_list.on p{
+    color: #fff;
+}
+
+.nurse .measure_status .cont .container .status_list.on .btn_list .btn_modify{
+    border: 1px solid #fff;
+}
+
+.measure_status .cont .container .status_list> :first-child{
+    margin-right: 16px;
+}
+
+.measure_status .cont .container .status_list p{
+    margin-right: 40px;
+}
+
+.measure_status .cont .container .status_list p,
+.measure_status .cont .container .status_list .device_list,
+.measure_status .cont .container .status_list .device_list div,
+.measure_status .cont .container .status_list .btn_list{
+    display: inline-block;
+    font-size: 12px;
+}
+
+.measure_status .cont .container .status_list .device_list{
+    display: inline-block;
+    margin-top: -9px;
+    margin-right: 20px;
+}
+
+.nurse .measure_status .cont .container .status_list .device_list div{
+    padding: 7px;
+    border-radius: 4px;
+    border: 1px solid #007A94;
+    background-color: #fff;
+    color: #007A94;
+}
+
+.nurse .measure_status .cont .container .status_list .btn_list{
+    margin-top: -9px;
+}
+
+.nurse .measure_status .cont .container .status_list .btn_list button{
+    width: 48px;
+    height: 32px;
+    border-radius: 4px;
+    background: none;
+    font-size: 12px;
+    background-color: #fff;
+}
+
+.nurse .measure_status .cont .container .status_list .btn_list .btn_modify{
+    border:1px solid #007A94;
+    color: #007A94;
+}
+
+.nurse .measure_status .cont .container .status_list .btn_list .btn_delete{
+    border:1px solid #940045;
+    color: #940045;
+}
+
+.new_hospital .title .btn_new_hospital{
+    width: 96px;
+    height: 40px;
+    padding: 10px 17px;
+    border-radius: 4px;
+    border:1px solid #007A94;
+    background: none;
+    font-size: 14px;
+    color: #007A94;
+}
+
+.new_hospital .hospital_patient input{
+    width: 100%;
+    height: 36px;
+    margin-bottom: 16px;
+    padding: 10px 16px;
+    font-size: 12px;
+    background: #eee;
+    border-radius: 4px;
+}
+
+.new_hospital .hospital_patient input::placeholder{
+    color: #ccc;
+}
+
+.new_hospital .hospital_patient> div{
+    display: flex;
+}
+
+.new_hospital .hospital_patient .patient_info> :first-child{
+    width: 64px;
+    padding: 10px;
+}
+
+.new_hospital .hospital_patient .patient_info .select_sex{
+    width: 80px;
+    height: 36px;
+    margin: 0 16px;
+}
+
+.new_hospital .hospital_patient .patient_info .select_sex .sex_label{
+    color: #ccc;
+}
+
+.new_hospital .hospital_patient .patient_info> :last-child{
+    width: 296px;
+}
+
+.new_hospital .hospital_patient .patient_room .select_ward{
+    width: 160px;
+    height: 36px;
+}
+
+.new_hospital .hospital_patient .patient_room .select_room{
+    width: 160px;
+    height: 36px;
+    margin: 0 16px;
+}
+
+.new_hospital .hospital_patient .patient_room .select_bed{
+    width: 120px;
+    height: 36px;
+}
+
+.new_hospital .cont{
+    border-bottom: 1px solid #eee;
+}
+
+.new_hospital .cont .select_box .label{
+    font-size: 12px;
+    font-weight: normal;
+    color: #000;
+}
+
+.new_hospital .cont> p{
+    margin-top: 12px;
+    font-size: 12px;
+    text-align: right;
+}
+
+.new_hospital .cont> p span{
+    color: #007A94;
+}
+
+.new_hospital .device_room{
+    padding: 16px;
+}
+
+.new_hospital .device_room> div{
+    padding: 16px;
+    display: flex;
+    justify-content: space-between;
+    border-bottom:1px solid #eee;
+}
+
+.new_hospital .device_room> div p{
+    width: 110px;
+    margin-top: 8px;
+    font-size: 12px;
+    vertical-align: middle;
+}
+
+.new_hospital .device_room> div> :first-child{
+    margin-right: 58px;
+}
+
+.new_hospital .device_room> div .btn_list{
+    display: flex;
+    justify-content: space-between;
+    vertical-align: middle;
+}
+
+.new_hospital .device_room> div .btn_list button{
+    width: 64px;
+    height: 32px;
+    border-radius: 4px;
+    background: #fff;
+    font-size: 12px;
+}
+
+.new_hospital .device_room> div .btn_list .btn_modify{
+    margin-right: 8px;
+    border:1px solid #007A94;
+    color: #007A94;
+}
+
+.new_hospital .device_room> div .btn_list .btn_delete{
+    border:1px solid #940045;
+    color: #940045;
+}
+
+.new_hospital .device_room .btn_add{
+    padding: 16px;
+    text-align: right;
+    display: block;
+    cursor: pointer;
+}
+
+.new_hospital .device_room .btn_add a{
+    margin: 0;
+    font-size: 14px;
+    color: #007A94;
+}
+
+.new_hospital .device_room> div{
+    border-bottom: 1px solid #eee;
+}
+
+.modifi_hospital .title .btn_new_hospital{
+    width: 96px;
+    height: 40px;
+    border-radius: 4px;
+    background: #007A94;
+    font-size: 14px;
+    color: #fff;
+}
+
+.modifi_hospital .container .cont{
+    padding: 16px 16px 52px;
+    border-bottom: 1px solid #eee;
+}
+
+.modifi_hospital .cont .hospital_patient input{
+    width: 100%;
+    height: 36px;
+    padding: 0 16px;
+    margin-bottom: 16px;
+    border-radius: 4px;
+    background: #eee;
+    font-size: 12px;
+}
+
+.modifi_hospital .cont .hospital_patient .patient_info{
+    display: flex;
+}
+
+.modifi_hospital .hospital_patient input::placeholder{
+    color: #000;
+}
+
+.modifi_hospital .hospital_patient> div{
+    display: flex;
+}
+
+.modifi_hospital .hospital_patient .patient_info> :first-child{
+    width: 64px;
+    padding: 0 16px;
+}
+
+.modifi_hospital .hospital_patient .patient_info .select_sex{
+    width: 80px;
+    height: 36px;
+    margin: 0 16px;
+}
+
+.modifi_hospital .hospital_patient .patient_info .select_sex .sex_label{
+    font-weight: normal;
+    color: #000;
+}
+
+.modifi_hospital .hospital_patient .patient_info> :last-child{
+    width: 296px;
+}
+
+.modifi_hospital .hospital_patient .patient_room .select_ward{
+    width: 160px;
+    height: 36px;
+}
+
+.modifi_hospital .hospital_patient .patient_room .select_room{
+    width: 160px;
+    height: 36px;
+    margin: 0 16px;
+}
+
+.modifi_hospital .hospital_patient .patient_room .select_bed{
+    width: 120px;
+    height: 36px;
+}
+
+.modifi_hospital .select_box .label{
+    font-size: 12px;
+    font-weight: normal;
+}
+
+
+.modifi_hospital .device_room{
+    padding: 16px;
+}
+
+.modifi_hospital .device_room> div{
+    padding: 16px;
+    display: flex;
+    justify-content: space-between;
+    border-bottom:1px solid #eee;
+}
+
+.modifi_hospital .device_room> div p{
+    width: 110px;
+    margin-top: 8px;
+    font-size: 12px;
+    vertical-align: middle;
+}
+
+.modifi_hospital .device_room> div> :first-child{
+    margin-right: 58px;
+}
+
+.modifi_hospital .device_room> div .btn_list{
+    display: flex;
+    justify-content: space-between;
+    vertical-align: middle;
+}
+
+.modifi_hospital .device_room> div .btn_list button{
+    width: 64px;
+    height: 31px;
+    border-radius: 4px;
+    background: #fff;
+    font-size: 12px;
+}
+
+.modifi_hospital .device_room> div .btn_list .btn_modify{
+    margin-right: 8px;
+    border:1px solid #007A94;
+    color: #007A94;
+}
+
+.modifi_hospital .device_room> div .btn_list .btn_delete{
+    border:1px solid #940045;
+    color: #940045;
+}
+
+.modifi_hospital .device_room .btn_add{
+    padding: 16px;
+    text-align: right;
+    display: block;
+}
+
+.modifi_hospital .device_room .btn_add a{
+    margin: 0;
+    font-size: 14px;
+    color: #007A94;
+}
+
+.modifi_hospital .device_room> div{
+    border-bottom: 1px solid #eee;
+}
+
+
+
+/* 셀렉트 박스 */
+.select_box * { box-sizing: border-box; }
+.select_box {
+    position: relative;
+    width: 120px;
+    height: 48px;
+    border-radius: 4px;
+    background: #eee;
+    cursor: pointer;
+}
+
+.select_box:after {
+    content: '';
+    width: 12px;
+    height: 6px;
+    position: absolute;
+    background: url('/assets/images/theme/hconnect/img/under_arrow.svg') no-repeat;
+    top: 50%;
+    right: 20px;
+}
+
+.select_box.on:after{
+    content: '';
+    width: 12px;
+    height: 6px;
+    position: absolute;
+    background: url('/assets/images/theme/hconnect/img/under_arrow.svg') no-repeat;
+    top: 50%;
+    right: 20px;
+    transform: rotate(180deg);
+    transition: .3s;
+}
+
+.select_box .label {
+    display: flex;
+    align-items: center;
+    width: inherit;
+    height: inherit;
+    border: 0 none;
+    outline: 0 none;
+    padding-left: 15px;
+    background: transparent;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    color: #000;
+}
+
+.select_box .option {
+    width: 100%;
+    position: absolute;
+    top: 48px;
+    left: 0;
+    font-size: 14px;
+    font-weight: normal;
+    background: #eee;
+    color: #000;
+    overflow: hidden;
+    max-height: 0;
+    transition: .3s ease-in;
+}
+
+.select_box.active .ward_option {
+    max-height: 500px;
+}
+
+.select_box .option_item {
+    padding: 5px 15px 5px;
+    transition: .1s ease-in-out;
+}
+
+.select_box.active .ward_option> :first-child{
+    border-top: 1px solid #007A94;
+}
+
+.select_box .ward_option> :last-child {
+    border-radius:4px;
+}
+
+.select_box.on{
+    background: #fff;
+    border:1px solid #ccc;
+    border-bottom: 1px solid #fff;
+    border-bottom-right-radius:0px;
+    border-bottom-left-radius: 0;
+    box-shadow: 3px 3px 6px rgba(0, 0, 0, 0.2);
+}
+
+.select_box.on .optionList{
+    border-bottom-right-radius: 4px;
+    border-bottom-left-radius: 4px;
+    transition: 0;
+}
+
+.select_box .optionList {
+    width: 420px;
+    position: absolute;
+    top: 46px;
+    left: -1px;
+    font-size: 14px;
+    font-weight: normal;
+    background: #fff;
+    border:1px solid #ccc;
+    color: #000;
+    overflow: hidden;
+    max-height: 0;
+    box-shadow: 3px 3px 6px rgba(0, 0, 0, 0.2);
+    display: block;
+}
+
+.select_box .device_option{
+    width: 160px;
+    position: absolute;
+    top: 35px;
+    left: -1px;
+    font-size: 14px;
+    font-weight: normal;
+    background: #fff;
+    border:1px solid #ccc;
+    color: #000;
+    /*overflow: hidden;*/
+    max-height: 500px;
+    box-shadow: 3px 3px 6px rgba(0, 0, 0, 0.2);
+    z-index: 999;
+}
+
+
+
+
+/* 모니터링 */
+.patient_vital{
+    background-color: #444;
+}
+
+.patient_vital .wrap_inner{
+    min-width: 1840px;
+    display: block;
+}
+
+.patient_vital .all_patient{
+    border-radius: 0;
+    background: none;
+}
+
+.patient_vital .all_patient .patient_moniter{
+    background-color: #000;
+    width: 240px;
+    height: 88px;
+    margin-bottom: 8px;
+    padding: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+    display: inline-block;
+    margin-right: 8px;
+}
+
+.patient_vital .all_patient> :last-child{
+    margin: 0;
+}
+
+.patient_vital .all_patient .patient_moniter:hover{
+    background-color: #222;
+}
+
+.patient_vital .all_patient .patient_moniter .patient_info{
+    color: #fff;
+    font-size: 12px;
+    line-height: 17px;
+}
+
+.patient_vital .all_patient .patient_moniter .vital_moniter{
+    margin-top: 7px;
+    display: flex;
+    /* justify-content: space-between; */
+    color: #fff;
+}
+
+.patient_vital .all_patient .patient_moniter .vital_moniter div{
+    width: 40px;
+    height: 48px;
+    padding: 4px;
+    border-radius: 4px;
+    text-align: center;
+}
+
+.patient_vital .all_patient .patient_moniter .vital_moniter div h3{
+    font-size: 12px;
+    font-family: 'Bebas Neue', cursive;
+}
+
+.patient_vital .all_patient .patient_moniter .vital_moniter div p{
+    font-size: 24px;
+    font-family: 'Bebas Neue', cursive;
+}
+
+.patient_vital .all_patient .patient_moniter .vital_moniter .hr{
+    color: #00FF22;
+    margin: 0 4px;
+}
+
+.patient_vital .all_patient .patient_moniter .vital_moniter .sp{
+    color: #00FFFF;
+    margin-right: 4px;
+}
+
+.patient_vital .all_patient .patient_moniter .vital_moniter .resp{
+    color: #EEFF00;
+    margin-right: 4px;
+}
+
+.patient_vital .all_patient .patient_moniter .vital_moniter .temp{
+    color: #FF5499;
+}
+
+.patient_vital .all_patient .patient_moniter .empty_bed{
+    width: 240px;
+    position: relative;
+}
+
+.patient_vital .all_patient .patient_moniter .empty_bed p{
+    float: left;
+    font-size: 12px;
+    color: #444;
+}
+
+.patient_vital .all_patient .patient_moniter .empty_bed div{
+    width: 64px;
+    height: 64px;
+    margin: 3px auto 0 80px;
+}
+
+.patient_vital .all_patient .patient_moniter .empty_bed div img{
+    width: 100%;
+    height: 100%;
+}
+
+.patient_vital .all_patient .patient_moniter .empty_bed .btn_hover{
+    position: absolute;
+    top: -3px;
+    left: 50%;
+    margin-left: -40px;
+    opacity: 0;
+}
+
+.patient_vital .all_patient .patient_moniter .empty_bed .btn_hover:hover{
+    opacity: 1;
+    transition: .3s;
+}
+
+.patient_vital .all_patient .patient_moniter.active{
+    background-color: #f00;
+}
+
+.patient_vital .all_patient .patient_moniter.active .vital_moniter .ews{
+    background-color: #fff;
+    color: #f00;
+}
+
+.patient_vital .all_patient .patient_moniter.active .vital_moniter .hr{
+    background-color: #fff;
+    color: #f00;
+}
+
+/* 모니터링- 병실별 보기 */
+.patient_vital .wrap_inner{
+    /* width: auto; */
+}
+
+.patient_vital .wrap_inner> .container{
+    width: auto;
+    height: 780px;
+    padding-right: 25px;
+    overflow-y: scroll;
+}
+
+.patient_vital .wrap_inner> .container::-webkit-scrollbar{
+    width: 8px;
+}
+
+.patient_vital .wrap_inner> .container::-webkit-scrollbar-thumb{
+    height: 17%;
+    border-radius: 10px;
+    background: #ccc;
+}
+
+.patient_vital .room_view{
+    margin-bottom: 8px;
+}
+
+.patient_vital .room_view .container{
+    width: fit-content;
+    padding: 8px 0 8px 32px;
+    background: linear-gradient(to right, #007A94,#003D4A);
+    border-radius: 8px;
+    display: flex;
+}
+
+.patient_vital .room_view .pateint_room{
+    width: 140px;
+    height: 64px;
+    margin: 12px 48px 0 0;
+    display: inline-block;
+}
+
+.patient_vital .room_view .pateint_room .room_num{
+    display: flex;
+    justify-content: space-between;
+}
+
+.patient_vital .room_view .pateint_room .room_num p{
+    font-size: 24px;
+    line-height: 35px;
+    color: #fff;
+}
+
+.patient_vital .room_view .pateint_room .room_count p{
+    font-size: 14px;
+    color: #fff;
+    display: inline-block;
+}
+
+.patient_vital .room_view .pateint_room .room_num .btn_setting{
+    width: 32px;
+    height: 32px;
+    background: none;
+}
+
+.patient_vital .room_view .pateint_room .room_num .btn_setting:hover{
+    background: #004f60;
+    border-radius: 4px;
+}
+
+.patient_vital .room_view .patient_moniter{
+    margin-bottom:0;
+}
+
+
+/* 모니터링 환자 선택 */
+.monitoring_patient section{
+    background: none;
+}
+
+.monitoring_patient .patient{
+    padding: 0;
+}
+
+.monitoring_patient .btn_list button{
+    width: 100%;
+    margin-bottom: 16px;
+    height: 72px;
+    border-radius: 8px;
+}
+
+.monitoring_patient .btn_list .btn_alarm{
+    font-size: 24px;
+    text-align: center;
+}
+
+.monitoring_patient .btn_list .btn_alarm{
+    background: #ccc;
+    color: #eee;
+}
+
+.monitoring_patient .btn_list .btn_alarm_red{
+    font-size: 24px;
+    color: #fff;
+    background: linear-gradient(to right, #940045,#4A0000);
+    display: none;
+}
+
+.monitoring_patient .emergency_list{
+    width: 360px;
+    display: none;
+}
+
+.monitoring_patient .emergency_list .response{
+    font-size: 24px;
+    color: #007A94;
+    background: #fff;
+    border: 1px solid #007A94;
+}
+
+.monitoring_patient .emergency_list .circum{
+    padding: 16px;
+    background: linear-gradient(to right, #940045,#4A0000);
+    font-size: 16px;
+    color: #fff;
+}
+
+.monitoring_patient .emergency_list .circum span{
+    font-size: 12px;
+}
+
+.monitoring_patient .patient> .container{
+    height: 630px;
+    background-color: #fff;
+    border-radius: 8px;
+}
+
+.monitoring_patient .patient .title{
+    padding: 32px 32px 26px;
+}
+
+.monitoring_patient .patient .title p{
+    display: inline-block;
+}
+
+.monitoring_patient .patient .title> :last-child{
+    float: right;
+}
+
+.monitoring_patient .patient .title::after{
+    content: '';
+    display: block;
+    clear: both;
+}
+
+.monitoring_patient .patient .container .container{
+    padding:0 16px 16px;
+}
+
+.monitoring_patient .management_list{
+    margin: 0;
+    padding: 24px 8px;
+}
+
+.monitoring_patient .management_list .list{
+    width: 100%;
+}
+
+.monitoring_patient .patient .management_list .list.off div img{
+    filter: none;
+}
+
+.monitoring_patient .vital_chart{
+    width: 1316px;
+    height: 720px;
+    margin-left: 32px;
+}
+
+.monitoring_patient .vital_chart .title{
+    width: 100%;
+    height: 40px;
+    padding: 11px 16px;
+    background: linear-gradient(to right, #004F60, #350039);
+    border-radius: 8px 8px 0 0;
+}
+
+.monitoring_patient .vital_chart .title p{
+    display: inline-block;
+    font-size: 12px;
+    color: #fff;
+}
+
+.monitoring_patient .vital_chart .title> p{
+    margin-right: 56px;
+}
+
+.monitoring_patient .chart_time{
+    display: inline-block;
+    float: right;
+}
+
+.monitoring_patient .vital_chart .title::after{
+    content: '';
+    display: block;
+    clear: both;
+}
+
+.monitoring_patient .vital_chart .cont{
+    height: 680px;
+    padding: 32px;
+    background: #000;
+    border-radius: 0 0 8px 8px;
+}
+
+.monitoring_patient ul.tabs li{
+    width: 144px;
+    height: 40px;
+    padding: 10px 15px;
+    margin-right: 8px;
+    border-radius: 4px;
+    background: #888;
+    font-size: 14px;
+    font-weight: normal;
+    text-align: center;
+    color: #222;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.monitoring_patient ul.tabs li.current{
+    background: #007A94;
+    color: #fff;
+}
+
+.monitoring_patient .tab-content{
+    display: none;
+    padding: 32px 15px;
+}
+
+.monitoring_patient .tab-content.current{
+    display: inherit;
+}
+
+.monitoring_patient .ecg,
+.monitoring_patient .sp,
+.monitoring_patient .resp,
+.monitoring_patient .control{
+    display: flex;
+    justify-content: space-between;
+}
+
+.monitoring_patient .ecg p{
+    color: #00FF22;
+}
+
+.monitoring_patient .sp p{
+    color: #00FFFF;
+}
+
+.monitoring_patient .resp p{
+    color: #FFEE00;
+}
+
+.monitoring_patient .ecg_graph> div,
+.monitoring_patient .sp_graph> div,
+.monitoring_patient .resp_graph> div{
+    margin-top: 20px;
+}
+
+.monitoring_patient .bell{
+    width: 160px;
+    height: 104px;
+    padding: 8px 16px;
+}
+
+.monitoring_patient .bell> div{
+    display: flex;
+}
+
+.monitoring_patient .bell_name{
+    display: flex;
+    justify-content: space-between;
+}
+
+.monitoring_patient .bell_name p{
+    font-size: 14px;
+}
+
+.monitoring_patient .bell_name input[type="checkbox"],
+.monitoring_patient .bell_name input[type="checkbox"]{
+    display: none;
+}
+
+.monitoring_patient .bell_name input[type="checkbox"]+label span{
+    margin-top: 10px;
+}
+
+.monitoring_patient .ecg .bell_name input[type="checkbox"]+label span{
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+    margin: 0px 0px 0 0;
+    vertical-align: middle;
+    background: url('/assets/images/theme/console/icon/btn_alarmOn.svg') no-repeat 0 0px;
+    filter: invert(57%) sepia(94%) saturate(2086%) hue-rotate(86deg) brightness(114%) contrast(120%);
+}
+
+.monitoring_patient .sp .bell_name input[type="checkbox"]+label span{
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+    margin: 0px 0px 0 0;
+    vertical-align: middle;
+    /*background: url('/assets/images/theme/console/icon/btn_sp_alarm.png') no-repeat;*/
+}
+
+.monitoring_patient .resp .bell_name input[type="checkbox"]+label span{
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+    margin: 0px 0px 0 0;
+    vertical-align: middle;
+    /*background: url('/assets/images/theme/console/icon/btn_resp_alarm.png') no-repeat 0 0px;*/
+}
+
+.monitoring_patient .bell_name input[type='checkbox']:checked+label span{
+    background: url('/assets/images/theme/console/icon/btn_mute_off.png') no-repeat 0 0px / contain;
+    filter: none;
+}
+
+.monitoring_patient .bell_namek input[type="checkbox"]{
+    display: none;
+}
+
+.monitoring_patient .bell_num{
+    display: flex;
+    justify-content: space-between;
+}
+
+.monitoring_patient .bell_num> div{
+    align-self: center;
+}
+
+.monitoring_patient .control{
+    margin-bottom: 39px;
+}
+
+.monitoring_patient .control> div:not(.temp){
+    display: flex;
+}
+
+.monitoring_patient .control .ews{
+    width: 88px;
+    padding: 16px;
+    color: #fff;
+}
+
+.monitoring_patient .control .ews .bell_name p{
+    margin-right: 7px;
+}
+
+.monitoring_patient .control .ews .bell_num{
+    width: 50px;
+    margin-left: 20px;
+    display: flex;
+    justify-content: initial;
+}
+
+.monitoring_patient .control .ews .bell_num> div{
+    margin-top: -4px;
+}
+
+.monitoring_patient .control .ews .bell_num> p{
+    margin-right: 8px;
+}
+
+.monitoring_patient .control .bell_name input[type="checkbox"]+label span{
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+    margin: 0px 0px 0 0;
+    vertical-align: middle;
+    /*background: url('/assets/images/theme/console/icon/btn_alarmOn.svg') no-repeat 0 0px;*/
+}
+
+.monitoring_patient .control .bell_name input[type='checkbox']:checked+label span{
+    background: url('/assets/images/theme/console/icon/btn_mute_off.png') no-repeat 0 0px;
+    filter: none;
+}
+
+.monitoring_patient .mmhg{
+    width: 260px;
+    padding: 16px;
+    margin: 0 72px 0 64px;
+    color: #fff;
+}
+
+.monitoring_patient .time div{
+    width: 15px;
+    height: 15px;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.monitoring_patient .time p{
+    margin-top: -2px;
+    margin-right: 8px;
+    font-size: 11px;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.monitoring_patient .pulse{
+    width: 160px;
+    padding: 16px;
+    color: #00FFFF;
+}
+
+.monitoring_patient .pulse .time p{
+    margin: 0 4px 0 0;
+}
+
+.monitoring_patient .pulse .time> :last-child {
+    margin-right: 0px;
+}
+
+.monitoring_patient .temp{
+    width: 160px;
+    padding: 16px;
+    color: #FF3184;
+}
+
+
+.monitoring_patient .temp .bell_name input[type="checkbox"]+ label span{
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+    margin: 0px 0px 0 0;
+    vertical-align: middle;
+    /*background: url('/assets/images/theme/console/icon/btn_temp_alarm.png') no-repeat 0 0px;*/
+
+}
+
+.monitoring_patient .temp .bell_name input[type='checkbox']:checked+label span{
+    background: url('/assets/images/theme/console/icon/btn_mute_off.png') no-repeat 0 0px;
+    filter: none;
+}
+
+/* tabular trend */
+.monitoring_patient .tabular_table .table_title{
+    height: 32px;
+    padding: 7px 16px;
+    background: #222;
+}
+
+.monitoring_patient .tabular_table .table_title p {
+    margin-right: 83px;
+    display: inline-block;
+    font-size: 12px;
+    color: #ccc;
+}
+
+.monitoring_patient .tabular_table .table_title .hr{
+    margin-right: 51px;
+}
+
+.monitoring_patient .tabular_table .table_title .temp{
+    padding: 0;
+}
+
+.monitoring_patient .tabular_table .table_title .ews{
+    margin-right: 55px;
+}
+
+.monitoring_patient .tabular_table .table_title .spo{
+    margin-right: 60px;
+}
+
+.monitoring_patient .tabular_table .table_content{
+    height: 32px;
+    padding: 8px 16px 7px;
+    border-bottom: 1px solid #888;
+}
+
+.monitoring_patient .tabular_table .table_content div{
+    display: inline-block;
+}
+
+.monitoring_patient .tabular_table .table_content p{
+    font-size: 12px;
+    color: #ccc;
+    display: inline-block;
+}
+
+.monitoring_patient .tabular_table .table_content .date_time{
+    margin-right: 40px;
+}
+
+.monitoring_patient .tabular_table .table_content .hr{
+    margin-right: 78px;
+}
+
+.monitoring_patient .tabular_table .table_content .temp{
+    margin-right: 85px;
+    padding: 0;
+}
+
+.monitoring_patient .tabular_table .table_content .ews{
+    margin-right: 79px;
+}
+
+.monitoring_patient .tabular_table .table_content .spo{
+    margin-right: 99px;
+}
+
+.monitoring_patient .tabular_table .table_page ul{
+    margin-top: 56px;
+    text-align: center;
+}
+
+.monitoring_patient .tabular_table .table_page ul li{
+    display: inline-block;
+    font-size: 11px;
+    color: #888;
+}
+
+.monitoring_patient .tabular_table .table_page ul li.active{
+    color: #fff;
+}
+
+.monitoring_patient .graphical .hr_chart{
+    display: flex;
+}
+
+.monitoring_patient .graphical .hr_chart p{
+    color: #888;
+}
+
+.monitoring_patient .graphical .hr_index p{
+    color: #fff;
+}
+
+.monitoring_patient .graphical .hr_line{
+    width: 1136px;
+    margin-bottom: 31px;
+    border-bottom: 1px solid #eee;
+}
+
+
+/* 모니터링 경보 warning */
+.warning .tabs{
+    margin-bottom: 32px;
+}
+
+.warning .btn_alarm{
+    display: none;
+}
+
+.warning .patient .btn_list .btn_alarm_red{
+    display: block;
+}
+
+.warning .tab-content{
+    padding: 0;
+}
+
+.warning .vital_chart .title{
+    background: linear-gradient(to right, #940045, #4A0000);
+}
+
+.warning .active .ecg_graph{
+    padding: 8px 16px;
+    background: #f00;
+    border-radius: 8px;
+}
+
+.warning .cont .active .bell{
+    background: #f00;
+    border-radius: 8px;
+}
+
+.warning .cont .active .bell_name p{
+    color: #fff;
+}
+
+.warning .cont .active .bell_num p{
+    color: #fff;
+}
+
+.warning .cont .active .bell_name input[type="checkbox"]+ label span{
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+    margin: -3px 8px 0 0;
+    vertical-align: middle;
+    background: url('/assets/images/theme/console/icon/btn_alarmOn.svg') no-repeat 0 0px / contain;
+    filter: invert(0) sepia(0%) saturate(0%) hue-rotate(223deg) brightness(108%) contrast(101%);
+}
+
+.warning .cont .active .bell_name input[type="checkbox"]:checked+label span{
+    background: url('/assets/images/theme/console/icon/btn_mute_off.png') no-repeat 0 0px / contain;
+    filter: none;
+}
+
+.warning .cont .control .active{
+    height: 136px;
+    background: #f00;
+    border-radius: 8px;
+}
+
+.warning .cont .control .active input[type="checkbox"]+ label span{
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+    margin: -3px 8px 0 0;
+    vertical-align: middle;
+    background: url('/assets/images/theme/console/icon/btn_alarmOn.svg') no-repeat 0 0px / contain;
+    filter: invert(0) sepia(0%) saturate(0%) hue-rotate(223deg) brightness(108%) contrast(101%);
+}
+.warning .cont .control .active input[type="checkbox"]:checked+label span{
+    background: url('/assets/images/theme/console/icon/btn_mute_off.png') no-repeat 0 0px / contain;
+    filter: none;
+}
+
+
+
+
+
+/* arteriotony */
+.arteriotony .arteriotony_input{
+    width: 1312px;
+    height: 720px;
+    padding: 16px 80px 32px 32px;
+    margin-left: 32px;
+    background-color: #fff;
+    display: flex;
+}
+
+.arteriotony .arteriotony_input .manual_input{
+    width: 568px;
+}
+
+.arteriotony .arteriotony_input .manual_input .title{
+    margin-bottom: 48px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.arteriotony .arteriotony_input .title h2{
+    margin-top: 16px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #007A94;
+}
+
+.arteriotony .arteriotony_input .btn_arte_check{
+    width: 120px;
+    height: 40px;
+    border-radius: 4px;
+    background-color: #007A94;
+    font-size: 14px;
+    color: #fff;
+}
+
+.arteriotony .arteriotony_input .btn_arte_check:hover{
+    background-color: #004F60;
+}
+
+.arteriotony .form_arter{
+    height: 576px;
+    padding: 32px 32px 40px;
+    border-radius: 8px;
+    background-color: #eee;
+}
+
+.arteriotony .form_arter .arter_title{
+    width: 100%;
+    padding-bottom: 24px;
+    margin-bottom: 23px;
+    border-bottom: 1px solid #007a94;
+}
+
+.arteriotony .form_arter h2{
+    font-size: 16px;
+}
+
+.arteriotony .form_arter> div> div{
+    margin-bottom: 32px;
+}
+
+.arteriotony .form_arter .arter_input> :nth-child(2){
+    margin: 0;
+}
+
+.arteriotony .form_arter .arter_input> div> h2{
+    margin-bottom: 16px;
+}
+
+.arteriotony .form_arter input{
+    width: 100%;
+    height: 48px;
+    padding: 12px 24px;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.arteriotony .form_arter .pulse{
+    width: 100%;
+    padding: 64px 0 0 0;
+}
+
+.arteriotony .form_arter .pulse .arter_title{
+    width: 100%;
+    margin-bottom: 16px;
+}
+
+.arteriotony .form_arter .pulse .arter_title h2{
+    margin-bottom: 0;
+}
+
+.arteriotony .form_arter .pulse> div{
+    margin: 0;
+}
+
+.arteriotony .form_arter .pulse> div h2{
+    margin-bottom: 16px;
+    color: #000;
+}
+
+.arteriotony .pre_record{
+    margin-left: 55px;
+}
+
+.arteriotony .pre_record .title{
+    margin-bottom: 56px;
+}
+
+.arteriotony .record_table{
+    width: 568px;
+}
+
+.arteriotony .table_title{
+    width: 100%;
+    height: 48px;
+    padding: 16px 16px 14px;
+    border-bottom: 1px solid #eee;
+}
+
+.arteriotony .table_title p{
+    margin-right: 22px;
+    font-size: 12px;
+    display: inline-block;
+}
+
+.arteriotony .table_title :first-child{
+    margin-right: 105px;
+}
+
+.arteriotony .table_title :nth-child(3){
+    margin-right: 39px;
+}
+
+.arteriotony .table_body> div{
+    height: 48px;
+    padding: 8px 16px;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    justify-content: space-between;
+}
+
+.arteriotony .table_body> div .text_box{
+    padding: 8px 0 0;
+}
+
+.arteriotony .table_body> div> div p{
+    margin-right: 26px;
+    font-size: 12px;
+    display: inline-block;
+}
+
+.arteriotony .table_body> div> div> :first-child{
+    margin-right: 0;
+}
+
+.arteriotony .table_body> div> :first-child> :last-child{
+    margin-right: 0;
+}
+
+.arteriotony .table_body> div .btn_list{
+    display: flex;
+}
+
+.arteriotony .table_body> div .btn_list button{
+    width: 80px;
+    height: 32px;
+    border-radius: 4px;
+    background-color: #fff;
+    font-size: 12px;
+}
+
+.arteriotony .table_body> div .btn_list .btn_modify{
+    border: 1px solid #007A94;
+    color: #007A94;
+}
+
+.arteriotony .table_body> div .btn_list .btn_delete{
+    margin-left: 8px;
+    border: 1px solid #940045;
+    color: #940045;
+}
+
+.arteriotony .table_page{
+    margin-top: 15px;
+    text-align: center;
+}
+
+.arteriotony .table_page ul li{
+    font-size: 12px;
+    color: #888;
+    display: inline-block;
+}
+
+.arteriotony .table_page ul> :nth-child(2){
+    margin: 0 2px 0 3px;
+}
+
+.arteriotony .table_page ul> :nth-child(15){
+    margin: 0 3px 0 2px;
+}
+
+.arteriotony .table_page ul li.active{
+    color: #007A94;
+}
+
+/* 대시보드 */
+.dashboard .taget_list{
+    width: 360px;
+    height: 720px;
+    margin: 0;
+}
+
+.dashboard .taget_list .title{
+    margin-bottom: 13px;
+}
+
+.dashboard .taget_list .title div{
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.dashboard .taget_list .title div img{
+    filter: invert(57%) sepia(50%) saturate(4029%) hue-rotate(176deg) brightness(69%) contrast(54%);
+}
+
+.dashboard .taget_list .title div div{
+    width: 16px;
+    height: 12px;
+}
+
+.dashboard .taget_list .title h2{
+    margin: 0 0 0 15px;
+}
+
+/* 대시보드 아코디언 */
+.dashboard .select_head{
+    padding: 14px 0 14px 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.dashboard label{
+    display: flex;
+    align-items: center;
+}
+
+.dashboard input{
+    display: none;
+}
+
+.dashboard input[type="checkbox"]+label p{
+    font-size: 12px;
+}
+
+.dashboard input[type="checkbox"]+label span{
+    margin-top: 10px;
+}
+
+.dashboard input[type="checkbox"]+ label span{
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+    margin: -3px 16px 0 0;
+    vertical-align: middle;
+    background: url('/assets/images/theme/console/icon/checkbox.png') no-repeat 0 0px / contain;
+}
+
+.dashboard input[type='checkbox']:checked+label span{
+    background: url('/assets/images/theme/console/icon/checkbox_check.png') no-repeat 0 0px / contain;
+}
+
+.dashboard .select_head .select_box{
+    width: 160px;
+    height: 36px;
+}
+
+.dashboard .select_head .select_box .ward_label{
+    font-size: 12px;
+    font-weight: normal;
+}
+
+.dashboard .select_inner{
+    height: 500px;
+    overflow-y: scroll;
+}
+
+.dashboard .select_inner::-webkit-scrollbar{
+    display: none;
+}
+
+.dashboard .select_inner .ward_count{
+    height: 40px;
+    padding: 8px 16px;
+    border-bottom: 1px solid #eee;
+    position: relative;
+}
+
+.dashboard .select_inner .ward_count::after{
+    content: '';
+    width: 12px;
+    height: 6px;
+    position: absolute;
+    background: url(/assets/images/theme/hconnect/img/under_arrow.svg) no-repeat;
+    top: 50%;
+    right: 20px;
+}
+
+.dashboard .select_inner .ward_count.on::after{
+    content: '';
+    width: 12px;
+    height: 6px;
+    position: absolute;
+    background: url(/assets/images/theme/hconnect/img/under_arrow.svg) no-repeat;
+    top: 50%;
+    right: 20px;
+    transform: rotate(180deg);
+}
+
+.dashboard .patient_info{
+    display: none;
+}
+
+.dashboard .patient_info> div{
+    padding: 8px 50px;
+    border-bottom: 1px solid #eee;
+}
+
+.dashboard .btn_add{
+    width: 104px;
+    height: fit-content;
+    margin: auto 32px;
+    padding: 12px 45px 12px 24px;
+    border-radius: 4px;
+    border: 1px solid #007A94;
+    background: #fff;
+    font-size: 16px;
+    color: #007A94;
+    position: relative;
+}
+
+.dashboard .btn_add::after{
+    content: '';
+    width: 12px;
+    height: 16px;
+    position: absolute;
+    background: url(/assets/images/theme/console/icon/btn_add.svg) no-repeat;
+    top: 16px;
+    right: 24px;
+}
+
+.dashboard .taget_view{
+    width: 1176px;
+    height: 720px;
+}
+
+.dashboard .taget_view .title{
+    border: 0;
+    padding: 0;
+    margin-bottom: 48px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.dashboard .taget_view .title div{
+    align-items: center;
+}
+
+.dashboard .taget_view .title .btn_list button{
+    width: 96px;
+    height: 40px;
+    padding: 11px;
+    border-radius: 4px;
+    font-size: 12px;
+    background: #fff;
+    border: 1px solid #007A94;
+    color: #007A94;
+}
+
+.dashboard .taget_view .btn_first{
+    margin-left: 68px;
+}
+
+.dashboard .taget_view .title .btn_list button.on{
+    background: #007A94;
+    color: #fff;
+}
+
+.dashboard .taget_view .btn_second{
+    margin: 0 32px 0 8px;
+}
+
+.dashboard .taget_view .btn_state{
+    width: 120px;
+    height: 40px;
+    padding: 11px;
+    border-radius: 4px;
+    border: 1px solid #007A94;
+    background: #fff;
+    font-size: 12px;
+    color: #007A94;
+}
+
+.dashboard .inpat{
+    padding: 16px;
+    background: #eee;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.dashboard .inpat> div> :last-child{
+    margin-bottom: 0;
+}
+
+.dashboard .inpat .left,
+.dashboard .inpat .right{
+    width: fit-content;
+    padding: 0;
+    margin: 0;
+}
+
+.dashboard .inpat .account{
+    width: 360px;
+    height: 48px;
+    padding: 17px;
+    margin-bottom: 16px;
+    background: #007A94;
+    color: #fff;
+}
+
+.dashboard .inpat .account p{
+    font-size: 10px;
+    font-weight: normal;
+    text-align: center;
+}
+
+.dashboard .inpat .check_pati{
+    width: 360px;
+    height: 48px;
+    padding: 17px;
+    margin-bottom: 16px;
+    border-radius: 4px;
+    background: #444;
+    display: flex;
+}
+
+.dashboard .inpat .check_pati input{
+    margin-right: 8px;
+    display: block;
+}
+
+.dashboard .inpat .check_pati label{
+    font-size: 10px;
+    color: #fff;
+}
+
+
+/* 대시보드 전체화면 */
+.ward_dashboard{
+    /* height: 100%; */
+    background: #222;
+}
+
+.ward_dashboard .wrap_inner{
+    min-width: 1080px;
+    padding: 20px;
+    display: flex;
+}
+
+.ward_dashboard .wrap_inner> div> :last-child{
+    margin: 0;
+}
+
+.ward_dashboard .wrap_inner> :nth-child(2){
+    margin: 0 4px;
+}
+
+
+.ward_dashboard .wrap_inner> div > div{
+    width: 618px;
+    height: 112px;
+}
+
+.ward_dashboard .system_title{
+    height: 100%;
+    padding: 32px;
+    margin-bottom: 4px;
+    background: linear-gradient(to right, #004F60, #350039);
+    display: inline-block;
+    position: relative;
+}
+
+.ward_dashboard .system_title div{
+    width: 69px;
+    height: 48px;
+}
+
+.ward_dashboard .system_title div img{
+    width: 100%;
+    height: 100%;
+}
+
+.ward_dashboard .system_title .text_box{
+    width: 100%;
+    margin-left: 43px;
+    color: #fff;
+    position: absolute;
+    top: 30px;
+    left: 100px;
+}
+
+.ward_dashboard .text_box p{
+    font-size: 12px;
+    font-weight: normal;
+}
+
+.ward_dashboard .text_box h1{
+    font-size: 24px;
+    font-weight: 500;
+    font-weight: normal;
+}
+
+.ward_dashboard .text_box h1 span{
+    font-size: 18px;
+    font-weight: normal;
+    vertical-align: middle;
+}
+
+.ward_dashboard .sys_vital{
+    margin-bottom: 4px;
+    display: flex;
+    background: #000;
+    display: inline-block;
+    position: relative;
+}
+
+.ward_dashboard .graph{
+    padding: 8px 16px;
+}
+
+.ward_dashboard .graph_title{
+    margin-bottom: 0px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.ward_dashboard .graph_title p{
+    font-size: 14px;
+    font-weight: normal;
+    color: #fff;
+}
+
+.ward_dashboard .graph div{
+    width: 446px;
+    height: 24px;
+    overflow: hidden;
+}
+
+.ward_dashboard .character> div{
+    display: flex;
+}
+
+.ward_dashboard .character> div> div{
+    width: 72px;
+    height: 56px;
+    padding: 4px 8px;
+}
+
+.ward_dashboard .character .ecg{
+    color: #0F2;
+}
+
+.ward_dashboard .character .sp{
+    color: #0FF;
+}
+
+.ward_dashboard .character .resp{
+    color: #ff0;
+}
+
+.ward_dashboard .character .temp{
+    color: #FF3184;
+}
+
+.ward_dashboard .bell_name{
+    font-size: 10px;
+}
+
+.ward_dashboard .bell_num{
+    display: flex;
+    justify-content: space-between;
+}
+
+.ward_dashboard .bell_num div p{
+    font-size: 10px;
+}
+
+.ward_dashboard .bell_num> p{
+    font-size: 24px;
+    align-items: center;
+}
+
+
+
+
+/*================= 응급상황실 =================*/
+.emergency{
+    min-width: 1880px;
+    background-color: #eee;
+}
+
+.emergency .wrap_inner{
+    width: 100%;
+    min-width: 1820px;
+    padding: 40px;
+    display: flex;
+}
+
+.emergency .emergency_recep{
+    width: 480px;
+    height: 360px;
+}
+
+.emergency .emergency_recep .container{
+    padding: 16px;
+    border-radius: 8px;
+    background-color: #fff;
+}
+
+.emergency .emergency_recep .title{
+    padding: 16px;
+    border-bottom: 1px solid #eee;
+}
+
+.emergency .emergency_recep .title> div> div{
+    width: 16px;
+    height: 16px;
+    margin: 6px 16px 0 0;
+}
+
+.emergency .emergency_recep .title> div{
+    display: flex;
+}
+
+.emergency .emergency_recep .title> div h2{
+    font-size: 16px;
+    font-weight: 500;
+    color: #940045;
+}
+
+.emergency .emergency_recep .title .textbox{
+    margin-top: 13px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.emergency .emergency_recep .title .textbox p{
+    font-size: 12px;
+    color: #444;
+}
+
+.emergency .emergency_recep .title .textbox span{
+    color: #940045;
+}
+
+.emergency .emergency_recep .list_container{
+    height: 232px;
+    padding: 16px;
+    overflow-y: scroll;
+}
+
+.emergency .emergency_recep .list_container::-webkit-scrollbar{
+    width: 8px;
+}
+
+.emergency .emergency_recep .list_container::-webkit-scrollbar-thumb{
+    height: 17%;
+    border-radius: 10px;
+    background: #ccc;
+}
+
+.emergency .emergency_recep .list_container .list{
+    width: 400px;
+    height: 64px;
+    border-radius: 4px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.emergency .emergency_recep .list_container .list:hover{
+    background: #eee;
+    cursor: pointer;
+}
+
+.emergency .emergency_recep .list_container .list.on{
+    background-color: #940045;
+}
+
+.emergency .emergency_recep .list_container .list> div{
+    height: 32px;
+    padding: 15px 16px 17px;
+}
+
+.emergency .emergency_recep .list_container .list .now_time{
+    height: 15px;
+    color: #940045;
+}
+
+.emergency .emergency_recep .list_container .list .now_time p{
+    font-size: 10px;
+    display: inline-block;
+}
+
+.emergency .list.on .now_time p{
+    color: #fff;
+}
+
+.emergency .emergency_recep .list_container .list h3{
+    font-size: 12px;
+}
+
+.emergency .emergency_recep .list.on h3{
+    color: #fff;
+}
+
+.emergency .arrival_time{
+    width: 50%;
+    margin-right: 16px;
+}
+
+.emergency .arrival_time span{
+    color: #007A94;
+}
+
+.emergency .list.on .arrival_time span{
+    color: #fff;
+}
+
+.emergency .arrival_time p{
+    font-size: 12px;
+    text-align: right;
+}
+
+.emergency .list.on .arrival_time p{
+    color: #fff;
+}
+
+.emergency .arrival_time h3{
+    font-size: 12px;
+    text-align: right;
+    display: inline-block;
+    position: relative;
+}
+
+.emergency .list.on .arrival_time h3::after{
+    content: '';
+    width: 6px;
+    height: 12px;
+    position: absolute;
+    background: url('/assets/images/theme/hconnect/img/right_arrow.svg') no-repeat 0 0px / contain;
+    top: 3px;
+    right: -16px;
+}
+
+.emergency .arrival_time h3::after{
+    content: '';
+    width: 6px;
+    height: 12px;
+    position: absolute;
+    background: url('/assets/images/theme/console/icon/펼치기_black.png') no-repeat 0 0px / contain;
+    top: 3px;
+    right: -16px;
+}
+
+.emergency .arrival_time> :last-child{
+    float: right;
+}
+
+.emergency .arrival_time::after{
+    content: '';
+    display: block;
+    clear: both;
+}
+
+.emergency .emergency_map{
+    margin-top: 24px;
+}
+
+.emergency .map_title{
+    padding: 24px 32px;
+    background: #fff;
+    border-radius: 8px 8px 0 0;
+    display: flex;
+    justify-content: space-between;
+}
+
+.emergency .map_title h2{
+    font-size: 16px;
+    color: #940045;
+    vertical-align: middle;
+}
+
+.emergency .map_title div{
+    vertical-align: middle;
+}
+
+.emergency .map_title p{
+    font-size: 14px;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.emergency .map_title :first-child span{
+    color: #007A94;
+}
+
+.emergency .map_container{
+    width: 480px;
+    height: 264px;
+}
+
+.emergency  .map_container iframe{
+    width: 100%;
+    height: 100%;
+}
+
+.emergency .patient_status{
+    width: 1192px;
+    height: 720px;
+    padding: 16px 32px 32px;
+    margin-left: 32px;
+    border-radius: 8px;
+    background: #fff;
+}
+
+.emergency .patient_status .title{
+    margin-bottom: 16px;
+    padding-bottom: 25px;
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #eee;
+}
+
+.emergency .patient_status .title h2{
+    font-size: 16px;
+    color: #940045;
+}
+
+.emergency .patient_status .title p{
+    font-size: 12px;
+}
+
+.emergency .patient_status .title div> div{
+    margin-top: 13px;
+    display: flex;
+}
+
+.emergency .patient_status .title div> div> :first-child{
+    margin-right: 16px;
+    color: #940045;
+}
+
+.emergency .patient_status .btn_end{
+    width: 120px;
+    padding: 10px 20px;
+    background: none;
+    border-radius: 4px;
+    border: 1px solid #940045;
+    color: #940045;
+}
+
+.emergency .patient_status .btn_end:hover,
+.emergency .patient_status .btn_call:hover{
+    background: #f5eef1;
+}
+
+.emergency .patient_status .btn_call{
+    width: 180px;
+    padding: 11px 33px;
+    margin: 0 8px 0 32px;
+    background: none;
+    border-radius: 4px;
+    border: 1px solid #940045;
+    color: #940045;
+}
+
+.emergency .patient_status .btn_call img{
+    vertical-align: middle;
+}
+
+.emergency .patient_status .btn_paramedic{
+    width: 180px;
+    padding: 11px 23px;
+    background: #940045;
+    border-radius: 4px;
+    border: 1px solid #940045;
+    color: #fff;
+}
+
+.emergency .patient_status .btn_paramedic:hover{
+    background: #4a0000;
+}
+
+.emergency .patient_status .btn_paramedic img{
+    margin-right: 9px;
+    vertical-align: middle;
+}
+
+.emergency .patient_status .patient_inner{
+    height: 560px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.emergency .patient_status .patient{
+    width: 576px;
+    padding: 16px;
+    overflow-y: scroll;
+}
+
+.emergency .patient_status .patient::-webkit-scrollbar{
+    width: 8px;
+}
+
+.emergency .patient_status .patient::-webkit-scrollbar-thumb{
+    height: 17%;
+    border-radius: 10px;
+    background: #ccc;
+}
+
+.emergency .patient_status .patient h2{
+    margin-bottom: 25px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #940045;
+}
+
+.emergency .patient_status .patient .symptome{
+    width: 100%;
+    padding: 24px 16px;
+    margin-bottom: 16px;
+    border-radius: 8px;
+    background: #eee;
+}
+
+.emergency .patient_status .patient .symptome> h2{
+    color: #000;
+    margin-bottom: 24px;
+    position: relative;
+}
+
+.emergency .patient_status .patient .symptome> h2::after{
+    position: absolute;
+    content: '';
+    width: 32px;
+    height: 4px;
+    background: linear-gradient(to right, #940045, #4A0000);
+    top: -8px;
+    left: 0;
+}
+
+.emergency .patient_status .patient .symptome> div> div{
+    display: flex;
+    justify-content: space-between;
+}
+
+.emergency .patient_status .patient .symptome> div> div> div{
+    width: 256px;
+}
+
+.emergency .patient_status .patient .symptome> div h2{
+    margin-bottom: 16px;
+}
+
+.emergency .patient_status .patient .symptome .injury p{
+    font-size: 14px;
+}
+
+.emergency .patient_status .patient .symptome input[type="checkbox"]+label{
+    font-size: 14px;
+}
+
+.emergency .patient_status .patient .symptome input[type="checkbox"]+label span{
+    margin-top: 10px;
+}
+
+.emergency .patient_status .patient .symptome input[type="checkbox"]+label span{
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+    margin: -3px 8px 0 0;
+    vertical-align: middle;
+    background: url('/assets/images/theme/console/icon/checkbox.png') no-repeat 0 0px / contain;
+}
+
+.emergency .patient_status .patient .symptome input[type='checkbox']:checked+label span{
+    background: url('/assets/images/theme/hconnect/img/emergency/square.png') no-repeat 0 0px / contain;
+}
+
+.emergency .patient_status .patient .symptome input[type="checkbox"]{
+    display: none;
+}
+
+.emergency .patient_status .patient .symptome .sign{
+    padding-top: 24px;
+    display: block;
+}
+
+.emergency .patient_status .patient .symptome .sign> div{
+    width: 300px;
+    display: flex;
+}
+
+.emergency .patient_status .patient .symptome .sign> div> div{
+    margin-right: 44px;
+}
+
+.emergency .patient_status .patient .type .disease{
+    margin-bottom: 24px;
+}
+
+.emergency .patient_status .patient .type .disease> div{
+    display: flex;
+}
+
+.emergency .patient_status .patient .type .disease> :first-child h2{
+    margin-right: 24px;
+    vertical-align: middle;
+}
+
+.emergency .patient_status .patient .type .disease> :first-child input{
+    vertical-align: middle;
+}
+
+.emergency .patient_status .patient .type .disease> :first-child input[type="checkbox"]+label{
+    margin-top: 3px;
+    color: #940045;
+}
+
+.emergency .patient_status .patient .type .disease> :first-child input[type="checkbox"]+label span{
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    margin: -3px 8px 0 0;
+    vertical-align: middle;
+    background: url('/assets/images/theme/console/icon/checkbox.png') no-repeat 0 0px / contain;
+}
+
+.emergency .patient_status .patient .type .disease> :first-child input[type='checkbox']:checked+label span{
+    background: url('/assets/images/theme/hconnect/img/emergency/square.png') no-repeat 0 0px / contain;
+}
+
+.emergency .patient_status .patient .type .disease> :last-child input[type="checkbox"]+label {
+    font-size: 14px;
+    margin-right: 30px;
+}
+
+.emergency .patient_status .patient .type .place{
+    display: block;
+}
+
+.emergency .swiper.part_accident{
+    width: 100%;
+    height: 380px;
+    padding: 20px;
+    background: #fff;
+}
+
+.emergency .patient_status .patient .symptome .part .swiper-scrollbar{
+    width: 490px;
+    background: #ccc;
+}
+
+.emergency .patient_status .patient .symptome .swiper-scrollbar-drag{
+    height: 8px;
+    margin-bottom: 2px;
+    background: #940045;
+}
+
+.emergency .patient_status .patient .assessing .part_container> div{
+    margin-right: 48px;
+}
+
+.emergency .patient_status .patient .assessing .part_container> div:not(.part_front, .part_back, .part_body){
+    margin-top: 56px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .part_body{
+    margin: 44px 0 0 0;
+}
+
+.emergency .patient_status .patient .assessing .part_container input[type="checkbox"]+label{
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+    vertical-align: middle;
+    background: url('/assets/images/theme/hconnect/img/emergency/damage.png') no-repeat 0 0px / contain;
+}
+
+.emergency .patient_status .patient .assessing .part_container input[type='checkbox']:checked+label{
+    background: url('/assets/images/theme/hconnect/img/emergency/damage_toggle.png') no-repeat 0 0px / contain;
+}
+
+
+/* 사고부위 버튼 */
+/* part_front */
+.emergency .patient_status .patient .assessing .part_container .part_front{
+    position: relative;
+    width: 144px;
+    height: 340px;
+    background: url('/assets/images/theme/hconnect/img/emergency/front.png')no-repeat 0 0px / contain;
+}
+
+.emergency .patient_status .patient .assessing .part_container .front_toggle{
+    position: absolute;
+    top: 10px;
+    left: 0;
+}
+
+.emergency .patient_status .patient .assessing .part_container .front_toggle div{
+    position: absolute;
+}
+
+
+/* part_back */
+.emergency .patient_status .patient .assessing .part_container .part_back{
+    position: relative;
+    width: 144px;
+    height: 340px;
+    background: url('/assets/images/theme/hconnect/img/emergency/back.png')no-repeat 0 0px / contain;
+}
+
+.emergency .patient_status .patient .assessing .part_container .back_toggle{
+    position: absolute;
+    top: 10px;
+    left: 0;
+}
+
+.emergency .patient_status .patient .assessing .part_container .back_toggle div{
+    position: absolute;
+}
+
+.emergency .patient_status .patient .assessing .part_container .toggle1{
+    top: -21px;
+    left: 60px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .toggle2{
+    top: 3px;
+    left: 60px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .toggle3{
+    top: 32px;
+    left: 60px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .toggle4{
+    top: 40px;
+    left: 100px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .toggle5{
+    top: 80px;
+    left: 102px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .toggle6{
+    top: 118px;
+    left: 109px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .toggle7{
+    top: 150px;
+    left: 120px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .toggle8{
+    top: 40px;
+    left: 20px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .toggle9{
+    top: 80px;
+    left: 18px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .toggle10{
+    top: 118px;
+    left: 11px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .toggle11{
+    top: 150px;
+    left: 0px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .toggle12{
+    top: 63px;
+    left: 76px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .toggle13{
+    top: 63px;
+    left: 44px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .toggle14{
+    top: 95px;
+    left: 59px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .toggle15{
+    top: 134px;
+    left: 60px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .back_toggle .toggle15{
+    top: 134px;
+    left: 45px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .toggle16{
+    top: 167px;
+    left: 77px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .toggle17{
+    top: 167px;
+    left: 43px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .toggle18{
+    top: 235px;
+    left: 74px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .toggle19{
+    top: 235px;
+    left: 46px
+}
+
+.emergency .patient_status .patient .assessing .part_container .toggle20{
+    top: 291px;
+    left: 74px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .toggle21{
+    top: 291px;
+    left: 45px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .back_toggle .toggle22{
+    top: 134px;
+    left: 75px;
+}
+
+
+/* part_left */
+.emergency .patient_status .patient .assessing .part_container .part_left{
+    position: relative;
+    width: 144px;
+    height: 340px;
+    background: url('/assets/images/theme/hconnect/img/emergency/head left.png')no-repeat 0 0px / contain;
+}
+
+.emergency .patient_status .patient .assessing .part_container .left_toggle{
+    position: absolute;
+    top: 10px;
+    left: 0;
+}
+
+.emergency .patient_status .patient .assessing .part_container .left_toggle div{
+    position: absolute;
+}
+
+.emergency .patient_status .patient .assessing .part_container .left_toggle .toggle1{
+    top: -17px;
+    left: 48px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .left_toggle .toggle2{
+    top: 17px;
+    left: 6px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .left_toggle .toggle3{
+    top: 0px;
+    left: 84px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .left_toggle .toggle4{
+    top: 25px;
+    left: 48px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .left_toggle .toggle5{
+    top: 38px;
+    left: 112px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .left_toggle .toggle6{
+    top: 90px;
+    left: 112px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .left_toggle .toggle7{
+    top: 146px;
+    left: 89px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .left_toggle .toggle8{
+    top: 56px;
+    left: 5px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .left_toggle .toggle9{
+    top: 83px;
+    left: -8px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .left_toggle .toggle10{
+    top: 113px;
+    left: 20px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .left_toggle .toggle11{
+    top: 156px;
+    left: 53px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .left_toggle .toggle12{
+    top: 60px;
+    left: 84px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .left_toggle .toggle13{
+    top: 78px;
+    left: 41px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .left_toggle .toggle14{
+    top: 103px;
+    left: 76px;
+}
+
+/* part_right */
+.emergency .patient_status .patient .assessing .part_container .part_right{
+    position: relative;
+    width: 144px;
+    height: 340px;
+    background: url('/assets/images/theme/hconnect/img/emergency/head right.png')no-repeat 0 0px / contain;
+}
+
+.emergency .patient_status .patient .assessing .part_container .right_toggle{
+    position: absolute;
+    top: 10px;
+    left: 0;
+}
+
+.emergency .patient_status .patient .assessing .part_container .right_toggle div{
+    position: absolute;
+}
+
+.emergency .patient_status .patient .assessing .part_container .right_toggle .toggle1{
+    top: -19px;
+    left: 64px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .right_toggle .toggle2{
+    top: 19px;
+    left: 105px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .right_toggle .toggle3{
+    top: 1px;
+    left: 29px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .right_toggle .toggle4{
+    top: 25px;
+    left: 61px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .right_toggle .toggle5{
+    top: 36px;
+    left: 7px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .right_toggle .toggle6{
+    top: 87px;
+    left: 6px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .right_toggle .toggle7{
+    top: 146px;
+    left: 31px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .right_toggle .toggle8{
+    top: 53px;
+    left: 114px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .right_toggle .toggle9{
+    top: 82px;
+    left: 130px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .right_toggle .toggle10{
+    top: 116px;
+    left: 101px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .right_toggle .toggle11{
+    top: 157px;
+    left: 65px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .right_toggle .toggle12{
+    top: 60px;
+    left: 33px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .right_toggle .toggle13{
+    top: 77px;
+    left: 78px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .right_toggle .toggle14{
+    top: 105px;
+    left: 46px;
+}
+
+/* part_body */
+.emergency .patient_status .patient .assessing .part_container .part_body{
+    position: relative;
+    width: 144px;
+    height: 340px;
+    background: url('/assets/images/theme/hconnect/img/emergency/body.png')no-repeat 0 0px / contain;
+}
+
+.emergency .patient_status .patient .assessing .part_container .body_toggle{
+    position: absolute;
+    top: 10px;
+    left: 0;
+}
+
+.emergency .patient_status .patient .assessing .part_container .body_toggle div{
+    position: absolute;
+}
+
+.emergency .patient_status .patient .assessing .part_container .body_toggle .toggle1{
+    top: 12px;
+    left: 60px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .body_toggle .toggle2{
+    top: 40px;
+    left: 86px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .body_toggle .toggle3{
+    top: 41px;
+    left: 35px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .body_toggle .toggle4{
+    top: 71px;
+    left: 26px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .body_toggle .toggle5{
+    top: 72px;
+    left: 94px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .body_toggle .toggle6{
+    top: 80px;
+    left: 61px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .body_toggle .toggle7{
+    top: 106px;
+    left: 31px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .body_toggle .toggle8{
+    top: 107px;
+    left: 89px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .body_toggle .toggle9{
+    top: 126px;
+    left: 60px;
+}
+
+.emergency .patient_status .patient .assessing .part_container .body_toggle .toggle10{
+    top: 154px;
+    left: 60px;
+}
+
+/* 환자가 없을 경우 */
+.emergency .patient_status .patient .no_patient{
+    height: 64px;
+    padding: 22px 32px;
+    border-radius: 8px;
+    background: #eee;
+    display: none;
+}
+
+.emergency .patient_status .patient .no_patient p{
+    font-size: 14px;
+    color: #888;
+}
+
+
+/* 의식상태 */
+.emergency .patient .symptome_info{
+    margin-top: 24px;
+}
+
+.emergency  .patient .symptome_info .container{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.emergency  .patient .symptome_info .sensorium_check> div,
+.emergency .patient .symptome_info .sensorium_check> div> div:not(.ure_list){
+    margin-bottom: 16px;
+}
+
+.emergency .patient .symptome_info > div input[type="checkbox"]+label span{
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    margin: -3px 8px 0 0;
+    vertical-align: middle;
+    background: url('/assets/images/theme/hconnect/img/emergency/checkbox_border.png') no-repeat 0 0px / contain;
+}
+
+.emergency .patient .symptome_info > div input[type='checkbox']:checked+label span{
+    background: url('/assets/images/theme/hconnect/img/emergency/square.png') no-repeat 0 0px / contain;
+}
+
+.emergency .patient .symptome_info input[type="checkbox"]+label{
+    color: #ccc;
+}
+
+.emergency .patient .symptome_info input[type="checkbox"]+label span{
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    margin: -3px 8px 0 0;
+    vertical-align: middle;
+    background: url('/assets/images/theme/console/icon/checkbox.png') no-repeat 0 0px / contain;
+    color: #eee;
+}
+
+.emergency .patient .symptome_info > div> div input[type='checkbox']:checked+label span{
+    background: url('/assets/images/theme/console/icon/checkbox_check.png') no-repeat 0 0px / contain;
+}
+
+.emergency .patient .symptome_info .double_list{
+    margin-left: 50px;
+    display: flex;
+}
+
+.emergency .patient .symptome_info .double_list> :first-child{
+    margin-right: 20px;
+}
+
+.emergency .patient .symptome_info .unre{
+    display: flex;
+}
+
+.emergency .patient .symptome_info .unre> :first-child{
+    margin-right: 7px;
+}
+
+.emergency .patient .symptome_info .unre .ure_list{
+    margin-top: 5px;
+    margin-left: 0;
+}
+
+.emergency .patient .pupil{
+    width: 50%;
+}
+
+.emergency .patient .pupil .pupil_container,
+.emergency .patient .pupil .pupil_container>div> div{
+    display: flex;
+}
+
+.emergency .patient .pupil .pupil_container{
+    justify-content: space-between;
+}
+
+.emergency .patient .pupil> div h2{
+    font-weight: normal;
+    color: #000;
+}
+
+.emergency .patient .pupil .pupil_container>div> div> label{
+    width: 46px;
+    margin-left: 8px;
+    border-bottom: 1px solid #ccc;
+    font-size: 12px;
+    font-weight: normal;
+    color: #ccc;
+    text-align: right;
+}
+
+.emergency .patient .pupil .pupil_container>div> div> label input{
+    width: 20px;
+    background: none;
+}
+
+.emergency .patient_status .patient .assessing .triage> div{
+    margin-bottom: 16px;
+    display: block;
+}
+
+.emergency .patient .assessing .triage> div> div{
+    margin-bottom: 16px;
+    display: flex;
+}
+
+.emergency .patient .assessing .triage> div> div> :first-child{
+    margin-right: 44px;
+}
+
+.emergency .patient .assessing .triage .triage_time> div{
+    display: flex;
+}
+
+.emergency .patient .assessing .triage .triage_time input{
+    width: 64px;
+    padding: 4px;
+    margin-right: 8px;
+    border: 1px solid #000;
+    border-radius: 4px;
+    text-align: center;
+}
+
+.emergency .patient .first_aid .airway_container{
+    display: flex;
+}
+
+.emergency .patient .first_aid .airway_container> :first-child{
+    margin-right: 44px;
+}
+
+.emergency .patient .first_aid div> div{
+    margin-bottom: 16px;
+}
+
+.emergency .patient .first_aid div .free_airway,
+.emergency .patient .first_aid .airway_container {
+    margin: 0;
+}
+
+
+.emergency .patient .first_aid .right .oxygenation> div{
+    margin: 0;
+}
+
+.emergency .patient .first_aid .right .oxygenation> div,
+.emergency .patient .first_aid .right .oxygenation> div> div{
+    display: flex;
+}
+
+.emergency .patient .first_aid .right .oxygenation div> h2{
+    margin-right: 46px;
+}
+
+.emergency .patient .first_aid .right .oxygenation div> div{
+    width: 100px;
+    padding-bottom: 3px;
+    border-bottom: 1px solid #ccc;
+}
+
+.emergency .patient .first_aid .right .oxygenation input{
+    width: 50px;
+    background: none;
+    text-align: center;
+    color: #ccc;
+}
+
+.emergency .patient .first_aid .right .oxygenation> div p{
+    font-size: 14px;
+    color: #ccc;
+}
+
+/* 환자 바이탈 */
+.emergency .vital{
+    padding: 0 16px;
+    overflow-y: scroll;
+}
+
+.emergency .vital::-webkit-scrollbar{
+    width: 8px;
+}
+
+.emergency .vital::-webkit-scrollbar-thumb{
+    height: 17%;
+    border-radius: 10px;
+    background: #ccc;
+}
+
+.emergency .vital .title{
+    padding: 20px 0;
+    margin: 0;
+    border: 0;
+    display: flex;
+    justify-content: space-between;
+}
+
+.emergency  .vital .title h2{
+    font-size: 16px;
+    color: #940045;
+}
+
+.emergency .vital .title p{
+    font-size: 14px;
+    font-weight: normal;
+    color: #940045;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.emergency .vital .btn_vital{
+    width: 32px;
+    height: 32px;
+    margin-left: 8px;
+    border-radius: 4px;
+    background: #940045;
+    vertical-align: middle;
+}
+
+.emergency .vital .btn_vital:hover{
+    background: #4a0000;
+}
+
+.emergency .vital .vital_monitor{
+    width: 520px;
+    height: 688px;
+    padding: 8px 16px 16px;
+    background: #000;
+    border-radius: 8px;
+}
+
+.emergency .vital .vital_monitor p{
+    font-size: 14px;
+}
+
+.emergency .vital .vital_monitor .bell_num div p{
+    font-size: 18px;
+}
+
+.emergency .vital .vital_monitor .bell_num p {
+    font-size: 48px;
+}
+
+
+.emergency .ecg_graph p{
+    color: #00FF22;
+}
+
+.emergency .sp_graph p{
+    color: #00F6FF;
+}
+
+.emergency .resp_graph p{
+    color: #FFEE00;
+}
+
+.emergency .graph> div{
+    height: 104px;
+}
+
+.emergency .graph> div> div> div{
+    padding: 20px 0;
+}
+
+.emergency .control_inner{
+    display: flex;
+    justify-content: space-between;
+}
+
+.emergency .vital .hr{
+    width: 160px;
+    height: 104px;
+    padding: 8px 16px;
+    color: #00FF22;
+}
+
+.emergency .hr .bell_name{
+    display: flex;
+    justify-content: space-between;
+}
+
+.emergency .hr .bell_name input{
+    display: none;
+}
+
+.emergency .hr .bell_name input[type="checkbox"]+label{
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+    margin: -3px 8px 0 0;
+    vertical-align: middle;
+    background: url('/assets/images/theme/console/icon/btn_alarmOn.svg') no-repeat 0 0px / contain;
+    filter: invert(69%) sepia(77%) saturate(4082%) hue-rotate(86deg) brightness(118%) contrast(116%);
+    cursor: pointer;
+}
+
+.emergency .bell_name input[type='checkbox']:checked+label{
+    background: url('/assets/images/theme/console/icon/btn_mute_off.png') no-repeat 0 0px / contain;
+    filter: none;
+}
+
+.emergency .vital .hr .bell_num{
+    display: flex;
+    justify-content: space-between;
+}
+
+.emergency .bell_num> div{
+    align-items: center;
+}
+
+.emergency .vital .control .sp{
+    width: 160px;
+    height: 104px;
+    padding: 8px 16px;
+    color: #00F6FF;
+}
+
+.emergency .vital .control .sp .bell_name{
+    display: flex;
+    justify-content: space-between;
+}
+
+.emergency .vital .control .sp .bell_name input{
+    display: none;
+}
+
+.emergency .sp .bell_name input[type="checkbox"]+label{
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+    margin: -3px 8px 0 0;
+    vertical-align: middle;
+    background: url('/assets/images/theme/console/icon/btn_sp_alarm.png') no-repeat 0 0px / contain;
+    cursor: pointer;
+}
+
+.emergency .bell_name input[type='checkbox']:checked + label{
+    background: url('/assets/images/theme/console/icon/btn_mute_off.png') no-repeat 0 0px / contain;
+}
+
+.emergency .vital .control .sp .bell_num{
+    display: flex;
+    justify-content: space-between;
+}
+/* 바이탈 정보없음 */
+.emergency .vital .no_signal{
+    width: 100%;
+    height: 64px;
+    padding: 22px 32px;
+    display: none;
+}
+
+.emergency .vital .no_signal p{
+    color: #fff;
+}
+
+.emergency .vital .btn_vital:disabled{
+    background: #ccc;
+}
+
+.emergency .vital .btn_vital:disabled img{
+    filter: invert(29%) sepia(6%) saturate(15%) hue-rotate(2deg) brightness(90%) contrast(87%);
+}
+
+.emergency .vital .title .no_signal_text{
+    color: #888;
+    display: none;
+}
+
+
+/* resp */
+.emergency .patient_status .vital .vital_monitor .control .resp{
+    width: 160px;
+    height: 104px;
+    padding: 8px 16px;
+    color: #FFEE00;
+}
+
+.emergency .patient_status .vital .vital_monitor .control .resp .bell_name{
+    display: flex;
+    justify-content: space-between;
+}
+
+.emergency .patient_status .vital .vital_monitor .control .resp .bell_name input{
+    display: none;
+}
+
+.emergency .patient_status .vital .vital_monitor .control .resp .bell_name input[type="checkbox"]+label{
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+    margin: -3px 8px 0 0;
+    vertical-align: middle;
+    background: url('/assets/images/theme/console/icon/btn_resp_alarm.png') no-repeat 0 0px / contain;
+    cursor: pointer;
+}
+
+.emergency .patient_status .vital .vital_monitor .control .resp .bell_name input[type='checkbox']:checked+label{
+    background: url('/assets/images/theme/console/icon/btn_mute_off.png') no-repeat 0 0px / contain;
+    filter: none;
+}
+
+.emergency .patient_status .vital .vital_monitor .control .resp .bell_num{
+    display: flex;
+    justify-content: space-between;
+}
+
+/* mmhg */
+.emergency .patient_status .vital .vital_monitor .control .mmhg{
+    width: 260px;
+    height: 104px;
+    padding: 8px 16px;
+    color: #fff;
+}
+
+.emergency .patient_status .vital .vital_monitor .control .mmhg .bell_name{
+    display: flex;
+    justify-content: space-between;
+}
+
+.emergency .patient_status .vital .vital_monitor .control .mmhg .bell_name input{
+    display: none;
+}
+
+.emergency .patient_status .vital .vital_monitor .control .mmhg .bell_name input[type="checkbox"]+label{
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+    margin: -3px 8px 0 0;
+    vertical-align: middle;
+    background: url('/assets/images/theme/console/icon/btn_resp_alarm.png') no-repeat 0 0px / contain;
+    cursor: pointer;
+}
+
+.emergency .patient_status .vital .vital_monitor .control .mmhg .bell_name input[type='checkbox']:checked+label{
+    background: url('/assets/images/theme/console/icon/btn_mute_off.png') no-repeat 0 0px / contain;
+    filter: none;
+}
+
+.emergency .patient_status .vital .vital_monitor .control .mmhg .bell_num{
+    display: flex;
+    justify-content: space-between;
+}
+
+.emergency .patient_status .vital .mmhg .time div{
+    display: inline-block;
+}
+
+.emergency .patient_status .vital .mmhg .time p{
+    font-size: 11px;
+    display: inline-block;
+}
+
+/* ews */
+.emergency .patient_status .vital .ews{
+    width: 88px;
+    padding: 16px;
+    color: #fff;
+}
+
+.emergency .patient_status .vital .ews .bell_name{
+    display: flex;
+}
+
+.emergency .patient_status .vital .ews .bell_name p{
+    margin-right: 7px;
+}
+
+.emergency .patient_status .vital .ews .bell_num{
+    width: 50px;
+    margin-left: 20px;
+    display: flex;
+    justify-content: initial;
+}
+
+.emergency .patient_status .vital .ews .bell_num> div{
+    margin-top: -4px;
+}
+
+.emergency .patient_status .vital .vital_monitor .ews .bell_num p {
+    margin-right: 8px;
+    font-size: 48px;
+}
+
+.emergency .patient_status .vital .ews .bell_name input{
+    display: none;
+}
+
+.emergency .patient_status .vital .ews .bell_name input[type="checkbox"]+label{
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+    margin: -3px 8px 0 0;
+    vertical-align: middle;
+    background: url('/assets/images/theme/console/icon/btn_alarmOn.svg') no-repeat 0 0px / contain;
+    cursor: pointer;
+}
+
+.emergency .patient_status .vital .ews .bell_name input[type='checkbox']:checked+label{
+    background: url('/assets/images/theme/console/icon/btn_mute_off.png') no-repeat 0 0px / contain;
+    filter: none;
+}
+
+/* temp */
+.emergency .patient_status .vital .temp{
+    width: 160px;
+    padding: 16px;
+    color: #FF3184;
+}
+
+.emergency .patient_status .vital .temp .bell_name{
+    display: flex;
+    justify-content: space-between;
+}
+
+.emergency .patient_status .vital .temp .bell_name p{
+    margin-right: 7px;
+}
+
+.emergency .patient_status .vital .temp .bell_num{
+    display: flex;
+    justify-content: space-between;
+}
+
+.emergency .patient_status .vital .temp .bell_name input{
+    display: none;
+}
+
+.emergency .patient_status .vital .temp .bell_name input[type="checkbox"]+label span{
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+    margin: -3px 8px 0 0;
+    vertical-align: middle;
+    background: url('/assets/images/theme/console/icon/btn_temp_alarm.png') no-repeat 0 0px / contain;
+    cursor: pointer;
+}
+
+.emergency .patient_status .vital .temp .bell_name input[type='checkbox']:checked+label span{
+    background: url('/assets/images/theme/console/icon/btn_mute_off.png') no-repeat 0 0px / contain;
+    filter: none;
+}
+
+/* pulse */
+.emergency .patient_status .vital .pulse{
+    width: 160px;
+    padding: 16px;
+    color: #00FFFF;
+}
+
+.emergency .patient_status .vital .pulse .time p{
+    margin: 0 4px 0 0;
+}
+
+.emergency .patient_status .vital .pulse .time> :last-child {
+    margin-right: 0px;
+}
+
+.emergency .patient_status .vital .pulse .bell_name{
+    display: flex;
+    justify-content: space-between;
+}
+
+.emergency .patient_status .vital .pulse .bell_name p{
+    margin-right: 7px;
+}
+
+.emergency .patient_status .vital .pulse .bell_num{
+    display: flex;
+    justify-content: space-between;
+}
+
+.emergency .patient_status .vital .pulse .bell_num> div{
+    margin-top: -4px;
+}
+
+.emergency .patient_status .vital .pulse .bell_num div p{
+    font-size: 18px;
+}
+
+.emergency .patient_status .vital .pulse .bell_num p {
+    margin-right: 8px;
+    font-size: 48px;
+}
+
+.emergency .patient_status .vital .pulse .bell_num> div {
+    margin-top: 7px;
+}
+
+.emergency .patient_status .vital .pulse .time div{
+    display: inline-block;
+}
+
+.emergency .patient_status .vital .pulse .time p{
+    font-size: 11px;
+    display: inline-block;
+}
+
+/* 응급상황 사진 및 동영상 */
+.emergency .picture{
+    margin-top: 16px;
+}
+
+.emergency .picture .title{
+    margin: 0;
+    padding: 20px 0;
+    border: 0;
+}
+
+.emergency .picture .title div{
+    width: 107px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.emergency .picture .title h2{
+    font-size: 16px;
+    color: #940045;
+}
+
+.emergency .picture .title p{
+    margin-top: 6px;
+    font-size: 14px;
+    font-weight: normal;
+    color: #940045;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.emergency .picture .title .btn_picture{
+    width: 32px;
+    height: 32px;
+    border-radius: 4px;
+    background: #940045;
+}
+
+.emergency .picture .title .btn_picture:hover{
+    background: #4a0000;
+}
+
+/* 응급사진 없을때 */
+.emergency .no_picture{
+    width: 100%;
+    height: 64px;
+    padding: 22px 32px;
+    border-radius: 8px;
+    background: #eee;
+    display: none;
+}
+
+.emergency .no_picture p{
+    font-size: 14px;
+    color: #888;
+}
+
+.emergency .picture .title .btn_picture:disabled{
+    background: #ccc;
+}
+
+.emergency .picture .title .btn_picture:disabled img{
+    filter: invert(29%) sepia(6%) saturate(15%) hue-rotate(2deg) brightness(90%) contrast(87%);
+}
+
+.emergency .vital .title .no_signal_text{
+    color: #888;
+}
+
+
+/* 슬라이드 */
+.emergency .big_picture{
+    width: 520px;
+    height: 192px;
+}
+
+.emergency .big_picture img,
+.emergency .small_picture img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.emergency .small_picture{
+    width: 520px;
+    margin-top: 12px;
+}
+
+.emergency .small_picture .swiper-slide{
+    width: 95px;
+    height: 95px;
+    cursor: pointer;
+}
+
+.emergency .swiper-slide-thumb-active{
+    border: 4px solid #f00;
+}
+
+/* messasge */
+.message .message_list{
+    width: 1032px;
+    height: 720px;
+    margin: 0;
+    padding: 16px;
+    border-radius: 8px;
+    background: #fff;
+}
+
+.nurse_message .message_list .message_title{
+    padding: 8px 16px 24px;
+    border: 0;
+}
+
+.message .message_title> div,
+.message .title_text{
+    display: flex;
+    justify-content: space-between;
+}
+
+.message .message_list .title_text div{
+    display: initial;
+}
+
+.message .message_title{
+    padding: 8px 16px 24px;
+}
+
+.message .message_title p{
+    font-size: 12px;
+    font-weight: normal;
+    color: #444;
+}
+
+.message .title_text {
+    width: 80px;
+    padding: 10px 0;
+}
+
+.message .title_text div{
+    align-items: center;
+}
+
+.message .title_text div img{
+    margin-top: -4px;
+    vertical-align: middle;
+}
+
+.nurse_message .title_text div img{
+    filter: invert(27%) sepia(53%) saturate(7115%) hue-rotate(175deg) brightness(93%) contrast(102%);
+}
+
+.message .title_text h2{
+    font-size: 16px;
+    font-weight: 500;
+    vertical-align: middle;
+}
+
+.message .btn_message{
+    width: 120px;
+    height: 40px;
+    padding: 12px 13px;
+    border-radius: 4px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.para_message .title_text h2{
+    color: #940045;
+}
+
+.nurse_message .btn_message{
+    background: #007A94;
+}
+
+.nurse_message .title .btn_message p{
+    color: #fff;
+}
+
+.nurse_message .btn_message img{
+    filter: invert(99%) sepia(1%) saturate(0%) hue-rotate(104deg) brightness(112%) contrast(101%);
+}
+
+.para_message .btn_message{
+    background: #940045;
+}
+
+.para_message .btn_message:hover{
+    background: #4A0000;
+}
+
+.para_message .btn_message img{
+    filter: invert(100%) sepia(100%) saturate(0%) hue-rotate(287deg) brightness(106%) contrast(102%);
+}
+
+.message .btn_message p{
+    font-size: 12px;
+    font-weight: normal;
+    vertical-align: middle;
+    color: #fff;
+}
+
+.nurse_message .message_list title{
+    padding: 0;
+}
+
+.message .message_list .search_container{
+    height: 48px;
+    padding: 8px 16px;
+    background: #eee;
+    position: relative;
+}
+
+.nurse_message .message_list .search_container{
+    width: 100%;
+}
+
+.message .message_list .search_container input{
+    width: 480px;
+    height: 32px;
+    padding: 7px 56px 7px 8px;
+    border-radius: 4px;
+    background: #fff;
+}
+
+.message .message_list .search_container input::placeholder{
+    color: #ccc;
+}
+
+.message .message_list .search_container .btn_search{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    right: 50%;
+    width: 48px;
+    height: 32px;
+    margin-right: 16px;
+    border-radius: 4px;
+    background-color: #fff;
+}
+
+.nurse_message .btn_search div{
+    width: 16px;
+    height: 16px;
+    margin: 0 auto;
+}
+
+.para_message .message_list .search_container .btn_search img{
+    filter: invert(77%) sepia(105%) saturate(7178%) hue-rotate(-394deg) brightness(55%) contrast(113%);
+}
+
+.message .talk_list{
+    padding: 16px;
+}
+
+.message .talk_list> div{
+    height: 48px;
+    padding: 18px;
+    border-radius: 4px;
+    border-bottom: 1px solid #eee;
+    cursor: pointer;
+}
+
+.message .talk_list> div:hover{
+    background: #eee;
+}
+
+.message .talk_list p{
+    margin-top: -2px;
+    font-size: 12px;
+}
+
+.message .talk_list> div,
+.message .talk_list .left,
+.message .talk_list .message_info{
+    display: flex;
+    justify-content: space-between;
+}
+
+.message .talk_list .message_bell{
+    width: 10px;
+}
+
+.message .talk_list .list.off .message_bell img{
+    filter: invert(68%) sepia(90%) saturate(863%) hue-rotate(154deg) brightness(93%) contrast(101%);
+}
+
+.message .talk_list .talk_time{
+    width: 130px;
+    margin: 0 16px 0 12px;
+    display: flex;
+}
+
+.message .talk_list .talk_name{
+    width: 100px;
+}
+
+.message .talk_list .list.on{
+    background: #940045;
+}
+
+.nurse_message .talk_list .list.on {
+    background: #007A94;
+}
+
+.message .talk_list .list.on p{
+    color: #fff;
+}
+
+.para_message .talk_list .list.off .message_bell img{
+    filter: invert(77%) sepia(105%) saturate(7178%) hue-rotate(-394deg) brightness(55%) contrast(113%);
+}
+
+/* 대화창 */
+.message .message_talk{
+    width: 640px;
+    height: 720px;
+    margin-left: 32px;
+    background: #fff;
+    border-radius: 8px;
+}
+
+.nurse_message .message_talk{
+    padding: 0;
+}
+
+.message .talk_title{
+    padding: 32px 32px 24px;
+}
+
+.nurse_message .message_talk .title{
+    padding: 32px 32px 24px;
+    border: 0;
+}
+
+.nurse_message .message_talk .title> :first-child{
+    font-size: 16px;
+    font-weight: 500;
+    color: #007A94;
+}
+
+.nurse_message .message_talk .title> :last-child{
+    color: #000;
+}
+
+.message .talk_title> :first-child{
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.message .talk_title :last-child{
+    margin-top: 13px;
+    font-size: 12px;
+    font-weight: normal;
+}
+
+.para_message .message_talk .search_container{
+    height: 48px;
+    padding: 8px 32px;
+    background: linear-gradient(to right, #940045, #4A0000);
+    position: relative;
+}
+
+.nurse_message .message_talk .search_container{
+    width: 100%;
+    height: 48px;
+    padding: 8px 32px;
+    border-radius: 0;
+    background: linear-gradient(to right, #007A94, #003D4A);
+    position: relative;
+}
+
+.message .message_talk .search_container input{
+    width: 360px;
+    height: 32px;
+    padding: 7px 56px 7px 8px;
+    border-radius: 4px;
+    background: #fff;
+}
+
+.nurse_message .message_list .search_container input{
+    height: 32px;
+}
+
+.message .message_talk .search_container input::placeholder{
+    font-size: 12px;
+    font-weight: normal;
+    color: #ccc;
+}
+
+.message .message_talk .search_container .btn_search{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    left: 53%;
+    width: 48px;
+    height: 30px;
+    margin-right: 21px;
+    border-radius: 4px;
+    background-color: #fff;
+}
+
+.nurse_message .message_talk .search_container .btn_search{
+    padding: 0;
+}
+
+.nurse_message .message_talk .search_container .btn_sort{
+    width: 32px;
+    height: 32px;
+    padding: 8px;
+    background: #fff;
+}
+
+.nurse_message .message_talk .search_container .btn_sort div{
+    width: 16px;
+    height: 15px;
+}
+
+
+
+
+/* 채팅 */
+.message .chat_inner{
+    height: 440px;
+    padding: 8px 20px;
+    background: #E3DBE6;
+    overflow-y: scroll;
+}
+
+.nurse_message .chat_inner{
+    background: #C5D8DC;
+}
+
+.message .chat_inner::-webkit-scrollbar{
+    width: 8px;
+}
+
+.message .chat_inner::-webkit-scrollbar-thumb{
+    height: 17%;
+    border-radius: 10px;
+    background: #940045;
+}
+
+.nurse_message .chat_inner::-webkit-scrollbar-thumb{
+    height: 17%;
+    border-radius: 10px;
+    background: #007A94;
+}
+
+.message .chat_me{
+    width: 100%;
+    margin-bottom: 16px;
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: stretch;
+}
+
+.message .chat_me p{
+    font-size: 14px;
+    font-weight: normal;
+}
+
+.message .chat_me .bouble{
+    position: relative;
+    width: fit-content;
+    padding: 14px 16px;
+    background: #940045;
+    border-radius: .4em;
+    color: #fff;
+}
+
+.message .chat_me .bouble:after{
+    content: '';
+    position: absolute;
+    right: 0;
+    top: 40%;
+    width: 0;
+    height: 0;
+    border: 8px solid transparent;
+    border-left-color: #940045;
+    border-right: 0;
+    margin-top: -8px;
+    margin-right: -8px;
+}
+
+.nurse_message .chat_me .bouble{
+    background: #007A94;
+}
+
+.nurse_message .chat_me .bouble:after{
+    content: '';
+    position: absolute;
+    right: 0;
+    top: 40%;
+    width: 0;
+    height: 0;
+    border: 8px solid transparent;
+    border-left-color: #007A94;
+    border-right: 0;
+    margin-top: -8px;
+    margin-right: -8px;
+}
+
+.message .chat_you{
+    width: 100%;
+    margin-bottom: 16px;
+}
+
+.message .chat_you> p{
+    font-size: 12px;
+}
+
+.message .chat_you .bouble{
+    margin: 7px 0;
+    position: relative;
+    width: fit-content;
+    padding: 14px 16px;
+    background: #fff;
+    border-radius: .4em;
+    color: #000;
+}
+
+.message .chat_you .bouble:after{
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 40%;
+    width: 0;
+    height: 0;
+    border: 8px solid transparent;
+    border-right-color: #fff;
+    border-left: 0;
+    margin-top: -8px;
+    margin-left: -8px;
+}
+
+.message .chat_window{
+    height: 122px;
+    padding: 16px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.message .chat_window textarea{
+    width: 90%;
+}
+
+.message .chat_window textarea::placeholder{
+    font-size: 14px;
+    color: #ccc;
+}
+
+.message .chat_window .btn_send{
+    width: 48px;
+    height: 32px;
+    border-radius: 4px;
+    background: #940045;
+    font-size: 14px;
+    color: #fff;
+}
+
+.nurse_message .chat_window .btn_send{
+    background: #007A94;
+}
+
+.nurse_message .start_clinic{
+    width: 560px;
+    height: 48px;
+    margin: 0 auto 16px;
+    padding: 14px 32px;
+    display: flex;
+    justify-content: space-between;
+    background: linear-gradient(to right, #007A94, #003D4A);
+    border-radius: 4px;
+    color: #fff;
+}
+
+.nurse_message .start_clinic p{
+    font-size: 14px;
+    font-weight: normal;
+}
+
+.nurse_message .end_clinic{
+    width: 560px;
+    height: 48px;
+    margin: 0 auto 16px;
+    padding: 14px 32px;
+    display: flex;
+    justify-content: space-between;
+    background: #eee;
+    border-radius: 4px;
+}
+
+.nurse_message .end_clinic p{
+    font-size: 14px;
+    font-weight: normal;
+}
+
+
+.message_list, .message_talk{display: block;}
+.select_medi, .send_message{display: none;}
+
+
+/* 새로운 메세지 보내기 */
+.message .select_medi{
+    width: 1032px;
+    height: 720px;
+    margin: 0;
+    padding: 16px 16px 32px;
+    background: #fff;
+    border-radius: 8px;
+}
+
+.para_message .emergency_title{
+    padding: 8px 16px;
+    border: 0;
+    color: #940045;
+}
+
+.nurse_message .left .emergency_title{
+    border: 0;
+}
+
+.message .emergency_title div{
+    margin-bottom: 13px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.para_message .emergency_title h2{
+    color: #940045;
+}
+
+.message .emergency_title p{
+    font-size: 12px;
+    color: #444;
+}
+
+.message .select_list{
+    width: 100%;
+    height: 48px;
+    margin: 18px auto 0;
+    padding: 16px;
+    border: 1px solid #000;
+    border-radius: 4px;
+    display: flex;
+}
+
+.nurse_message .select_list{
+    width: 968px;
+    margin: 0 auto;
+    border: 0;
+    background: #eee;
+}
+
+.message .select_list div{
+    width: fit-content;
+    margin-right: 20px;
+    display: flex;
+}
+
+.message .select_list p{
+    margin-top: -2px;
+    margin-right: 7px;
+    font-size: 12px;
+    vertical-align: middle;
+}
+
+.message .select_list .btn_doctor_delete{
+    width: 16px;
+    height: 16px;
+    background: none;
+    vertical-align: middle;
+}
+
+.message .container{
+    width: 100%;
+    padding: 16px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.nurse_message .container{
+    padding: 16px 32px;
+}
+
+.message .container h2{
+    font-size: 12px;
+    margin-bottom: 11px;
+}
+
+.message .favorite_list{
+    width: 480px;
+}
+
+.message .group{
+    border-bottom: 1px solid #940045;
+    display: flex;
+    justify-content: space-between;
+}
+
+.nurse_message .group{
+    border-bottom: 1px solid #007A94;
+}
+
+.message .group> div{
+    width: 204px;
+    display: flex;
+}
+
+.message .group .group_list{
+    margin-right: 4px;
+    padding: 7px 10px;
+    border-radius: 4px 4px 0 0;
+    background: #ccc;
+}
+
+.message .group .group_list p{
+    font-size: 12px;
+    text-align: center;
+    color: #888;
+}
+
+.message .group .group_list.on{
+    background: #940045;
+}
+
+
+.nurse_message .group .group_list.on{
+    background: #007A94;
+}
+
+.message .group .group_list.on p{
+    color: #fff;
+}
+
+.message .group .btn_next{
+    width: 24px;
+    padding: 5px 5px 0;
+    background: none;
+}
+
+.nurse_message .group .btn_next img{
+    filter: invert(124%) sepia(100%) saturate(5863%) hue-rotate(154deg) brightness(48%) contrast(97%);
+}
+
+.message .group .btn_add{
+    background: none;
+    color: #940045;
+}
+
+.nurse_message .group .btn_add{
+    background: none;
+    color: #007A94;
+}
+
+.message .favorite_list input{
+    display: none;
+}
+
+.message .group_container{
+    padding: 16px;
+}
+
+.message .group_container> div{
+    padding: 7px 0;
+    display: flex;
+    justify-content: space-between;
+}
+
+.message .group_container label{
+    display: flex;
+    cursor: pointer;
+}
+
+.message .group_container label p{
+    margin-right: 14px;
+}
+
+.message .group_container .all_check{
+    padding-top: 0;
+}
+
+/* checkbox */
+.message .group_container input[type="checkbox"]+label> span{
+    display: inline-block;
+    width: 18px;
+    height: 18px;
+    margin: 4px 15px 0 0;
+    vertical-align: middle;
+    background: url('/assets/images/theme/console/icon/checkbox.png') no-repeat 0 0px / contain;
+    cursor: pointer;
+}
+
+.message .group_container input[type='checkbox']:checked+label span{
+    background: url('/assets/images/theme/hconnect/img/emergency/square.png') no-repeat 0 0px / contain;
+}
+
+.nurse_message .group_container input[type="checkbox"]+label> span{
+    display: inline-block;
+    width: 18px;
+    height: 18px;
+    margin: 4px 15px 0 0;
+    vertical-align: middle;
+    background: url('/assets/images/theme/console/icon/check.svg') no-repeat 0 0px / contain;
+    cursor: pointer;
+}
+
+.nurse_message .group_container input[type='checkbox']:checked+label span{
+    background: url('/assets/images/theme/console/icon/checkbox_check.png') no-repeat 0 0px / contain;
+}
+
+
+/* all_check */
+.message .all_check input[type="checkbox"]+label> span{
+    display: inline-block;
+    width: 18px;
+    height: 18px;
+    margin: 4px 15px 0 0;
+    vertical-align: middle;
+    background: url('/assets/images/theme/hconnect/img/emergency/checkBox.svg') no-repeat 0 0px / contain;
+    cursor: pointer;
+}
+
+.message .all_check input[type='checkbox']:checked+label span{
+    background: url('/assets/images/theme/hconnect/img/emergency/square.png') no-repeat 0 0px / contain;
+}
+
+.nurse_message .all_check input[type="checkbox"]+label> span{
+    display: inline-block;
+    width: 18px;
+    height: 18px;
+    margin: 4px 15px 0 0;
+    vertical-align: middle;
+    background: url('/assets/images/theme/console/icon/check.svg') no-repeat 0 0px / contain;
+    cursor: pointer;
+}
+
+.nurse_message .all_check input[type='checkbox']:checked+label span{
+    background: url('/assets/images/theme/console/icon/checkbox_check.png') no-repeat 0 0px / contain;
+}
+
+/* favorite check */
+.message .favorite_container input[type="checkbox"]+label> span{
+    display: inline-block;
+    width: 18px;
+    height: 18px;
+    margin: 4px 15px 0 0;
+    vertical-align: middle;
+    background: url('/assets/images/theme/hconnect/img/emergency/favorite.svg') no-repeat 0 0px / contain;
+    cursor: pointer;
+}
+
+.message .favorite_container input[type='checkbox']:checked+label span{
+    background: url('/assets/images/theme/hconnect/img/emergency/favorite.svg') no-repeat 0 0px / contain;
+    filter: invert(6%) sepia(88%) saturate(7217%) hue-rotate(307deg) brightness(60%) contrast(127%);
+}
+
+.nurse_message .favorite_container input[type='checkbox']:checked+label span{
+    background: url('/assets/images/theme/hconnect/img/emergency/favorite.svg') no-repeat 0 0px / contain;
+    filter:invert(32%) sepia(90%) saturate(863%) hue-rotate(154deg) brightness(52%) contrast(96%);
+}
+
+.message .select_doctor{
+    width: 400px;
+}
+
+.message .search_container{
+    width: 100%;
+    position: relative;
+    padding: 0;
+}
+
+.message .search_container input{
+    width: 100%;
+    padding: 7px 30px 7px 7px;
+    background: #eee;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: normal;
+}
+
+.message .search_container input::placeholder{
+    font-weight: normal;
+    color: #ccc;
+}
+
+.message .search_container .btn_search{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    right: 5px;
+    width: 35px;
+    padding: 5px 0;
+}
+
+.message .search_container .btn_search div{
+    width: 16px;
+    height: 16px;
+    margin: 0 auto;
+}
+
+.message .search_container .btn_search img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: invert(77%) sepia(105%) saturate(7178%) hue-rotate(-394deg) brightness(55%) contrast(113%);
+}
+
+.nurse_message .search_container .btn_search img{
+    filter: invert(32%) sepia(90%) saturate(863%) hue-rotate(154deg) brightness(52%) contrast(96%);
+}
+
+.message .list_inner{
+    height: 336px;
+    margin-top: 8px;
+    overflow-y: scroll;
+}
+
+.message .list_inner::-webkit-scrollbar{
+    width: 8px;
+}
+
+.message .list_inner::-webkit-scrollbar-thumb{
+    height: 17%;
+    border-radius: 10px;
+    background: #ccc;
+}
+
+.message .list_inner div{
+    display: flex;
+    justify-content: space-between;
+}
+
+.message .list_inner> div{
+    padding: 7px 7px;
+}
+
+.message .list_inner label{
+    display: flex;
+}
+
+.message .list_inner label p{
+    margin-right: 14px;
+}
+
+.message .list_inner .favorite_container input{
+    display: none;
+}
+
+.message .list_inner input{
+    display: none;
+}
+
+/* 의료진선택 checkbox */
+.message .list_inner div input[type="checkbox"]+label> span{
+    display: inline-block;
+    width: 18px;
+    height: 18px;
+    margin: 4px 15px 0 0;
+    vertical-align: middle;
+    background: url('/assets/images/theme/console/icon/checkbox.png') no-repeat 0 0px / contain;
+    cursor: pointer;
+}
+
+.message .list_inner div input[type='checkbox']:checked+label span{
+    background: url('/assets/images/theme/hconnect/img/emergency/square.png') no-repeat 0 0px / contain;
+}
+
+.nurse_message .list_inner div input[type='checkbox']:checked+label span{
+    background: url('/assets/images/theme/console/icon/checkbox_check.png') no-repeat 0 0px / contain;
+}
+
+/* 의료진선택 즐겨찾기 */
+.message .list_inner .favorite_container input[type="checkbox"]+label> span{
+    display: inline-block;
+    width: 18px;
+    height: 18px;
+    margin: 4px 15px 0 0;
+    vertical-align: middle;
+    background: url('/assets/images/theme/hconnect/img/emergency/favorite.svg') no-repeat 0 0px / contain;
+    cursor: pointer;
+}
+
+.message .list_inner .favorite_container input[type='checkbox']:checked+label span{
+    background: url('/assets/images/theme/hconnect/img/emergency/favorite.svg') no-repeat 0 0px / contain;
+    filter: invert(6%) sepia(88%) saturate(7217%) hue-rotate(307deg) brightness(60%) contrast(127%);
+}
+
+.nurse_message .list_inner .favorite_container input[type='checkbox']:checked+label span{
+    background: url('/assets/images/theme/hconnect/img/emergency/favorite.svg') no-repeat 0 0px / contain;
+    filter:invert(32%) sepia(90%) saturate(863%) hue-rotate(154deg) brightness(52%) contrast(96%);
+}
+
+.message .send_message{
+    width: 640px;
+    height: 720px;
+    padding: 16px;
+    margin-left: 32px;
+    background: #fff;
+    border-radius: 8px;
+}
+
+.message .send_message .title{
+    padding: 16px 16px 24px;
+    margin-bottom: 16px;
+    border-bottom: 1px solid #eee;
+}
+
+.message .send_message .title h2{
+    margin-bottom: 13px;
+    font-size: 16px;
+    color: #940045;
+}
+
+.nurse_message .send_message .title h2{
+    margin-bottom: 13px;
+    font-size: 16px;
+    color: #007A94;
+}
+
+.message .send_message .title p{
+    font-size: 12px;
+    color: #444;
+}
+
+.message .send_message form{
+    padding: 0 16px;
+}
+
+.message .send_message form textarea{
+    width: 100%;
+    height: 88px;
+}
+
+.message .send_message form textarea::placeholder{
+    color: #ccc;
+}
+
+.message .send_message .btn_list{
+    float: right;
+}
+
+.message .send_message .btn_list button{
+    width: 96px;
+    height: 32px;
+    border-radius: 4px;
+    background: #fff;
+}
+
+.message .send_message .btn_list .btn_cancel{
+    margin-right: 8px;
+    border: 1px solid #940045;
+    color: #940045;
+}
+
+.message .send_message .btn_list .btn_send{
+    border: 1px solid #007A94;
+    color: #007A94;
+}
+
+/* 구급대원연결 */
+.para_connect, .para_connect .wrap_inner{
+    min-width: 1920px;
+}

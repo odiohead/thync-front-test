@@ -1,0 +1,16 @@
+export const CONST = {
+    BLOOD_PRESSURE_TYPE: {
+        CODE: {
+            NONE: 0,
+            NBP: 1,
+            ABP: 2
+        },
+        STRING: {}
+    },
+    INIT: function() {
+        CONST.BLOOD_PRESSURE_TYPE.STRING[CONST.BLOOD_PRESSURE_TYPE.CODE.NONE] = `-`;
+        CONST.BLOOD_PRESSURE_TYPE.STRING[CONST.BLOOD_PRESSURE_TYPE.CODE.NBP] = `NBP`;
+        CONST.BLOOD_PRESSURE_TYPE.STRING[CONST.BLOOD_PRESSURE_TYPE.CODE.ABP] = `ABP`;
+    }
+}
+CONST.INIT();

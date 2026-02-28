@@ -1,0 +1,31 @@
+name: deploy-dev
+
+# Controls when the workflow will run
+on:
+  # Triggers the workflow on push or pull request events but only for the main branch
+  push:
+    branches: ['thync']
+
+jobs:
+  SSH:
+    runs-on: ubuntu-latest
+
+    # Fork된 리포지토리에서는 실행하지 않음
+    if: github.repository == 'RPM-FRONT-END/frameworkForVanilla'
+
+    steps:
+      - uses: actions/checkout@v3.3.0
+
+      - name: execute remote ssh & deploy backend server
+        uses: appleboy/ssh-action@master
+        with:
+          host: ${{ secrets.DEV_SSH_HOST }}
+          username: ${{ secrets.DEV_SSH_USER }}
+          key: ${{ secrets.DEV_SSH_PRIVATE_KEY }}
+          port: ${{ secrets.DEV_SSH_PORT }}
+          script: |
+            cd html/thync
+            pwd
+            git remote -v
+            git pull https://${{ secrets.GIT_TOKEN }}@github.com/RPM-FRONT-END/frameworkForVanilla.git thync
+            # git fetch 후 git reset --hard 가 안된다.

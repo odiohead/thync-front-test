@@ -1,0 +1,1119 @@
+@charset "utf-8";
+.dashboard-setting .header-detail-title .title{
+    font-style: normal;
+    font-weight: 700;
+    font-size: 22px;
+}
+.dashboard-setting .header-detail{
+    display: flex;
+}
+.dashboard-setting .info-view{
+    line-height: 40px;
+    display: flex;
+}
+.dashboard-setting .info-view .span{
+    font-weight: 500;
+    font-size: 12px;
+    color: #888888;
+}
+.dashboard-setting .info-view .dashboard-view-btn{
+    width: 105px;
+    height: 32px;
+    border: 1px solid #004488;
+    border-radius: 4px;
+    background: #FFFFFF;
+    display: flex;
+    padding: 8px;
+    gap: 6px;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 14px;
+    margin-left: 16px;
+    line-height: 16px;
+    color: #004488;
+    margin-top:4px;
+}
+.dashboard-setting .info-view .dashboard-view-btn:hover{
+    background: #F0F4FF;
+}
+.dashboard-setting .info-view .dashboard-view-btn .img{
+    width: 16px;
+    height: 16px;
+    display: block;
+    background: #004488;
+    mask-image: url(/assets/images/theme/thync/icon/dashboard-view-icon.svg);
+    mask-repeat: no-repeat;
+    mask-position: center;
+    mask-size: cover;
+    -webkit-mask-image: url(/assets/images/theme/thync/icon/dashboard-view-icon.svg);
+    -webkit-mask-repeat: no-repeat;
+    -webkit-mask-position: center;
+    -webkit-mask-size: cover;
+}
+.dashboard-setting .btn-list{
+    width:415px;
+}
+.dashboard-setting .btn-list .dashboard-cancel{
+    float: right;
+    width: 92px;
+    height: 40px;
+    background: #BBBBBB;
+    border-radius: 4px;
+    color: #888888;
+    display: flex;
+    padding: 8px;
+    gap: 8px;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 24px;
+    cursor: default;
+}
+.dashboard-setting .btn-list .dashboard-cancel .icon{
+    display: block;
+    background: #888888;
+    width: 12px;
+    height: 12px;
+    mask-image: url('/assets/images/theme/thync/icon/icon-close.svg');
+    mask-repeat: no-repeat;
+    mask-position: center;
+    mask-size: cover;
+    -webkit-mask-image: url('/assets/images/theme/thync/icon/icon-close.svg');
+    -webkit-mask-repeat: no-repeat;
+    -webkit-mask-position: center;
+    -webkit-mask-size: cover;
+    margin-top: 6px;
+}
+.dashboard-setting .btn-list.selected .dashboard-cancel {
+    background: #FFFFFF;
+    border: 1px solid #DD1111;
+    border-radius: 4px;
+    color : #DD1111;
+    cursor: pointer;
+}
+.dashboard-setting .btn-list.selected .dashboard-cancel .icon{
+    background: #DD1111;
+}
+.dashboard-setting .btn-list .dashboard-complete-btn{
+    float: right;
+    width: 92px;
+    height: 40px;
+    background: #BBBBBB;
+    border-radius: 4px;
+    color: #888888;
+    display: flex;
+    padding: 8px;
+    gap: 8px;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 24px;
+    margin-left: 8px;
+    cursor: default;
+}
+.dashboard-setting .btn-list .dashboard-complete-btn .icon{
+    display: block;
+    background: #888888;
+    width: 12px;
+    height: 12px;
+    mask-image: url('/assets/images/theme/thync/icon/ok.svg');
+    mask-repeat: no-repeat;
+    mask-position: center;
+    mask-size: cover;
+    -webkit-mask-image: url('/assets/images/theme/thync/icon/ok.svg');
+    -webkit-mask-repeat: no-repeat;
+    -webkit-mask-position: center;
+    -webkit-mask-size: cover;
+    margin-top: 6px;
+}
+.dashboard-setting .btn-list.selected .dashboard-complete-btn{
+    background: #FFFFFF;
+    border: 1px solid #004488;
+    color : #004488;
+    cursor: pointer;
+}
+.dashboard-setting .btn-list.selected .dashboard-complete-btn .icon{
+    background: #004488;
+}
+.dashboard-setting-section{
+    width: 100%;
+    height: 100%;
+    display: flex;
+}
+.dashboard-setting-section .dashboard-setting-article{
+    height: 100%;
+    padding: 16px 32px;
+}
+.dashboard-setting-section .dashboard-setting-article .monitor-setting{
+    width: 1376px;
+    height: 160px;
+    background: #F4F4F4;
+    border-width: 0px 1px 1px 0px;
+    border-style: solid;
+    border-color: #AABBCC;
+    border-radius: 4px;
+    padding: 12px 16px;
+    display: flex;
+}
+.dashboard-setting-section .dashboard-setting-article .monitor-setting .title{
+    font-style: normal;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 32px;
+    color: #003060;
+    min-width: 111px;
+}
+.dashboard-setting-section .dashboard-setting-article .monitor-setting{
+
+}
+.dashboard-setting-section .dashboard-setting-article .monitor-setting .monitor-add-btn{
+    width: 160px;
+    height: 90px;
+    background: #D8D8D8;
+    border: 2px dashed #0088FF;
+    border-radius: 4px;
+    color: #0088FF;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 90px;
+    text-align: center;
+}
+.dashboard-setting-section .dashboard-setting-article .monitor-setting .monitor-del-btn{
+    width: 146px;
+    height: 32px;
+    background: #DD1111;
+    border-radius: 4px;
+    color: #FFFFFF;
+}
+.monitor-setting-cont{
+    display: flex;
+    width: 1233px;
+    gap: 16px;
+    margin-top: 24px;
+}
+
+.monitor-list{
+    display: block;
+    max-width: 1056px;
+    height: 115px;
+    overflow-x: auto;
+    white-space: nowrap;
+}
+.monitor-list .p-1{
+    width: 140px;
+    padding-left: 16px;
+}
+.monitor-list::-webkit-scrollbar{
+    width: 10px;
+    height: 8px;
+}
+.monitor-list::-webkit-scrollbar-thumb{
+    border-radius: 10px;
+    background: var(--scroll-bar);
+}
+
+.monitor-list .monitor-card{
+    width: 160px;
+    height: 90px;
+    background: #BBBBBB;
+    border: 1px solid #888888;
+    border-radius: 4px;
+    font-family: 'Bebas Neue';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 64px;
+    line-height: 90px;
+    color: #888888;
+    text-align: center;
+    margin-left: 16px;
+    display: inline-block;
+}
+.monitor-list .monitor-card.selected{
+    background: #0088FF;
+    color: var(--white);
+ }
+
+.monitor-set-info{
+    margin-top: 16px;
+    width: 1376px;
+    height: 630px;
+    padding: 0px 0px 16px;
+    background: #E4E4E4;
+    border-width: 0px 1px 1px 0px;
+    border-style: solid;
+    border-color: #AABBCC;
+    border-radius: 4px;
+}
+.monitor-set-info .monitor-set-header{
+    width: 100%;
+    height: 64px;
+    background: #F4F4F4;
+    border-bottom: 1px solid #AABBCC;
+    padding: 16px;
+    display: flex;
+    justify-content: space-between;
+}
+.monitor-set-info .monitor-set-header .span{
+    font-style: normal;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 32px;
+    color: #888888;
+}
+.monitor-set-info .monitor-set-header .select-del-btn{
+    padding: 10px 8px;
+    gap: 8px;
+    min-width: 62px;
+    width: auto;
+    height: 32px;
+    background: #BBBBBB;
+    border-radius: 4px;
+    font-weight: 500;
+    font-size: 14px;
+    color: #888888;
+    display: flex;
+    margin-left: 15px;
+    line-height: 12px;
+}
+.monitor-set-info .monitor-set-header .select-del-btn .icon{
+    width: 12px;
+    height: 12px;
+    display: block;
+    background: #888888;
+    mask-image: url('/assets/images/theme/thync/icon/delete.svg');
+    mask-repeat: no-repeat;
+    mask-position: center;
+    mask-size: cover;
+    -webkit-mask-image: url('/assets/images/theme/thync/icon/delete.svg');
+    -webkit-mask-repeat: no-repeat;
+    -webkit-mask-position: center;
+    -webkit-mask-size: cover;
+}
+.monitor-set-info .monitor-set-header .select-del-btn.selected{
+    background: #DD1111;
+    border-radius: 4px;
+    color: #FFFFFF;
+}
+.monitor-set-info .monitor-set-header .select-del-btn.selected .icon{
+    background: #FFFFFF;
+}
+.monitor-set-info .monitor-set-header .monitoring-type-btn{
+    width: 160px;
+    height: 32px;
+    background: #FFFFFF;
+    border: 1px solid #BBBBBB;
+    display: flex;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 14px;
+    color: #004488;
+    padding: 8px 12px 8px 16px;
+    line-height: 14px;
+    margin-left: 16px;
+}
+.monitor-set-info .monitor-set-header .monitoring-type-btn .icon{
+    width: 14px;
+    height: 14px;
+    display: block;
+    background: #004488;
+    mask-image: url('/assets/images/theme/thync/icon/icon-share.svg');
+    mask-repeat: no-repeat;
+    mask-position: center;
+    mask-size: cover;
+    -webkit-mask-image: url('/assets/images/theme/thync/icon/icon-share.svg');
+    -webkit-mask-repeat: no-repeat;
+    -webkit-mask-position: center;
+    -webkit-mask-size: cover;
+    margin-left: 48px;
+}
+.monitor-set-info .monitor-set-list{
+    height: 565px;
+    width: 100%;
+    padding: 10px 16px 16px 16px;
+}
+.monitor-set-info .monitor-set-list:nth-child(3n+1){
+    margin-left: 4px;
+}
+/*
+*  화면 레이 아웃 별 CSS Default 3x10
+*/
+.monitor-set-info .monitor-set-list .dashboard-monitoring-card{
+    float: left;
+    width: 444px;
+    height: 48px;
+    background: #8899AA;
+    margin-left: 4px;
+    margin-top: 6px;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 12px;
+    display: flex;
+}
+.monitor-set-info .monitor-set-list .dashboard-monitoring-card:nth-child(3n+1){
+    margin-left: 0px;
+}
+.monitor-set-info .monitor-set-list .dashboard-monitoring-card.patient-set{
+    background: #FFFFFF;
+    border-width: 0px 1px 1px 0px;
+    border-style: solid;
+    border-color: #AABBCC;
+    padding: 16px;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 18px;
+    color: #004488;
+    cursor: pointer;
+    justify-content: space-between;
+}
+.monitor-set-info .monitor-set-list .dashboard-monitoring-card.empty{
+    color: #D8D8D8;
+    justify-content: space-between;
+    padding: 8px 40px 8px 44px;
+    line-height: 32px;
+}
+/*
+*   @ 3x8 레이아웃 CSS
+*/
+.monitor-set-info .monitor-set-list.layout-24 .dashboard-monitoring-card{
+    height: 60px;
+}
+.monitor-set-info .monitor-set-list.layout-24 .dashboard-monitoring-card.patient-set{
+    padding: 22px;
+}
+.monitor-set-info .monitor-set-list.layout-24 .dashboard-monitoring-card.empty{
+    padding: 14px 40px 14px 44px;
+}
+/*
+*   @ 3x6 레이아웃 CSS
+*/
+.monitor-set-info .monitor-set-list.layout-18 .dashboard-monitoring-card{
+    height: 80px;
+}
+.monitor-set-info .monitor-set-list.layout-18 .dashboard-monitoring-card.patient-set{
+    padding: 32px;
+}
+.monitor-set-info .monitor-set-list.layout-18 .dashboard-monitoring-card.empty{
+    padding: 24px 40px 24px 44px;
+}
+/*
+*   @ 2x10 레이아웃 CSS
+*/
+.monitor-set-info .monitor-set-list.layout-20 .dashboard-monitoring-card{
+    width: 669px;
+    height: 48px;
+    margin-left: 4px;
+}
+.monitor-set-info .monitor-set-list.layout-20 .dashboard-monitoring-card.patient-set{
+    padding: 16px 44px 16px 44px;
+}
+.monitor-set-info .monitor-set-list.layout-20 .dashboard-monitoring-card.empty{
+    padding: 10px 40px 10px 44px;
+}
+.monitor-set-info .monitor-set-list.layout-20 .dashboard-monitoring-card:nth-child(2n+1){
+    margin-left: 0px;
+}
+/*
+*   @ 2x8 레이아웃 CSS
+*/
+.monitor-set-info .monitor-set-list.layout-16 .dashboard-monitoring-card{
+    width: 667px;
+    height: 60px;
+    margin-left: 4px;
+}
+.monitor-set-info .monitor-set-list.layout-16 .dashboard-monitoring-card.patient-set{
+    padding: 22px 44px 22px 44px;
+}
+.monitor-set-info .monitor-set-list.layout-16 .dashboard-monitoring-card.empty{
+    padding: 14px 40px 14px 44px;
+}
+.monitor-set-info .monitor-set-list.layout-16 .dashboard-monitoring-card:nth-child(2n+1){
+    margin-left: 0px;
+}
+/*
+*   @ 2x6 레이아웃 CSS
+*/
+.monitor-set-info .monitor-set-list.layout-12 .dashboard-monitoring-card{
+    width: 669px;
+    height: 80px;
+    margin-left: 4px;
+}
+.monitor-set-info .monitor-set-list.layout-12 .dashboard-monitoring-card.patient-set{
+    padding: 32px 44px 32px 44px;
+}
+.monitor-set-info .monitor-set-list.layout-12 .dashboard-monitoring-card.empty{
+    padding: 22px 40px 22px 44px;
+}
+.monitor-set-info .monitor-set-list.layout-12 .dashboard-monitoring-card:nth-child(2n+1){
+     margin-left: 0px;
+ }
+
+/*
+*   @ 2x3 레이아웃 CSS
+*/
+.monitor-set-info .monitor-set-list.layout-6 .dashboard-monitoring-card{
+    width: 669px;
+    height: 175px;
+    margin-left: 4px;
+    align-items: center;
+    font-size: 16px;
+}
+.monitor-set-info .monitor-set-list.layout-6 .dashboard-monitoring-card.patient-set{
+    padding: 32px 44px 32px 44px;
+}
+.monitor-set-info .monitor-set-list.layout-6 .dashboard-monitoring-card.empty{
+    padding: 22px 40px 22px 44px;
+    align-items: center;
+    font-size: 16px;
+}
+.monitor-set-info .monitor-set-list.layout-6 .dashboard-monitoring-card:nth-child(2n+1){
+    margin-left: 0;
+}
+.monitor-set-info .monitor-set-list.layout-6 .dashboard-monitoring-card.patient-set .patient-set-delete{
+    min-width: 82px;
+}
+.monitor-set-info .monitor-set-list.layout-6 .dashboard-monitoring-card.patient-set .patient-info{
+    line-height: 20px;
+    max-height: 42px;
+    margin-top: -3px;
+}
+
+/*
+*   @ 2x4 레이아웃 CSS
+*/
+.monitor-set-info .monitor-set-list.layout-8 .dashboard-monitoring-card{
+    width: 669px;
+    height: 129px;
+    margin-left: 4px;
+    align-items: center;
+    font-size: 16px;
+}
+.monitor-set-info .monitor-set-list.layout-8 .dashboard-monitoring-card.patient-set{
+    padding: 32px 44px 32px 44px;
+}
+.monitor-set-info .monitor-set-list.layout-8 .dashboard-monitoring-card.patient-set > div{
+    align-items: center;
+}
+.monitor-set-info .monitor-set-list.layout-8 .dashboard-monitoring-card.empty{
+    padding: 22px 40px 22px 44px;
+    align-items: center;
+    font-size: 16px;
+}
+.monitor-set-info .monitor-set-list.layout-8 .dashboard-monitoring-card:nth-child(2n+1){
+    margin-left: 0;
+}
+.monitor-set-info .monitor-set-list.layout-8 .dashboard-monitoring-card.patient-set .patient-set-delete{
+    min-width: 82px;
+}
+.monitor-set-info .monitor-set-list.layout-8 .dashboard-monitoring-card.patient-set .patient-info{
+    line-height: 20px;
+    max-height: 42px;
+    margin-top: -3px;
+}
+
+/*
+*   @ 2x2 레이아웃 CSS
+*/
+.monitor-set-info .monitor-set-list.layout-4 .dashboard-monitoring-card{
+    width: 669px;
+    height: 264px;
+    margin-left: 4px;
+    align-items: center;
+    font-size: 16px;
+}
+.monitor-set-info .monitor-set-list.layout-4 .dashboard-monitoring-card.patient-set{
+    padding: 32px 44px 32px 44px;
+}
+.monitor-set-info .monitor-set-list.layout-4 .dashboard-monitoring-card.empty{
+    padding: 22px 40px 22px 44px;
+    align-items: center;
+    font-size: 16px;
+}
+.monitor-set-info .monitor-set-list.layout-4 .dashboard-monitoring-card:nth-child(2n+1){
+    margin-left: 0;
+}
+.monitor-set-info .monitor-set-list.layout-4 .dashboard-monitoring-card.patient-set .patient-set-delete{
+    min-width: 82px;
+}
+.monitor-set-info .monitor-set-list.layout-4 .dashboard-monitoring-card.patient-set .patient-info{
+    line-height: 20px;
+    max-height: 42px;
+}
+
+/*
+*   @ 1x2 레이아웃 CSS
+*/
+.monitor-set-info .monitor-set-list.layout-2 .dashboard-monitoring-card{
+    width: 100%;
+    height: 264px;
+    margin-left: 0;
+    align-items: center;
+    font-size: 16px;
+}
+.monitor-set-info .monitor-set-list.layout-2 .dashboard-monitoring-card.patient-set{
+    padding: 32px 44px 32px 44px;
+}
+.monitor-set-info .monitor-set-list.layout-2 .dashboard-monitoring-card.empty {
+    padding: 22px 40px 22px 44px;
+    align-items: center;
+    font-size: 16px;
+}
+.monitor-set-info .monitor-set-list.layout-2 .dashboard-monitoring-card.patient-set .patient-set-delete{
+    min-width: 82px;
+}
+.monitor-set-info .monitor-set-list.layout-2 .dashboard-monitoring-card.patient-set .patient-info{
+    line-height: 20px;
+    max-height: 42px;
+    margin-top: -2px;
+}
+
+/*
+* 카드 정보 CSS
+*/
+.monitor-set-info .monitor-set-list .dashboard-monitoring-card.empty .p{
+    font-style: normal;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+.monitor-set-info .monitor-set-list .dashboard-monitoring-card.patient-set .list-btn{
+    min-width: 16px;
+    min-height: 16px;
+}
+.monitor-set-info .monitor-set-list .dashboard-monitoring-card.patient-set .list-btn .list-btn-icon{
+    width: 100%;
+    height: 100%;
+    background: url("/assets/images/theme/thync/icon/list-icon.png") no-repeat;
+}
+.monitor-set-info .monitor-set-list .dashboard-monitoring-card.patient-set .patient-check{
+    margin-left: 16px;
+}
+.monitor-set-info .monitor-set-list .dashboard-monitoring-card.patient-set .ward-info{
+    margin-left: 16px;
+    line-height: 18px;
+    /*width: 85px;*/
+    min-width: 85px;
+}
+.monitor-set-info .monitor-set-list .dashboard-monitoring-card.patient-set .ward-info .span{
+    font-style: normal;
+    font-weight: 400;
+    font-size: 12px;
+}
+.monitor-set-info .monitor-set-list .dashboard-monitoring-card.patient-set .patient-info{
+    margin-left: 10px;
+    line-height: 18px;
+    width: auto;
+    /*max-width: max-content;*/
+    max-height: 30px;
+    /*margin-top: -8px;*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 70%;
+    word-break: break-all;
+}
+.monitor-set-info .monitor-set-list .dashboard-monitoring-card.patient-set > div{
+    align-items: center;
+}
+.monitor-set-info .monitor-set-list .dashboard-monitoring-card.patient-set .patient-set-delete{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    min-width: 74px;
+    width: auto;
+    color: #DD1111;
+    line-height: 15px;
+}
+.monitor-set-info .monitor-set-list .dashboard-monitoring-card.patient-set .patient-set-delete .icon{
+    width: 12px;
+    height: 12px;
+    display: block;
+    background: #DD1111;
+    mask-image: url(/assets/images/theme/thync/icon/delete.svg);
+    mask-repeat: no-repeat;
+    mask-position: center;
+    mask-size: cover;
+    -webkit-mask-image: url(/assets/images/theme/thync/icon/delete.svg);
+    -webkit-mask-repeat: no-repeat;
+    -webkit-mask-position: center;
+    -webkit-mask-size: cover;
+    margin-top : 1px;
+}
+
+.dashboard-type-select{
+    width: 1296px;
+    height: 240px;
+    background: #FFFFFF;
+    border: 1px solid #BBBBBB;
+    box-shadow: 6px 6px 6px rgba(0, 0, 0, 0.25);
+    border-radius: 8px;
+    position: absolute;
+    z-index: 101;
+    margin-left: 35px;
+    margin-top: 10px;
+}
+/*
+*
+*/
+.dashboard-type-select .radio-box{
+   display: flex;
+    width: 100%;
+    height: 100%;
+    padding: 20px 20px;
+    gap: 8px;
+    overflow-x: scroll;
+}
+.dashboard-type-select .radio-box::-webkit-scrollbar{
+    width: 7%;
+    height: 8px;
+}
+.dashboard-type-select .radio-box::-webkit-scrollbar-thumb{
+    border-radius: 10px;
+    background: var(--scroll-bar);
+}
+.dashboard-type-select .img-radio{
+    width: 212px;
+    height: 200px;
+    background: #FFFFFF;
+    border-radius: 4px;
+    display: block;
+    padding: 16px;
+    cursor: pointer;
+}
+.dashboard-type-select .img-radio .p{
+    font-style: normal;
+    font-weight: 500;
+    font-size: 14px;
+    color: #004488;
+    text-align: center;
+    margin-top: 13px;
+    margin-bottom: 10px;
+}
+.dashboard-type-select .img-radio .p > span{ font-size: 1.1em; }
+.dashboard-type-select .img-radio .radio{
+    margin:auto;
+    display: block;
+}
+.dashboard-type-select .img-ani{
+    width: 128px;
+    height: 77px;
+    display: block;
+
+}
+.dashboard-type-select .img-radio:hover{
+    background: #E4E4E4;
+    border-radius: 8px;
+}
+
+.dashboard-type-select .img-radio:hover .img-ani.layout-18{
+    content: url("/assets/images/theme/thync/animation/3x6end.svg");
+}
+.dashboard-type-select .img-radio:hover .img-ani.layout-24{
+    content: url("/assets/images/theme/thync/animation/3x8end.svg");
+}
+.dashboard-type-select .img-radio:hover .img-ani.layout-30{
+     content: url("/assets/images/theme/thync/animation/3x10end.svg");
+ }
+.dashboard-type-select .img-radio:hover .img-ani.layout-12{
+    content: url("/assets/images/theme/thync/animation/2x6end.svg");
+}
+.dashboard-type-select .img-radio:hover .img-ani.layout-16{
+    content: url("/assets/images/theme/thync/animation/2x8end.svg");
+}
+.dashboard-type-select .img-radio:hover .img-ani.layout-20{
+    content: url("/assets/images/theme/thync/animation/2x10end.svg");
+}
+.dashboard-type-select .img-radio:hover .img-ani.layout-6{
+    content: url("/assets/images/theme/thync/animation/2x6end.svg");
+}
+
+.dashboard-type-select .close-btn{
+    position: absolute;
+    top: 6px;
+    right: 16px;
+    color:  #DD1111;
+
+}
+/*
+* 중앙모니터 설정 우측 화면 CSS
+*
+*/
+.dashboard-setting-section .right-cont-aside{
+    width: 480px;
+    height: 100%;
+    background: var(--gray-100);
+}
+.dashboard-setting-section .right-cont-aside .patient-sort-type{
+    width: 100%;
+    height: 176px;
+    border-bottom: 1px solid #AABBCC;
+    padding: 16px;
+}
+.dashboard-setting-section .right-cont-aside .patient-sort-type .sort-type-select{
+    width: 392px;
+    height: 32px;
+    margin-top: 8px;
+    display: flex;
+}
+
+.dashboard-setting-section .right-cont-aside .patient-sort-type .patient-select{
+    width: 392px;
+    height: 32px;
+    margin-top: 16px;
+    display: flex;
+}
+.dashboard-setting-section .right-cont-aside .patient-sort-type .patient-select .common-search-input{
+    width: 320px;
+    margin-left: 25px;
+}
+.dashboard-setting-section .right-cont-aside .patient-sort-type .p{
+    font-size: 12px;
+    color: var(--default);
+    line-height: 32px;
+}
+
+.dashboard-setting-section .right-cont-aside .patient-sort-type .sort-type-select .ward-select{
+    width: 120px;
+    height: 32px;
+    margin-left: 25px;
+}
+.dashboard-setting-section .right-cont-aside .patient-sort-type .sort-type-select .sick-room-select{
+    width: 200px;
+    height: 32px;
+    margin-left: 0px;
+}
+.dashboard-setting-section .right-cont-aside .search-result{
+    width: 100%;
+    height: 48px;
+    background: #D8D8D8;
+    border-bottom: 1px solid #AABBCC;
+    font-size: 12px;
+    padding: 8px 31px;
+}
+.dashboard-setting-section .right-cont-aside .search-result .search-result-select{
+    display: flex;
+    width: 100%;
+    min-width: 401px;
+}
+.dashboard-setting-section .right-cont-aside .search-result .p{
+    font-style: normal;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 36px;
+    color: #888888;
+}
+.dashboard-setting-section .right-cont-aside .search-result .p .span{
+    color: var(--primary);
+}
+.dashboard-setting-section .right-cont-aside .search-result .patient-set-btn{
+    width: 76px;
+    height: 32px;
+    background: var(--disabled);
+    font-size: 14px;
+    margin-left: 12px;
+    border-radius: 4px;
+    color: var(--default);
+}
+.dashboard-setting-section .right-cont-aside .search-result .patient-set-btn.selected{
+    background: #FFFFFF;
+    border: 1px solid #004488;
+    border-radius: 4px;
+    color: #004488;
+}
+.arrow-icon-btn{
+    width: 24px;
+    height: 24px;
+    border-radius: 4px;
+    background: var(--white);
+    padding: 8px 6px;
+}
+
+.arrow-icon-btn.right{
+    padding: 0px;
+    padding-left: 6px;
+}
+.arrow-icon-btn.left{
+    padding: 0px;
+    padding-left: 6px;
+}
+.arrow-icon-btn.up{
+    padding: 6px 8px;
+}
+.arrow-icon-btn.down{
+    padding: 6px 8px;
+}
+.arrow-icon-btn .icon{
+    display: block;
+    background: #888888;
+    mask-image: url('/assets/images/theme/thync/icon/icon-arrow.svg');
+    mask-repeat: no-repeat;
+    mask-position: center;
+    mask-size: cover;
+    -webkit-mask-image: url('/assets/images/theme/thync/icon/icon-arrow.svg');
+    -webkit-mask-repeat: no-repeat;
+    -webkit-mask-position: center;
+    -webkit-mask-size: cover;
+    width: 9px;
+    height: 12px;
+}
+.arrow-icon-btn.right .icon{
+    transform: rotate( 270deg );
+}
+.arrow-icon-btn.down .icon{
+    transform: rotate( 0deg );
+}
+.arrow-icon-btn.left .icon{
+    transform: rotate( 90deg );
+}
+.arrow-icon-btn.up .icon{
+    transform: rotate( 180deg );
+}
+.arrow-icon-btn.selected{
+    background: #0088FF;
+}
+.arrow-icon-btn.selected .icon{
+    background: var(--white);
+}
+.arrow-icon-btn.disabled{
+    background: #BBBBBB;
+}
+.arrow-icon-btn.disabled .icon{
+    background: #888888;
+}
+
+.dashboard-setting-section .right-cont-aside .patient-sort-type .checkbox-box{
+    margin-top: 24px;
+     width: 262px;
+     height: 24px;
+     color: #0088FF;
+     font-style: normal;
+     font-weight: 500;
+     font-size: 12px;
+}
+.dashboard-setting-section .right-cont-aside .patient-sort-type .checkbox-box .span{
+    color: #0088FF;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 12px;
+}
+
+.dashboard-setting-section .search-list .patient-list .li{
+    display: flex;
+    width: 100%;
+    height: 64px;
+    color: var(--select);
+    line-height: 64px;
+    font-size: var(--font-size-middle);
+    border-bottom: 1px solid #AABBCC;
+    cursor: pointer;
+}
+.dashboard-setting-section .search-list .patient-list .li .list-btn {
+    width: 32px;
+    height: 64px;
+    padding: 24px 8px;
+}
+
+.dashboard-setting-section .search-list .patient-list .li .list-btn .list-btn-icon{
+    width: 100%;
+    height: 100%;
+    background: url("/assets/images/theme/thync/icon/list-icon.png") no-repeat;
+    padding: 8px;
+}
+.check-box{
+    cursor: pointer;
+}
+.dashboard-setting-section .search-list .patient-list .li .patient-check .check-box{
+    width: 24px;
+    cursor: pointer;
+}
+.dashboard-setting-section .search-list .patient-list .li .patient-info{
+    margin-left: 32px;
+    width: 200px;
+    text-align: right;
+}
+.dashboard-setting-section .search-list .patient-list .li .dashboard-select-no{
+    width: 64px;
+    margin-left: 24px;
+    text-align: right;
+    color: #8899AA;
+}
+.dashboard-setting-section .search-list .patient-list .li.selected .dashboard-select-no{
+    color: #0088FF;
+}
+
+.dashboard-setting-section .search-list .patient-list .li .ward-info{
+    width: 100px;
+    margin-left: 8px;
+    text-align: left;
+    color: var(--select);
+}
+.dashboard-setting-section .search-list .patient-list .li .ward-info .span{
+    font-size: 10px;
+}
+.custom-button.patient-register.confirm-ok{
+    padding: 0px 8px;
+    width: 263px;
+    height: 32px;
+    background: #FFFFFF;
+    border: 1px solid #004488;
+    border-radius: 4px;
+    float: right;
+    margin-right: 8px;
+}
+.custom-button.confirm-ok .img {
+    width: 12px;
+    height: 12px;
+    margin-right: 2px;
+
+}
+.custom-button.confirm-ok .span{
+    font-size: 14px;
+    color: #004488;
+}
+.custom-button.confirm-cancel{
+    padding: 4px 8px;
+    width: 75px;
+    height: 32px;
+    background: #DD1111;
+    border-radius: 4px;
+    display: flex;
+    float: right;
+    margin-right: 66px;
+}
+.custom-button.confirm-cancel .img{
+    width: 8px;
+    height: 8px;
+    margin: 9px 8px;
+    margin-left : 0px;
+}
+.custom-button.confirm-cancel .span{
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 24px;
+    color: #FFFFFF;
+}
+.custom-button.dashboard-delete{
+    padding: 4px 8px;
+    width: 180px;
+    height: 32px;
+    background: #FFFFFF;
+    border: 1px solid #DD1111;
+    border-radius: 4px;
+    display: flex;
+    margin-right: 8px;
+    float: right;
+}
+.custom-button.dashboard-delete .span{
+    font-weight: 500;
+    font-size: 14px;
+    color: #DD1111;
+}
+.custom-button.dashboard-delete .p{
+    width: 12px;
+    height: 12px;
+    background: url(/assets/images/theme/thync/icon/measuring-end.png) no-repeat;
+    margin-top: 4px;
+    margin-right: 6px;
+}
+.dashboard-setting-section .search-list{
+    overflow-y: auto;
+    height: calc(100% - 176px - 48px);
+}
+.dashboard-setting-section .search-list .patient-list {
+    overflow-y: scroll;
+    /*height: calc(100% - 176px - 48px);*/
+    height:100%;
+}
+.dashboard-setting-section .search-list .patient-list::-webkit-scrollbar{
+    width: 10px;
+    height: 8px;
+}
+.dashboard-setting-section .search-list .patient-list::-webkit-scrollbar-thumb{
+    border-radius: 10px;
+    background: var(--scroll-bar);
+}
+
+.monitor-list .monitor-card-delete{
+    width: 16px;
+    height: 16px;
+    background: red;
+    color: white;
+    text-align: center;
+    vertical-align: bottom;
+    line-height: 12px;
+    border-radius: 3px;
+    margin-top: 5px;
+    font-size: 14px;
+}
+
+#customAlertUserDelete .layer_popup_footer:has(.user-delete) {
+    display: flex;
+    justify-content: center;
+    flex-direction: row-reverse;
+}
+#customAlertUserDelete .custom-button.user-delete{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    width: 140px;
+    height: 32px;
+    padding: 4px 8px;
+    background: #FFFFFF;
+    border: 1px solid #DD1111;
+    border-radius: 4px;
+    margin-right: 8px;
+    font-weight: 500;
+    font-size: 14px;
+    color: #DD1111;
+}
+#customAlertUserDelete .custom-button.customAlertButtonForCancel{
+    padding: 4px 8px;
+    width: 75px;
+    height: 32px;
+    background: #DD1111;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    color: #fff;
+    gap: 4px;
+}
+
+.dashboard-layout-div{
+    width: 180px;
+    height: 100px;
+    border: 1px solid black;
+    padding: 1px;
+}
+.dashboard-layout-table{
+    width: 100%;
+    height: 100%;
+}
+.dashboard-layout-table .layout-tr .layout-td{
+    background: rgb(0, 68, 136);
+    border: 1px solid white;
+}
+
+/* 영문 추가 */
+.dashboard-setting-section .right-cont-aside .search-result .search-result-select.en-cont .patient-set-btn{
+    font-size: 12px;
+    line-height: 14px;
+}
+.dashboard-setting-section .dashboard-setting-article .monitor-setting.en-cont .title{
+    white-space: pre;
+    width: 111px;
+    margin-top: -6px;
+}
+.dashboard-setting .info-view.en-cont .dashboard-view-btn{
+    min-width: 105px;
+    width:auto;
+}
+.dashboard-setting .btn-list.en-cont{ flex:1; }
+.dashboard-setting .btn-list.en-cont .dashboard-complete-btn,
+.dashboard-setting .btn-list.en-cont .dashboard-cancel{
+    min-width: 92px;
+    width:auto;
+}

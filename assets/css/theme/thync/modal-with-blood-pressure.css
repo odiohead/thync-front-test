@@ -1,0 +1,126 @@
+@charset "utf-8";
+/*
+*   모달 CSS
+*/
+.blood-pressure-term-choice-modal {
+    width: 430px;
+    height: 400px;
+    position: absolute;
+    background: var(--white);
+    border: 1px solid #BBBBBB;
+    box-shadow: 6px 6px 6px rgba(0, 0, 0, 0.25);
+    border-radius: 8px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+
+.blood-pressure-term-choice-header{
+    width: 100%;
+    height: 48px;
+    padding-left: 16px;
+    color: var(--select);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #004488;
+}
+.blood-pressure-term-choice-header .display-flex {
+    align-items: center;
+}
+.blood-pressure-term-choice-header .h2 {
+    margin-left: 12px;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 32px;
+}
+.blood-pressure-term-choice-header .img {
+    width: 16px;
+    height: 10px;
+    filter: invert(79%) sepia(44%) saturate(5124%) hue-rotate(196deg) brightness(71%) contrast(98%);
+}
+.blood-pressure-term-choice-header .modal-close-btn .img {
+    width: 24px;
+    height: 15px;
+    filter: none;
+}
+
+.blood-pressure-term-choice-modal .section .view {
+    display: flex;
+    flex-direction: column;
+    padding: 16px 0 0 32px;
+}
+.blood-pressure-term-choice-modal .radio-btn {
+    gap: 12px;
+    color: #888888;
+    padding: 10px 0 10px 0;
+}
+.blood-pressure-term-choice-modal .radio-btn input:checked + span {
+    color: #0088FF;
+}
+.blood-pressure-term-choice-modal .radio-btn input[type="radio"] {
+    width: 18px;
+    height: 18px;
+}
+.blood-pressure-term-choice-modal .section .view .etc {
+    display: flex;
+    align-items: center;
+}
+.blood-pressure-term-choice-modal .section .view .etc input[type="number"] {
+    margin-left: 50px;
+    padding-left: 16px;
+    font-weight: 400;
+    font-size: 14px;
+    border: 1px solid #BBBBBB;
+    width: 116px;
+    height: 32px;
+}
+.blood-pressure-term-choice-modal .section .view .etc input[type="text"] {
+    margin-left: 10px;
+    padding-left: 16px;
+    font-weight: 400;
+    font-size: 14px;
+    border: 1px solid #BBBBBB;
+}
+.blood-pressure-term-choice-modal .radio-btn input:checked + span {
+    color: #0088FF;
+}
+.blood-pressure-term-choice-modal .section .view .button-list {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    margin: 30px 30px 0 0;
+}
+
+.blood-pressure-term-choice-modal .section .view .button-list .cancel-btn {
+    width: 80px;
+    height: 32px;
+    background: var(--white);
+    color: #DD1111;
+    border: 1px solid #DD1111;
+    border-radius: 4px;
+    float: right;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.blood-pressure-term-choice-modal .section .view .button-list .complete-btn {
+    width: 80px;
+    height: 32px;
+    background: var(--white);
+    border: 1px solid #004488;
+    border-radius: 4px;
+    margin-left: 8px;
+    color: #004488;
+    float: right;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.blood-pressure-term-choice-modal .section .view .button-list .span {
+    margin-left: 8px;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1;
+}

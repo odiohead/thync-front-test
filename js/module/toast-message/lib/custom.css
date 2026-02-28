@@ -1,0 +1,47 @@
+.jq-toast-wrap{
+    min-height: 48px;
+    border-radius: 25px;
+    max-width: 650px;
+    max-height: 600px;
+    overflow-y: scroll;
+}
+.jq-toast-wrap{
+    max-height: 600px;
+    overflow-y: scroll;
+}
+.jq-toast-wrap::-webkit-scrollbar{
+    width: 0px;
+}
+
+.jq-toast-single{
+    line-height: inherit;
+    border-radius: 24px;
+    margin-bottom: 0px;
+    font-family: 'Noto Sans CJK KR';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+.jq-toast-single h2 {
+    font-size: 18px;
+    font-family: 'Noto Sans CJK KR';
+    font-style: normal;
+    font-weight: 600;
+}
+.gradient-red{
+    background: linear-gradient(90deg, #DD1111 0%, #880000 100%);
+    padding: 12px 48px;
+}
+.gradient-blue{
+    background: linear-gradient(90deg, #002244 0%, #0066BB 100%);
+    padding: 12px 48px;
+}
+.gradient-gray{
+    background: #888888;
+    padding: 12px 48px;
+}
+.close-jq-toast-single {
+    top: 0px;
+    right: 17px;
+}

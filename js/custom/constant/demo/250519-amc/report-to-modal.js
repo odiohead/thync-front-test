@@ -1,0 +1,654 @@
+
+const html = await import(`/js/custom/constant/demo/250519-amc/template/report-to-modal.js${ver_string}`);
+const {UTIL: CHART_MIDDLE_10_COMMON_UTIL} = await import(`/js/custom/bio-chart/util/common/common_middle_10.js${ver_string}`);
+const {UTIL: BIO_CHART_REPORT_BASE_UTIL} = await import(`/js/custom/bio-chart/report.js${ver_string}`);
+const {UTIL: ARRHYTHMIA_MIDDLE_10_UTIL} = await import(`/js/custom/bio-chart/util/arrhythmia/middle_10.js${ver_string}`);
+const {API: MEASUREMENT_API} = await import(`/js/custom/constant/data-init/api/measurement.js${ver_string}`);
+const {EVENT: SELECT_BOX_EVENT} = await import(`/js/custom/constant/event/select-box.js${ver_string}`);
+const {CONST: LANGUAGE} = await import(`/js/language/${GBL.CONSTANTS.get(`APP.LOCALE`)}/controller/monitoring/report.js${ver_string}${String.generateRandom(6)}`);
+const {CONST: RECORDING_LANGUAGE} = await import(`/js/language/${GBL.CONSTANTS.get(`APP.LOCALE`)}/controller/monitoring/recording.js${ver_string}${String.generateRandom(6)}`);
+// 캐쉬때문에 문제가 발생(재로딩시)
+GBL.CONSTANTS.set(`LANGUAGE`, {'MONITORING_REPORT': LANGUAGE}, true);
+GBL.CONSTANTS.set(`LANGUAGE`, {'MONITORING_RECORDING': RECORDING_LANGUAGE}, true);
+let _language = GBL.CONSTANTS.get(`LANGUAGE`);
+
+// 버튼 생성
+const _CREATE_PRINT_FOR_REVIEW = function() {
+    $(`.strip-cont`).append(`
+        <style>
+        .print-button {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 64px;
+            height: 32px;
+            background: var(--select);
+            border: 1px solid var(--select);
+            border-radius: 4px;
+            color: var(--white);
+            font-size: var(--font-size-small);
+            font-weight: var(--font-weight-medium);
+            line-height: 1;
+            opacity: 0.3;
+        }
+        .print-button {
+            transition-duration: 0.4s;
+        }
+        .print-button:hover {
+            opacity: 1;
+        }            
+        </style>
+        <div style="position: absolute; right: 10px; top: 10px; z-index: 10; width: auto; height: 32px;">
+            <button type="button" class="button-for-control print-button">파형인쇄</button>
+        </div>                
+    `)
+};
+
+// 버튼 이벤트
+const _OPEN_PRINT_FOR_REVIEW = function() {
+    $(`.strip-cont .print-button`).off(`click`).click(function() {
+        const objectChart = GBL.CONSTANTS.get(`STRIP_INFO.chartObj.for10`);
+        const minMax = objectChart.d3.getMinMax();
+        const type = `10`;
+        const etcInfo = {
+            measurementCode: GBL.CONSTANTS.get(`GLOBAL.MEASUREMENT.SELECTED.CODE`),
+            term: {
+                startSeconds: minMax.x[0],
+                endSeconds: minMax.x[1],
+            },
+            baseline: GBL.CONSTANTS.get(`STRIP_INFO.ecgBaseLine`)
+        }
+        let modalObj = null;
+        const modalId = `modal-print-chart-10${String.generateRandom(6)}`;
+        const nowDate = new Date().toString('yyyy.MM.dd HH:mm:ss');
+        const templateValue = {
+            id: modalId,
+            nowDate: nowDate,
+        }
+        etcInfo.modalId = modalId;
+        modalObj = new modal(templateValue);
+        modalObj.open(html.modalForPrintChart10, templateValue, [{name: _PROCESS_PRINT_FOR_REVIEW_OPEN, params: [type, etcInfo]}]);
+
+        // type(10초, 이벤트 상세)
+        // etc
+    })
+}
+
+// 모달 오픈 후 callback 처리
+const _PROCESS_PRINT_FOR_REVIEW_OPEN = function(type, etcInfo) {
+    let selectBoxCallback = function(selectedItem =  null) {
+        if (selectedItem.attr(`data-mode`) === `download`) {
+            $(`#modal-download-type-select-box #report-save-type`).val($(selectedItem).attr(`data-type`));
+            $(`#${etcInfo.modalId} .btn-save`).prop(`disabled`, true);
+            $(`#${etcInfo.modalId} .btn-save`).css(`cursor`, `default`);
+            $(`#${etcInfo.modalId} .btn-save`).text(_language.MONITORING_REPORT.BUTTON.SAVE);
+            if ($(`#modal-download-type-select-box #report-save-type`).val() !== `NONE`) {
+                $(`#${etcInfo.modalId} .btn-save`).prop(`disabled`, false);
+                $(`#${etcInfo.modalId} .btn-save`).css(`cursor`, `pointer`);
+                if($(`#modal-download-type-select-box #report-save-type`).val() === `PRINT`) {
+                    $(`#${etcInfo.modalId} .btn-save`).text(_language.MONITORING_REPORT.BUTTON.PRINT);
+                }
+            }
+        }
+        else if (selectedItem.attr(`data-mode`) === `measurement-history`) {
+            etc.move(`/monitoring/report?measurementCode=${selectedItem.attr(`data-code`)}`)
+        }
+    }
+
+    let loadingEnd = async function() {
+        // 종료버튼 클릭
+        CUSTOM.EVENT.HTML.push(`.confirm-btn`);
+        $(`.confirm-btn`).off(`click`).on(`click`, function(e){
+            etc.stopBubbling(e);
+            modal.globalClose(etcInfo.modalId);
+            $('iframe').remove();
+        })
+        SELECT_BOX_EVENT.ON_CLICK(`#modal-download-type-select-box.select-box`, `.option-list`, `.option-item`, `.label`, `selected`, selectBoxCallback);
+        CUSTOM.EVENT.HTML.push(`#${etcInfo.modalId} .btn-save`);
+        $(`#${etcInfo.modalId} .btn-save`).off(`click`).click(function (e) {
+            etc.stopBubbling(e);
+            if ($(`#modal-download-type-select-box #report-save-type`).val() !== `NONE`) {
+                _download.util.preAddProgressBar();
+                setTimeout(function() {
+                    if ($(`#modal-download-type-select-box #report-save-type`).val() === `PDF`) {
+                        _saveForPDF();
+                    }
+                    else if($(`#modal-download-type-select-box #report-save-type`).val() === `JPG`) {
+                        _download.jpg_download_per_page("all");
+                    }
+                    else if($(`#modal-download-type-select-box #report-save-type`).val() === `JPG_PER_PAGE`) {
+                        _download.jpg_download_per_page();
+                    }
+                    else if($(`#modal-download-type-select-box #report-save-type`).val() === `PRINT`) {
+                        _download.jpg_download_per_page("all", true);
+                    }
+                    else if($(`#modal-download-type-select-box #report-save-type`).val() === `XML`) {
+                        custom.etc.setReady();
+                    }
+                }, 10);
+            }
+        });
+        _PROCESS_FOR_10(etcInfo);
+    }
+    let options = {
+        files: [
+            `/js/util/download/jspdf.min.js`,
+            // `/js/util/download/jspdf-2.5.1.js`,
+            `/js/util/download/canvg.js`,
+            `/js/util/download/_html2canvas.js`,
+            `/js/util/download/html2canvas.1.4.1.js`
+        ],
+        errorAfterType: "stop",
+        callback: loadingEnd
+    }
+    let fileLoading = new preFileLoading();
+    fileLoading.setInit(options);
+    fileLoading.run();
+}
+const _PROCESS_FOR_10 = function(etcInfo) {
+    // ecg 데이타 조회
+    const measurement = GBL.CONSTANTS.get(`GLOBAL.MEASUREMENT.${etcInfo.measurementCode}`);
+    const ecgDatas = CHART_MIDDLE_10_COMMON_UTIL._GET_ECG_FOR_STRIP_DATAS(etcInfo.term);
+    const choiceData = {
+        duration: 5,
+        ecgJson: ecgDatas,
+    }
+    const parsingObject = {};
+    let titleParsingObject = {};
+    titleParsingObject.parsingDuration = `10s`;
+    titleParsingObject.measurement = measurement;
+    titleParsingObject.event = null;
+    parsingObject.title = etc.setHtmlParsing(null, html.rhythmForChartUnitTitle, titleParsingObject, false);
+    parsingObject.chart = _SET_RHYTHM_AREA(choiceData);
+
+    etc.setHtmlParsing($(`#${etcInfo.modalId} .custom-layer-modal-section .chart-container`), html.rhythmForChartUnit, parsingObject, true, null, `prepend`);
+
+    const chartObj = BIO_CHART_REPORT_BASE_UTIL.RUN(`rhythmStripChart`, choiceData, {startSeconds: etcInfo.term.startSeconds, endSeconds: etcInfo.term.endSeconds}, [etcInfo.term.startSeconds, etcInfo.term.endSeconds], false);
+    ARRHYTHMIA_MIDDLE_10_UTIL.__RUN(chartObj, `for10`, {startSeconds: etcInfo.term.startSeconds, endSeconds: etcInfo.term.endSeconds});
+
+    // setTimeout(function() {
+    //     _download.jpg_download_per_page("all", true);
+    // }, 100);
+}
+
+const _SET_RHYTHM_AREA = function(choiceData) {
+    let chartParingObject = {};
+
+    if(choiceData.duration <= 5.001) {
+        chartParingObject.rhythmStripChart = `rhythmStripChart`;
+        return etc.setHtmlParsing(null, html.rhythmForChartUnitOne, chartParingObject, false);
+    }
+
+    // 구간이 5초이상, 15초 미만
+    if(choiceData.duration > 5.001 && choiceData.duration <= 15.001) {
+        chartParingObject.rhythmStripChart1 = `rhythmStripChart_1`;
+        chartParingObject.rhythmStripChart2 = `rhythmStripChart_2`;
+        return etc.setHtmlParsing(null, html.rhythmForChartUnitTwo, chartParingObject, false);
+    }
+
+    // 구간이 15초 이상
+    if(choiceData.duration > 15.001 && choiceData.duration <= 25.001) {
+        chartParingObject.rhythmStripChart1 = `rhythmStripChart_1`;
+        chartParingObject.rhythmStripChart2 = `rhythmStripChart_2`;
+        chartParingObject.rhythmStripChart3 = `rhythmStripChart_3`;
+        return etc.setHtmlParsing(null, html.rhythmForChartUnitThree, chartParingObject, false);
+    }
+
+    // 구간이 15초 이상
+    if(choiceData.duration > 25.001) {
+        chartParingObject.rhythmStripChart1 = `rhythmStripChart_1`;
+        chartParingObject.rhythmStripChart2 = `rhythmStripChart_2`;
+        chartParingObject.rhythmStripChart3 = `rhythmStripChart_3`;
+        return etc.setHtmlParsing(null, html.rhythmForChartUnitThree, chartParingObject, false);
+    }
+}
+
+// 부정맥 조회
+
+
+// 출력 관련 처리
+const _saveForPDF = function() {
+    _download.util._saveForPreProcess();
+
+    _download.util.addProgressBar();
+    _download.util.updateProgressBar("Preparing", 0);
+    _download.util.updateProgressBar("Converting", 0);
+
+
+    // body size 32,767 넘는 경우 그릴 수 없으므로 모든 페이지 숨김처리
+    $(".custom-layer-modal-section .chart-container").children()
+        .filter((i, e) => {
+            return $(e).children().length > 0;
+        })
+        .each((i, e) => {
+            $(e).addClass('pdf-target').hide();
+        });
+
+    let pdf = new jsPDF();
+    _download.recursivelyConverting(pdf, 1);
+}
+
+let allCanvas = {
+    objects: [],
+    totalHeight: 0,
+    space: 10
+};
+const _download = {};
+_download.util = {};
+_download.getDownloadFileName = function(type = "pdf", parsingPageNum = null) { // pdf, jpg, per_jpg, etc
+    let fileName = `${GBL.CONSTANTS.get(`GLOBAL.MEASUREMENT.${GBL.CONSTANTS.get(`GLOBAL.MEASUREMENT.SELECTED.CODE`)}`).patientCode}_${GBL.CONSTANTS.get(`GLOBAL.MEASUREMENT.${GBL.CONSTANTS.get(`GLOBAL.MEASUREMENT.SELECTED.CODE`)}`).name}_${new Date().toString("yyyyMMddHHmmss")}_Additional_Strips.pdf`;
+    if(type == "jpg") {
+        fileName = `${GBL.CONSTANTS.get(`GLOBAL.MEASUREMENT.${GBL.CONSTANTS.get(`GLOBAL.MEASUREMENT.SELECTED.CODE`)}`).patientCode}_${GBL.CONSTANTS.get(`GLOBAL.MEASUREMENT.${GBL.CONSTANTS.get(`GLOBAL.MEASUREMENT.SELECTED.CODE`)}`).name}_${new Date().toString("yyyyMMddHHmmss")}_Additional_Strips.jpg`;
+    }
+    if(type == "per_jpg") {
+        fileName = `${GBL.CONSTANTS.get(`GLOBAL.MEASUREMENT.${GBL.CONSTANTS.get(`GLOBAL.MEASUREMENT.SELECTED.CODE`)}`).patientCode}_${GBL.CONSTANTS.get(`GLOBAL.MEASUREMENT.${GBL.CONSTANTS.get(`GLOBAL.MEASUREMENT.SELECTED.CODE`)}`).name}_${new Date().toString("yyyyMMddHHmmss")}_Additional_Strips_${parsingPageNum}.jpg`
+    }
+    return fileName;
+}
+_download.recursivelyConverting = function (pdf, pageNum, type = "file") {
+    _download.promiseHtmlPageConvertToCanvas(pdf, pageNum)
+        .then(function (pageNum) {
+            if (pageNum === $(".pdf-target").length) {
+                _download.util.updateProgressBar("Downloading", 100);
+                return _download.saveAsPdf(pdf, type);
+            } else {
+                pageNum++;
+                return _download.recursivelyConverting(pdf, pageNum, type);
+            }
+        });
+};
+_download.saveAsPdf = function (pdf, type = "file") {
+    setTimeout(function () {
+        if(type == "print") {
+            let iframe = document.createElement('iframe');
+            iframe.src = pdf.output('bloburl');
+            iframe.setAttribute('style', 'display: none;');
+            document.body.appendChild(iframe);
+            iframe.contentWindow.print();
+            // print가 호출된지를 알수가 없어, 1초후로 임의 처리
+            setTimeout(function() {
+                _download.util._saveForPostProcess();
+            }, 1000);
+        }
+        else {
+            let pdfFileName = _download.getDownloadFileName("pdf");
+            pdf.save(pdfFileName);
+            _download.util._saveForPostProcess(pdfFileName);
+        }
+
+    }, 1000);
+};
+_download.promiseHtmlPageConvertToCanvas = function (pdf, pageNum)  {
+    return new Promise(function (resolve) {
+        let target = $(".pdf-target");
+        let curTarget = target.eq(pageNum - 1);
+        target.hide();
+        target.eq(0).show();
+        if (pageNum > 1) {
+            $(curTarget).show();
+        }
+        html2canvas1_4_1(curTarget[0], {allowTaint: false, logging: false, width: 1052, height: 1569, letterRendering: true, svgRendering: false, useCORS: true, backgroundColor: `#ffffff`})
+            .then(
+                function(canvas) {
+                    let padding = 15;
+                    let image = canvas.toDataURL('image/jpeg', 10.0);
+                    pdf.addImage(image, 'jpeg', padding, padding, pdf.internal.pageSize.getWidth() - 2 * padding, 0, null, 'NONE');
+                    if (pageNum !== target.length) {
+                        pdf.addPage();
+                    }
+
+                    // 첫 페이지가 아니면 다 그리고 난 후 다시 보이지 않도록 처리
+                    // $(curTarget).css('display', (pageNum === 1) ? 'inline-block' : 'none');
+                    // progressBar
+                    let toPercentage = Math.round(pageNum / target.length * 100);
+                    _download.util.updateProgressBar("Converting", toPercentage);
+                    resolve(pageNum);
+                }
+            );
+    });
+};
+_download.jpg_download_per_page = function (type = "per_page", print = false) {
+    allCanvas.totalHeight = 0;
+    allCanvas.object = [];
+
+    _download.util._saveForPreProcess();
+    _download.util.addProgressBar();
+    _download.util.updateProgressBar("Preparing", 0);
+    _download.util.updateProgressBar("Converting", 0);
+
+    // body size 32,767 넘는 경우 그릴 수 없으므로 모든 페이지 숨김처리
+    $(".custom-layer-modal-section .chart-container").children()
+        .filter((i, e) => {
+            return $(e).children().length > 0;
+        })
+        .each((i, e) => {
+            $(e).addClass('pdf-target').hide();
+        });
+    if (print === true) {
+        let pdf = new jsPDF();
+        _download.recursivelyConverting(pdf, 1,"print");
+    }
+    else {
+        _download.recursivelyConvertingForJpg_for_page(1, type, print);
+    }
+};
+_download.recursivelyConvertingForJpg_for_page = function (pageNum, type, print = false) {
+    let percent_complete = Math.floor((pageNum / $(".pdf-target").length) * 100);
+    _download.util.updateProgressBar("Converting", percent_complete);
+    _download.util.updateProgressPageNum($(".pdf-target").length, pageNum, "center");
+    _download.promiseHtmlPageConvertToCanvasForJpg_for_page(pageNum, type)
+        .then(
+            function (data) {
+                let type = data['type'];
+                let pageNum = data['pageNum'];
+                let parsingPageNum = ("0" + pageNum).slice(-2);
+                let curTarget = data['curTarget'];
+                let fileName = _download.getDownloadFileName("per_jpg", parsingPageNum);
+                _download.promisehtml2canvas_for_jpg(curTarget, fileName, pageNum, type)
+                    .then(function (data) {
+                        if(type == "all") {
+                            // if(allCanvas.object.length > 0) {
+                            //     allCanvas.totalHeight += allCanvas.space;
+                            // }
+                            allCanvas.totalHeight += data.canvas.height;
+                            allCanvas.object.push(data.canvas);
+                        }
+                        if (data.pageNum === $(".pdf-target").length) {
+                            // if(type == "all") {
+                            //     _download.util.updateProgressBar("Converting", 100);
+                            // }
+                            // else {
+                            //     _download.util.updateProgressBar("Downloading", 100);
+                            //     _download.util.initProcess();
+                            // }
+
+                            if(type == "all") {
+                                let test = document.createElement("canvas");
+                                let context = test.getContext('2d');
+                                test.setAttribute("width", data.canvas.width);
+                                test.setAttribute("height", allCanvas.totalHeight);
+                                test.setAttribute("style", `width: ${data.canvas.width}px; height:${allCanvas.totalHeight}px;`);
+                                test.setAttribute("id", "test");
+                                let tempHeight = 0;
+                                for(let k = 0; k < allCanvas.object.length; k++) {
+                                    // 전체 페이지 출력시 하단에 페이지 구분(푸터)가 있어 굳이 또 구분선을 넣을 필요가 없다.
+                                    // if(k > 0) {
+                                    //     context.fillStyle = "#C6C3C3";
+                                    //     context.fillRect(0, tempHeight, data.canvas.width, allCanvas.space);
+                                    //     tempHeight += allCanvas.space;
+                                    // }
+                                    context.drawImage(allCanvas.object[k], 0, tempHeight);
+                                    tempHeight += allCanvas.object[k].height;
+                                }
+                                allCanvas.object = test;
+
+                                // let filename = `report-${Server.measurementCode}.jpg`;
+                                let fileName = _download.getDownloadFileName("jpg");
+                                _download.canvasDownload(fileName, allCanvas.object, print)
+                                    .then(function (data) {
+                                            _download.util.updateProgressBar("Downloading", 100);
+                                            _download.util.initProcess();
+                                            // _download.util.changeDivider();
+                                            return null;
+                                        }
+                                    );
+                            }
+                            else  {
+                                _download.util.initProcess();
+                                // _download.util.changeDivider();
+                            }
+                        }
+                        else {
+                            pageNum++;
+                            return _download.recursivelyConvertingForJpg_for_page(pageNum, type, print);
+                        }
+                    });
+
+            }
+        )
+};
+_download.promiseHtmlPageConvertToCanvasForJpg_for_page = function (pageNum, type, print = false) {
+    return new Promise(function (resolve) {
+        let target = $(".pdf-target");
+        let curTarget = target.eq(pageNum - 1);
+        $(curTarget).show();
+
+        let data = {
+            curTarget: curTarget,
+            pageNum: pageNum,
+            type: type
+        }
+        resolve(data);
+    });
+};
+_download.promisehtml2canvas_for_jpg = function(print_selector, filename, pageNum, type, print = false) {
+    return new Promise(function (resolve) {
+        html2canvas1_4_1(print_selector[0], {allowTaint: true, useCORS: true, logging: true})
+            .then(
+                function(canvas) {
+                    if(type == "all") {
+                        let data = {
+                            canvas: canvas,
+                            pageNum: pageNum
+                        }
+                        resolve(data);
+                    }
+                    else {
+                        _download.canvasDownload(filename, canvas)
+                            .then(function () {
+                                    _download.util.updateProgressBar("Downloading", 100);
+                                    let data = {
+                                        canvas: canvas,
+                                        pageNum: pageNum,
+                                        type: type
+                                    }
+                                    resolve(data);
+                                }
+                            );
+                    }
+                }
+            );
+
+    });
+}
+_download.canvasDownload = function(filename, canvas, print = false) {
+    return new Promise(function (resolve) {
+        // let link = document.createElement('a');
+        // link.href = canvas.toDataURL('image/jpeg', 1.0);
+        // link.download = filename;
+        //
+        // let _OBJECT_URL;
+        // let request = new XMLHttpRequest();
+        // request.addEventListener('readystatechange', function(e) {
+        //     if(request.readyState == 2 && request.status == 200) {}
+        //     else if(request.readyState == 3) {
+        //         // addProgressBar();
+        //         // updateProgressBar("Preparing", 0);
+        //     }
+        //     else if(request.readyState == 4) {
+        //         _OBJECT_URL = URL.createObjectURL(request.response);
+        //         if(print === false) {
+        //             link.download = filename;
+        //             link.href =_OBJECT_URL;
+        //             _download.util.updateProgressBar("Downloading", 100);
+        //             link.click();
+        //             resolve(null);
+        //         }
+        //         else {
+        //             printJS(_OBJECT_URL, 'image');
+        //             setTimeout(function() {
+        //                 resolve(null);
+        //             }, 2000)
+        //         }
+        //     }
+        // });
+        // request.addEventListener('progress', function(e) {
+        //     let percent_complete = Math.floor((e.loaded / e.total) * 100);
+        //     _download.util.updateProgressBar("Downloading", percent_complete);
+        // });
+        // request.responseType = 'blob';
+        // request.open('get', canvas.toDataURL('image/jpeg', 1.0));
+        // request.send();
+
+        canvas.toBlob(function(blob) {
+
+            let url = URL.createObjectURL(blob);
+
+            if(print === false) {
+                let link = document.createElement('a');
+                link.href = url;
+                link.download = filename;
+                _download.util.updateProgressBar("Downloading", 100);
+                link.click();
+                resolve(null);
+            }
+            else {
+                printJS(url, 'image');
+                setTimeout(function() {
+                    resolve(null);
+                }, 2000)
+            }
+
+
+            URL.revokeObjectURL(url);
+            resolve();
+        }, 'image/jpeg', 1.0);
+    });
+}
+_download.util.preAddProgressBar = function () {
+    let body = $(`.custom-layer-modal-section`);
+    body.append(`
+            <style>
+                /**********************************
+                * Progress Bar
+                ***********************************/
+                .progress-modal {
+                    position: absolute;
+                    top: 50%;
+                    left: 50%;
+                    transform: translate(-50%, -50%);                    
+                }
+                
+                #progress-bar-wrapper {
+                    border: 1px solid #c7c7c7;
+                    border-radius: 3px;
+                    z-index: 200000;
+                    padding: 30px;
+                    background-color: #ffffff;
+                }
+                
+                #progress-bar-title {
+                    font-size: 15px;
+                    color: #333333;
+                    text-align: center;
+                    font-weight: bold;
+                    font-family: Arial;
+                    margin-bottom: 20px;
+                }
+                
+                #progress-bar-back {
+                    width: 200px;
+                    height: 6px;
+                    background-color: #e7e7e7;
+                    float: left;
+                    margin: 6px;
+                    border-radius: 5px;
+                }
+                
+                #progress-bar-front {
+                    width: 0;
+                    height: 100%;
+                    background-color: #6AB8A9;
+                    border-radius: 5px;
+                    /*transition: width 350ms ease 0s;*/
+                    /*-webkit-transition: width 350ms ease 0s;*/
+                }
+                
+                #progress-bar-percentage {
+                    float: left;
+                    width: 32px;
+                    font-size: 12px;
+                    color: #333333;
+                    margin-left: 6px;
+                    padding: 1px 0 0 1px;
+                }
+                
+                #progress-bar-dim {
+                    top: 0;
+                    left: 0;
+                    width: 100%;
+                    height: 100%;
+                    background: #000000;
+                    opacity: 0.3;
+                }
+            </style>
+            <div id='progress-bar-wrapper' class='progress-modal'>
+                <div id='progress-bar-title' style="padding-top: 20px;">준비중입니다. 곧 변환을 시작합니다.<br />잠시만 기다려주세요.</div>
+            </div>
+        `);
+}
+_download.util.addProgressBar = function () {
+    $(`#progress-bar-wrapper`).html(`
+                <div id='progress-bar-title'>Preparing..</div>
+                <div id='progress-bar-back'><div id='progress-bar-front'></div></div>
+                <div id='progress-bar-percentage'>0%</div>
+                <div id='progress-bar-per-page'></div>    
+    `);
+}
+_download.util.updateProgressBar = function (title, toPercentage) {
+    $("#progress-bar-title").text(title);
+    $("#progress-bar-front").width(toPercentage * 2);
+    $("#progress-bar-percentage").text(toPercentage + "%");
+}
+_download.util.updateProgressPageNum = function (total, now, align) {
+    let content = "";
+    let content_align = "";
+    content_align += "text-align: " + align + ";";
+    if(align != "center")
+    {
+        content_align += "margin-" + align + ":10px;"
+    }
+    content += "<div style='" + content_align + "'>";
+    content += "<span style='font-size:15pt;font-weight:bold;'>" + now + "</span>";
+    content += "<span style='font-size:8pt;font-weight:bold;'> / " + total + "</span>";
+    content += "</div>";
+    $("#progress-bar-per-page").html(content);
+}
+_download.util.initProcess = function() {
+    $(".progress-modal").remove();
+    $("body").removeClass("non-scrolling");
+    $(".pdf-target").removeClass("pdf-target");
+    $(`.btn-save`).prop(`disabled`, false);
+}
+_download.util._saveForPreProcess = function() {
+    // $(`.report-container`).scrollTop(0);
+    // $(`.btn-save`).prop(`disabled`, true);
+    // $(`.checkbox-box`).hide();
+    // $(`.btn-delete`).hide();
+    // $(`.preview-page-divider`).hide();
+}
+_download.util._saveForPostProcess = function(pdfFileName) {
+    $(".pdf-target").removeClass("pdf-target");
+    $(".progress-modal").remove();
+    // $(`.btn-save`).prop(`disabled`, false);
+    // $(`.checkbox-box`).show();
+    // $(`.btn-delete`).show();
+    // $(`.preview-page-divider`).show();
+    // $(`.preview-page-divider`).css(`width`, `1050px`);
+    // 명시적인 처리 완료 태그를 심는다.
+    setTimeout(function() {
+        // etc.setHtmlParsing($(`${GBL.DESIGN.PAGE_DIV_NAME}`), `<span class="downloading-pdf-done" data-file-name="${pdfFileName}"></span>`);
+    }, 100);
+}
+
+
+export const UTIL = {
+    'RUN_REVIEW': function() {
+        // 버튼 생성
+        _CREATE_PRINT_FOR_REVIEW();
+
+        // 버튼 이벤트
+        _OPEN_PRINT_FOR_REVIEW();
+    },
+
+};

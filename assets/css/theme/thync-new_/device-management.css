@@ -1,0 +1,326 @@
+@charset "utf-8";
+
+.header-detail-device{
+    width: 100%;
+    padding-top:4px;
+}
+.header-detail-device .device-type{
+    width: 381px;
+    height: 32px;
+    margin-left: 229px;
+    display: flex;
+}
+.header-detail-device .device-type .p{
+    width: 47px;
+    height: 32px;
+    color: #888888;
+    font-size: var(--font-size-small);
+    line-height: 32px;
+}
+.header-detail-device .device-type .checkbox-box .span{
+    margin-left: 12px;
+    font-size: var(--font-size-middle);
+    color: #0088FF;
+}
+.header-detail-device .device-serach{
+    margin-left: 472px;
+    width: 520px;
+    height: 32px;
+    display: flex;
+}
+.header-detail-device .device-serach .select-box{
+    width: 160px;
+    height: 32px;
+    background: var(--white);
+    border-width: 1px 0px 1px 1px;
+    border-style: solid;
+    border-color: var(--disabled);
+    margin-left: 0px;
+}
+.header-detail-device .device-serach .common-search-input{
+    width: 360px;
+    height: 32px;
+    background: #FFFFFF;
+    border: 1px solid var(--disabled);
+}
+
+/***/
+.device-list-view{
+    width: 100%;
+    height: 100%;
+    padding: 12px 32px;
+}
+.device-list-view .device-list .toggle-list {
+    width: 1816px;
+    margin-top: 16px;
+}
+.device-list-view .device-list .toggle-list:first-child {
+   margin-top: 0px;
+}
+
+.device-list-view .device-list + .toggle-list{ margin-top:16px; }
+.device-list-view .device-list .toggle-list .toggle-button{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    width:100%;
+    padding:8px 32px 8px 32px;
+    border-radius: 4px;
+    color: var(--white);
+    font-weight: 500;
+    background: linear-gradient(90deg, #002244 0%, #0066BB 100%);
+}
+.device-list-view .device-list .toggle-button .alarm-title{ display: flex; align-items: center; }
+.device-list-view .device-list .toggle-button .img {
+    width: 32px;
+    height: 32px;
+    filter: none;
+    margin-right: 16px;
+}
+.device-list-view .device-list .alarm-count-cont{
+    display: flex;
+    width: fit-content;
+    background: var(--white);
+    padding:6px 16px;
+    border-radius:32px;
+}
+.device-list-view .device-list  .alarm-count-cont .alarm-type{
+    display: flex;
+    align-items: center;
+    margin-right: 52px;
+    font-style: normal;
+    font-weight: 500;
+    font-size: var(--font-size-middle);
+    line-height: 32px;
+}
+.device-list-view .device-list  .alarm-count-cont .total-count{
+    color: var(--select);
+}
+.device-list-view .device-list  .alarm-count-cont .total-count .dot{
+    background: var(--select);
+}
+.device-list-view .device-list  .alarm-count-cont .use-count{
+    color: var(--primary);
+}
+.device-list-view .device-list  .alarm-count-cont .use-count .dot{
+    background: var(--primary);
+}
+.device-list-view .device-list  .alarm-count-cont .waiting-count{
+    color: var(--default);
+}
+.device-list-view .device-list  .alarm-count-cont .waiting-count .dot{
+    background: var(--default);
+}
+.device-list-view .device-list .device-status{
+    display: flex;
+    width: 170px;
+    height: 32px;
+
+}
+.device-list-view .device-list .device-status .icon-view{
+    width: 24px;
+    height: 24px;
+    background: var(--primary);
+    border-radius: 16px;
+    margin-top: 4px;
+    padding: 4px;
+}
+.device-list-view .device-list .device-status .icon-view .img{
+    width: 16px;
+    height: 16px;
+}
+.device-list-view .device-list .device-status .span{
+    margin-left: 16px;
+    font-weight: 500;
+    font-size: var(--font-size-middle);
+    line-height: 32px;
+    color:  var(--primary);
+}
+.device-list-view .device-list.standby .device-status .icon-view{
+    background: var(--default);
+}
+.device-list-view .device-list.standby .device-status .span{
+    color:  var(--default);
+}
+.device-list-view .device-list .device-serial-no{
+    margin-left: 46px;
+    font-weight: 500;
+    font-size: var(--font-size-middle);
+    line-height: 32px;
+    color: var(--select);
+}
+.device-list-view .device-list .patient-info{
+    width: 840px;
+    margin-left: 118px;
+    font-weight: 500;
+    font-size: var(--font-size-middle);
+    line-height: 32px;
+    color: var(--select);
+}
+.device-list-view .device-list.standby .patient-info .p{
+   display: none;
+}
+.device-list-view .device-list .device-use-time{
+    font-weight: 500;
+    line-height: 32px;
+    color: var(--select);
+}
+.device-list-view .device-list .device-use-time .span:first-child{
+    font-size: var(--font-size-small);
+    color: var(--default);
+}
+.device-list-view .device-list .device-use-time .span:nth-child(2){
+    margin-left: 20px;
+    font-size: var(--font-size-middle);
+    color: var(--primary);
+}
+.device-list-view .device-list.standby .device-use-time .span:nth-child(2){
+    color: var(--default);
+}
+.device-list-view .device-list .device-use-time .span:last-child{
+    font-size: var(--font-size-middle);
+    color: var(--select);
+}
+.device-list-view .device-list .use-time-search{
+    margin-left: 88px;
+    width: 121px;
+    height: 32px;
+    font-weight: 500;
+    font-size: var(--font-size-middle);
+    color: var(--select);
+    background: var(--white);
+    border: 1px solid var(--select);
+    border-radius: 4px;
+    padding: 4px;
+    display: flex;
+}
+.device-list-view .device-list .use-time-search .img{
+    margin-top: 2px;
+    width: 16px;
+    height: 16px;
+}
+.device-list-view .device-list .use-time-search .p{
+    font-weight: 500;
+    font-size: 14px;
+    color: var(--select);
+    margin-left: 8px;
+}
+
+/*
+*   모달 CSS
+*/
+.device-history-modal{
+    width: 1280px;
+    height: 640px;
+    position: absolute;
+    top: calc(100vh - (800px));
+    left: calc(1920px - 1280px - 320px);
+    background: var(--white);
+    border: 1px solid #BBBBBB;
+    box-shadow: 6px 6px 6px rgba(0, 0, 0, 0.25);
+    border-radius: 8px;
+}
+.device-history-header{
+    width: 100%;
+    height: 96px;
+    padding: 32px 48px;
+    color: var(--select);
+    display: flex;
+    border-bottom: 1px solid #004488;
+}
+.device-history-header .img{
+    width: 32px;
+    height: 32px;
+    filter: invert(79%) sepia(44%) saturate(5124%) hue-rotate(196deg) brightness(71%) contrast(98%);
+}
+.device-history-header .h2{
+    margin-left: 12px;
+    font-weight: 500;
+    font-size: 22px;
+    line-height: 32px;
+}
+.device-history-header .span{
+    margin-left: 495px;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 32px;
+}
+.device-history-view{
+    height: 424px;
+    overflow-y: auto;
+}
+.device-history-list{
+    width: 100%;
+    padding: 8px 40px;
+}
+.device-history-list .history-list{
+    display: flex;
+    width: 1200px;
+    height: 40px;
+    border-bottom: 1px solid #AABBCC;
+    cursor: pointer;
+    padding: 4px 8px;
+}
+.device-history-list .history-list .device-status {
+    height: 32px;
+}
+.device-history-list .history-list .device-status .icon-view{
+    width: 24px;
+    height: 24px;
+    background: var(--primary);
+    border-radius: 16px;
+    padding: 4px;
+    padding-top: 2px;
+    margin-top: 4px;
+}
+.device-history-list .history-list .device-status .icon-view .img{
+    width: 16px;
+    height: 16px;
+}
+.device-history-list .history-list .measuring-time{
+    display: flex;
+    height: 32px;
+    margin-left: 16px;
+    font-size: 14px;
+}
+.device-history-list .history-list .measuring-time .p{
+    margin-left: 32px;
+    line-height: 32px;
+}
+.device-history-list .history-list .measuring-time .p:first-child{
+    margin-left: 0px;
+}
+
+.device-history-list .history-list .measuring-time .p .span{
+    margin-left: 8px;
+    font-style: normal;
+    font-weight: 500;
+    color: var(--select);
+}
+.device-history-list .history-list .measuring-user{
+    display: flex;
+    height: 32px;
+    margin-left: 124px;
+    font-size: 14px;
+}
+.device-history-list .history-list .measuring-user .p{
+    margin-left: 27px;
+    line-height: 32px;
+}
+.device-history-list .history-list .measuring-user .p:first-child{
+    margin-left: 0px;
+}
+.device-history-list .history-list .measuring-user .p .span{
+    color: var(--select);
+    font-style: normal;
+    font-weight: 500;
+}
+.device-history-section .confirm-btn{
+    width: 94px;
+    height: 48px;
+    background: #FFFFFF;
+    border: 1px solid var(--select);
+    border-radius: 4px;
+    margin-left: 585px;
+}

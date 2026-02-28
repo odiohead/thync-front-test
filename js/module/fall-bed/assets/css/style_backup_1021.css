@@ -1,0 +1,80 @@
+.fall-bed-for-monitoring-card {
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    width: 101px;
+    height: 32px;
+    background-color: #ffffff;
+    border-left: 1px solid #DDDDDD;
+    border-bottom: 1px solid #DDDDDD;
+}
+.fall-bed-for-monitoring-card.warning {
+    background-color: #DD1111;
+    border-left: 0px;
+    border-bottom: 0px;
+}
+/*.fall-bed-for-monitoring-card span {*/
+/*    font-size: 13px;*/
+/*    font-weight: bold;*/
+/*    color: white;*/
+/*}*/
+
+.fall-bed-for-monitoring-card .location {
+    padding: 0 0 0 8px;
+    width: 68px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+    color: #dddddd;
+}
+.fall-bed-for-monitoring-card.warning .location {
+    color: var(--white);
+}
+.fall-bed-for-monitoring-card.normal .location {
+    color: var(--select);
+}
+.fall-bed-for-monitoring-card .location::before {
+    content: "";
+}
+.fall-bed-for-monitoring-card.none .location::before {
+    content: "-";
+    display: flex;
+    align-items: center;
+    line-height: 0.83;
+}
+.fall-bed-for-monitoring-card .icon {
+    margin: 8px;
+    width: 16px;
+    height: 16px;
+    display: block;
+    mask-repeat: no-repeat;
+    mask-position: center;
+    mask-size: cover;
+    -webkit-mask-repeat: no-repeat;
+    -webkit-mask-position: center;
+    -webkit-mask-size: cover;
+}
+.fall-bed-for-monitoring-card.warning .icon {
+    mask-image: url(/js/module/fall-bed/assets/images/fall-bed-warning.svg);
+    -webkit-mask-image: url(/js/module/fall-bed/assets/images/fall-bed-warning.svg);
+    background: var(--white);
+}
+.fall-bed-for-monitoring-card.normal .icon {
+    mask-image: url(/js/module/fall-bed/assets/images/fall-bed-normal.svg);
+    -webkit-mask-image: url(/js/module/fall-bed/assets/images/fall-bed-normal.svg);
+    background: var(--select);
+    width: 10px;
+    margin-left: 16px;
+}
+.fall-bed-for-monitoring-card.none .icon::before {
+    content: "-";
+    color: #dddddd;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    line-height: 0.75;
+}

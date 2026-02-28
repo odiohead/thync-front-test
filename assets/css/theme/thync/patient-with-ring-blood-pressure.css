@@ -1,0 +1,38 @@
+@charset "utf-8";
+.card-cont-list .device-info .ring-bp.on {
+    width: 16px;
+    height: 16px;
+    background: url(/assets/images/theme/thync/icon/measuring-bp.png);
+}
+.room-card-list .card-cont-list .device-info {
+    margin-left: 6px;
+}
+.patient-add .device-info .device-set .ring-bp-icon{
+    width: 32px;
+    height: 32px;
+    background: url("/assets/images/theme/thync/icon/no-device-sky-bp.svg") no-repeat;
+}
+.patient-add .device-info .device-set .term-search-btn {
+    margin-left: 8px;
+    padding: 0 8px 0 8px;
+    width: 65px;
+    height: 32px;
+    background: #FFFFFF;
+    border: 1px solid #004488;
+    border-radius: 4px;
+    color: #004488;
+}
+.LOCALE_en-US .patient-add .device-info .device-set .term-search-btn {
+    width: 95px;
+}
+
+.LOCALE_en-US .patient-add .device-info .device-set.MBP100X .disabled-1 {
+    margin-left: 8px;
+    width: 59px;
+    cursor: default;
+}
+.LOCALE_ko-KR .patient-add .device-info .device-set.MBP100X .disabled-1 {
+    margin-left: 8px;
+    width: 90px;
+    cursor: default;
+}

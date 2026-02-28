@@ -1,0 +1,12 @@
+@font-face {
+    font-family: 'Roboto';
+    src: url('/assets/font/file/s/roboto/Roboto-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Roboto';
+    src: url('/assets/font/file/s/roboto/Roboto-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}

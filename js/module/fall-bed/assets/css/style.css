@@ -1,0 +1,107 @@
+.fall-bed-for-monitoring-card {
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    background-color: transparent;
+    border-bottom: 0px solid #DDDDDD;
+}
+.monitoring-cont .fall-bed-for-monitoring-card {
+    background-color: #FFFFFF;
+    border-bottom: 1px solid #DDDDDD;
+}
+.fall-bed-for-monitoring-card.short {
+    width: 32px;
+    height: 32px;
+}
+.fall-bed-for-monitoring-card.long, .fall-bed-for-monitoring-card.long_default {
+    width: 100px;
+    height: 32px;
+}
+.fall-bed-for-monitoring-card.dangerous {
+    background-color: #DD1111;
+    border-bottom: 0px;
+}
+.fall-bed-for-monitoring-card.normal {
+    border-bottom: 1px solid #DDDDDD;
+}
+.fall-bed-for-monitoring-card span {
+    font-size: 13px;
+    font-weight: bold;
+    color: white;
+}
+
+.fall-bed-for-monitoring-card .location {
+    padding: 0 0 0 8px;
+    width: 68px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+    color: #dddddd;
+}
+.fall-bed-for-monitoring-card.dangerous .location {
+    color: var(--white);
+}
+.fall-bed-for-monitoring-card.normal .location {
+    color: var(--select);
+}
+.fall-bed-for-monitoring-card .location::before {
+    content: "";
+}
+.fall-bed-for-monitoring-card.none .location::before {
+    content: "-";
+    display: flex;
+    align-items: center;
+    line-height: 0.83;
+}
+
+.fall-bed-for-monitoring-card .icon-container {
+    box-sizing: border-box;
+    width: 32px;
+    height: 32px;
+}
+.fall-bed-for-monitoring-card.normal .icon-container {
+    background-color: var(--white);
+    border-bottom: 1px solid #DDDDDD;
+}
+.fall-bed-for-monitoring-card.dangerous .icon-container {
+    background-color: #DD1111;
+}
+.fall-bed-for-monitoring-card .icon-container .icon-image {
+    margin: 8px;
+    width: 16px;
+    height: 16px;
+    display: block;
+    mask-repeat: no-repeat;
+    mask-position: center;
+    mask-size: cover;
+    -webkit-mask-repeat: no-repeat;
+    -webkit-mask-position: center;
+    -webkit-mask-size: cover;
+}
+.fall-bed-for-monitoring-card.dangerous .icon-container .icon-image {
+    mask-image: url(/js/module/fall-bed/assets/images/fall-bed-warning.svg);
+    -webkit-mask-image: url(/js/module/fall-bed/assets/images/fall-bed-warning.svg);
+    background: var(--white);
+}
+.fall-bed-for-monitoring-card.normal .icon-container .icon-image {
+    mask-image: url(/js/module/fall-bed/assets/images/fall-bed-normal.svg);
+    -webkit-mask-image: url(/js/module/fall-bed/assets/images/fall-bed-normal.svg);
+    background: var(--select);
+    width: 8px;
+    margin-left: 12px;
+}
+.fall-bed-for-monitoring-card.none .icon-container .icon-image::before {
+    content: "";
+    color: #dddddd;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    line-height: 1;
+}
+.monitoring-cont .fall-bed-for-monitoring-card.none .icon-container .icon-image::before {
+    content: "-";
+}
